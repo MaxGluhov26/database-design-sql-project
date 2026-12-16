@@ -92,7 +92,7 @@ d.add_heading('4. Physical design in SQL Server',1)
 p('The database is built from the scripts in the sql folder. Script 00_build_all.sql runs the others in order and is the only file needed to rebuild the database from scratch. It was tested on SQL Server 2022; the scripts are in T-SQL.')
 table([['Script','Contents'],
  ['01_schema.sql','Database, lookup tables, core tables, constraints and indexes'],
- ['02_seed_data.sql','Generated from the CSV files in data/ by scripts/generate_seed_sql.py'],
+ ['02_seed_data.sql','Generated from the CSV files in sql/seed_data/ by scripts/generate_seed_sql.py'],
  ['03_views.sql','V_ORDER_LINES, V_ORDER_SUMMARY, V_SOCK_RATINGS'],
  ['04_business_queries.sql','Analytical queries (section 5)'],
  ['05_functions.sql','One scalar and one table-valued function'],
@@ -153,7 +153,7 @@ bl(['SP_MONTHLY_PRICE_REVIEW(@Year, @Month, @Apply = 0) runs at month end. It fi
     'SP_UPSERT_CART_ITEMS(@Items) takes a table-valued parameter with the cart lines that changed and uses MERGE to update existing lines and insert new ones, in one transaction with TRY/CATCH. If any line breaks a rule (for example fewer than 12 pairs) nothing is saved, the error is logged and re-thrown to the caller.'])
 
 d.add_heading('7. Power BI report',1)
-p('The report is a Power BI Project (the multi-file .pbip format, which is plain text and works with version control) in the powerbi folder. It reads the CSV files exported from the views (powerbi/data) and uses a star-schema model: an order-lines fact table with Socks, Customers, Sizes and Date dimensions, plus a Reviews table. Measures (revenue, pairs sold, orders, average order value, customers, year-over-year growth and coupon share) are defined once in the model.')
+p('The report is a Power BI Project (the multi-file .pbip format, which is plain text and works with version control) in the powerbi folder. It reads the CSV files exported from the views (powerbi/data, created by scripts/export_powerbi_data.py) and uses a star-schema model: an order-lines fact table with Socks, Customers, Sizes and Date dimensions, plus a Reviews table. Measures (revenue, pairs sold, orders, average order value, customers, year-over-year growth and coupon share) are defined once in the model.')
 d.add_heading('Page 1: Executive Dashboard',2)
 p('Audience: senior management. Low granularity, quick picture of the business and the effect of coupons.')
 bl(['Cards: revenue ($17.8M), orders (6,890), average order value ($2,581) and average rating (2.98)',

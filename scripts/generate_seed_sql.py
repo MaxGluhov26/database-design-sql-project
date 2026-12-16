@@ -1,4 +1,4 @@
-"""Generate sql/02_seed_data.sql from the CSV files in data/.
+"""Generate sql/02_seed_data.sql from the CSV files in sql/seed_data/.
 
 The dataset is synthetic: it was generated for the project to simulate ~10
 years of activity on the SocksRock site (200 accounts, 7,000 orders, ~20,000
@@ -10,7 +10,7 @@ import csv
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA = ROOT / "data"
+DATA = ROOT / "sql" / "seed_data"
 OUT = ROOT / "sql" / "02_seed_data.sql"
 BATCH = 500  # SQL Server allows at most 1,000 rows per INSERT ... VALUES
 
