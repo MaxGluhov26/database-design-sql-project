@@ -419,49 +419,49 @@
     ],
     "relationships": [
       {
-        "name": "a1d7b27d-333c-40b8-ae2a-f3f550a523c6",
+        "name": "83d75c08-fa19-4fac-aa19-00526e52867c",
         "fromTable": "Order Lines",
         "fromColumn": "ISN",
         "toTable": "Socks",
         "toColumn": "ISN"
       },
       {
-        "name": "7860e7ad-c3a7-4710-a49f-a32f839e56d9",
+        "name": "9fd9c986-eb19-47b8-80e0-1775b2f4f820",
         "fromTable": "Reviews",
         "fromColumn": "ISN",
         "toTable": "Socks",
         "toColumn": "ISN"
       },
       {
-        "name": "a44a3828-7a86-4219-a8dd-c57ab6d64830",
+        "name": "d6ad09e4-b28a-4c79-89a3-d5e3e085cf1c",
         "fromTable": "Order Lines",
         "fromColumn": "Email",
         "toTable": "Customers",
         "toColumn": "Email"
       },
       {
-        "name": "4fefc37f-4930-462d-b5bc-737eb789b7dd",
+        "name": "8d6b23b9-64d9-4676-8d81-317e092757a2",
         "fromTable": "Reviews",
         "fromColumn": "Email",
         "toTable": "Customers",
         "toColumn": "Email"
       },
       {
-        "name": "0652190a-1c86-4498-9afe-d61259359dcb",
+        "name": "948c2a27-d7d6-49d0-ba35-e42b0b84982e",
         "fromTable": "Order Lines",
         "fromColumn": "Size",
         "toTable": "Sizes",
         "toColumn": "Size"
       },
       {
-        "name": "16449885-83b6-455a-a469-76a9d2e558cd",
+        "name": "01451776-d19a-4f13-a831-452e9c09961a",
         "fromTable": "Order Lines",
         "fromColumn": "Order_Date",
         "toTable": "Date",
         "toColumn": "Date"
       },
       {
-        "name": "33ab07d1-6cc1-4bb5-a0ae-7d51aa9c07e3",
+        "name": "7d253219-f9b7-4ce4-adc2-3213670a43af",
         "fromTable": "Reviews",
         "fromColumn": "Review_Date",
         "toTable": "Date",
@@ -472,7 +472,7 @@
       {
         "name": "DataFolder",
         "kind": "m",
-        "expression": "\"C:\\Users\\maxim\\Downloads\\moodle\\databases\\powerbi\\data\\\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+        "expression": "\"C:\\SocksRock\\powerbi\\data\\\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
       }
     ],
     "annotations": [
