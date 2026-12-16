@@ -1,0 +1,95 @@
+// SocksRock - physical data model (crow's foot notation)
+// Render: dot -Tsvg erd.dot -o erd.svg && dot -Tpng -Gdpi=200 erd.dot -o erd.png
+digraph SocksRock {
+  graph [rankdir=LR, fontname="Helvetica", nodesep=0.35, ranksep=1.3, splines=spline, bgcolor="white", pad=0.3,
+         label="SocksRock - database schema   (PK = primary key, FK = foreign key)", labelloc=t, fontsize=18];
+  node  [shape=plain, fontname="Helvetica", fontsize=11];
+  edge  [fontname="Helvetica", fontsize=9, color="#555555", dir=both, arrowsize=0.9];
+
+  // ---------- core tables ----------
+  SOCKS [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79" colspan="2"><font color="white"><b>SOCKS</b></font></td></tr>
+    <tr><td align="left"><b>PK</b></td><td port="pk" align="left">ISN  INT</td></tr>
+    <tr><td></td><td align="left">Style  VARCHAR(100)</td></tr>
+    <tr><td></td><td align="left">Price  MONEY  (&gt; 0)</td></tr></table>>];
+
+  CUSTOM_SOCKS [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79" colspan="2"><font color="white"><b>CUSTOM_SOCKS</b></font></td></tr>
+    <tr><td port="pk" align="left"><b>PK, FK</b></td><td port="out" align="left">ISN  INT</td></tr>
+    <tr><td align="left"><b>PK</b></td><td align="left">Custom  INT</td></tr>
+    <tr><td port="size" align="left">FK</td><td align="left">Size  VARCHAR(7)</td></tr>
+    <tr><td port="color" align="left">FK</td><td align="left">Color1 / Color2 / Color3</td></tr>
+    <tr><td></td><td align="left">Custom_Text  VARCHAR(10)</td></tr>
+    <tr><td></td><td align="left">Picture_URL  VARCHAR(100)</td></tr></table>>];
+
+  ACCOUNTS [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79" colspan="2"><font color="white"><b>ACCOUNTS</b></font></td></tr>
+    <tr><td align="left"><b>PK</b></td><td port="pk" align="left">Email  VARCHAR(50)</td></tr>
+    <tr><td></td><td align="left">Join_Date  DATE</td></tr>
+    <tr><td></td><td align="left">First_Name / Last_Name</td></tr>
+    <tr><td></td><td align="left">Phone_Number  VARCHAR(15)</td></tr>
+    <tr><td></td><td align="left">Password_Hash  VARBINARY(32)</td></tr></table>>];
+
+  CARTS [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79" colspan="2"><font color="white"><b>CARTS</b></font></td></tr>
+    <tr><td port="pk" align="left"><b>PK, FK</b></td><td port="out" align="left">Email  VARCHAR(50)</td></tr>
+    <tr><td align="left"><b>PK</b></td><td align="left">Cart  INT</td></tr>
+    <tr><td port="coupon" align="left">FK</td><td align="left">Coupon  VARCHAR(20)</td></tr>
+    <tr><td></td><td align="left">Cart_Total  MONEY  (trigger)</td></tr></table>>];
+
+  CART_ITEMS [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79" colspan="2"><font color="white"><b>CART_ITEMS</b></font></td></tr>
+    <tr><td port="sock" align="left"><b>PK, FK</b></td><td align="left">ISN, Custom</td></tr>
+    <tr><td port="cart" align="left"><b>PK, FK</b></td><td align="left">Email, Cart</td></tr>
+    <tr><td></td><td align="left">Quantity  INT  (&gt;= 12)</td></tr></table>>];
+
+  ORDERS [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79" colspan="2"><font color="white"><b>ORDERS</b></font></td></tr>
+    <tr><td align="left"><b>PK</b></td><td align="left">Order_Number  INT</td></tr>
+    <tr><td></td><td align="left">Order_Date  DATE</td></tr>
+    <tr><td port="country" align="left">FK</td><td align="left">Country  VARCHAR(60)</td></tr>
+    <tr><td></td><td align="left">City / Street / House_Number</td></tr>
+    <tr><td></td><td align="left">Comment  VARCHAR(250)</td></tr>
+    <tr><td port="card" align="left">FK</td><td align="left">Card_Number  VARCHAR(16)</td></tr>
+    <tr><td port="cart" align="left">FK</td><td align="left">Email, Cart</td></tr></table>>];
+
+  CREDIT_CARDS [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79" colspan="2"><font color="white"><b>CREDIT_CARDS</b></font></td></tr>
+    <tr><td align="left"><b>PK</b></td><td port="pk" align="left">Card_Number  VARCHAR(16)</td></tr>
+    <tr><td></td><td align="left">Expiration_Date  DATE</td></tr></table>>];
+
+  REVIEWS [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79" colspan="2"><font color="white"><b>REVIEWS</b></font></td></tr>
+    <tr><td align="left"><b>PK</b></td><td align="left">Review  INT</td></tr>
+    <tr><td></td><td align="left">Review_Date  DATETIME2</td></tr>
+    <tr><td></td><td align="left">Rating  TINYINT  (1-5)</td></tr>
+    <tr><td></td><td align="left">Review_Text  VARCHAR(250)</td></tr>
+    <tr><td></td><td align="left">Verified_Customer  BIT</td></tr>
+    <tr><td port="sock" align="left">FK</td><td align="left">ISN  INT</td></tr>
+    <tr><td port="acct" align="left">FK</td><td align="left">Email  VARCHAR(50)</td></tr></table>>];
+
+  // ---------- lookup tables ----------
+  node [fontsize=10];
+  SIZES     [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#7f7f7f"><font color="white"><b>SIZES</b></font></td></tr><tr><td port="pk" align="left">PK Size, Sort_Order</td></tr></table>>];
+  COLORS    [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#7f7f7f"><font color="white"><b>COLORS</b></font></td></tr><tr><td port="pk" align="left">PK Color</td></tr></table>>];
+  COUPONS   [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#7f7f7f"><font color="white"><b>COUPONS</b></font></td></tr><tr><td port="pk" align="left">PK Coupon</td></tr></table>>];
+  COUNTRIES [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="3"><tr><td bgcolor="#7f7f7f"><font color="white"><b>COUNTRIES</b></font></td></tr><tr><td port="pk" align="left">PK Country</td></tr></table>>];
+
+  { rank=same; SOCKS; ACCOUNTS; CREDIT_CARDS; SIZES; COLORS; COUPONS; COUNTRIES; }
+  { rank=same; CUSTOM_SOCKS; CARTS; REVIEWS; }
+  { rank=same; CART_ITEMS; ORDERS; }
+
+  // ---------- relationships: arrowtail = parent side, arrowhead = child side ----------
+  SOCKS:pk:e        -> CUSTOM_SOCKS:pk:w   [arrowtail=teetee, arrowhead=crowodot, label="customised as"];
+  CUSTOM_SOCKS:out:e -> CART_ITEMS:sock:w   [arrowtail=teetee, arrowhead=crowodot, label="appears in"];
+  ACCOUNTS:pk:e     -> CARTS:pk:w          [arrowtail=teetee, arrowhead=crowtee,  label="owns"];
+  CARTS:out:e        -> CART_ITEMS:cart:w   [arrowtail=teetee, arrowhead=crowtee,  label="contains"];
+  CARTS:out:e        -> ORDERS:cart:w       [arrowtail=teetee, arrowhead=crowodot, label="checked out as"];
+  CREDIT_CARDS:pk:e -> ORDERS:card:w       [arrowtail=teetee, arrowhead=crowtee,  label="pays for"];
+  SOCKS:pk:e        -> REVIEWS:sock:w      [arrowtail=teetee, arrowhead=crowodot, label="reviewed in"];
+  ACCOUNTS:pk:e     -> REVIEWS:acct:w      [arrowtail=teetee, arrowhead=crowodot, label="writes"];
+  SIZES:pk:e        -> CUSTOM_SOCKS:size:w [arrowtail=teetee, arrowhead=crowodot, style=dashed];
+  COLORS:pk:e       -> CUSTOM_SOCKS:color:w[arrowtail=teetee, arrowhead=crowodot, style=dashed];
+  COUPONS:pk:e      -> CARTS:coupon:w      [arrowtail=odottee, arrowhead=crowodot, style=dashed];
+  COUNTRIES:pk:e    -> ORDERS:country:w    [arrowtail=teetee, arrowhead=crowodot, style=dashed];
+}

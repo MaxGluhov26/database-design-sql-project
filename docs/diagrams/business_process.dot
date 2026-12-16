@@ -1,0 +1,44 @@
+// SocksRock - customer ordering process (custom socks)
+// Render: dot -Tpng -Gdpi=150 business_process.dot -o business_process.png
+digraph process {
+  graph [rankdir=TB, fontname="Helvetica", nodesep=0.45, ranksep=0.4, pad=0.3,
+         label="SocksRock - ordering process for custom socks", labelloc=t, fontsize=18];
+  node  [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#deebf7", color="#1f4e79"];
+  edge  [fontname="Helvetica", fontsize=9, color="#444444"];
+
+  start   [label="Customer visits site", shape=oval, fillcolor="#1f4e79", fontcolor=white];
+  browse  [label="Browse base designs\n(see current promotions)"];
+  pick    [label="Choose a base design\n(style + list price)"];
+  size    [label="Choose size"];
+  colors  [label="Choose up to 3 colours\n(body, pattern, toe & heel)"];
+  addtext [label="Add text?", shape=diamond, style=filled, fillcolor="#fff2cc", color="#bf9000"];
+  text    [label="Enter custom text\n(max 10 chars)"];
+  addpic  [label="Add a picture / logo?", shape=diamond, style=filled, fillcolor="#fff2cc", color="#bf9000"];
+  pic     [label="Upload picture\n(stored as URL)"];
+  qty     [label="Set quantity\n(min. 12 pairs)"];
+  cart    [label="Add to cart\n(cart is saved to the account)"];
+  more    [label="Design more socks?", shape=diamond, style=filled, fillcolor="#fff2cc", color="#bf9000"];
+  checkout[label="Check out now?", shape=diamond, style=filled, fillcolor="#fff2cc", color="#bf9000"];
+  saved   [label="Cart stays saved;\ncustomer may return later", fillcolor="#f2f2f2", color="#7f7f7f"];
+  login   [label="Signed in?", shape=diamond, style=filled, fillcolor="#fff2cc", color="#bf9000"];
+  account [label="Sign in or\ncreate account"];
+  coupon  [label="Has coupon?", shape=diamond, style=filled, fillcolor="#fff2cc", color="#bf9000"];
+  apply   [label="Apply coupon\nto the cart"];
+  ship    [label="Enter shipping address\nand delivery comment"];
+  pay     [label="Pay by credit card"];
+  order   [label="Order created\n(cart can be re-ordered later)"];
+  review  [label="Customer may review\nthe design (1-5 stars)", fillcolor="#f2f2f2", color="#7f7f7f"];
+  end_    [label="End", shape=oval, fillcolor="#1f4e79", fontcolor=white];
+
+  start -> browse -> pick -> size -> colors -> addtext;
+  addtext -> text [label="yes"];  addtext -> addpic [label="no"];  text -> addpic;
+  addpic -> pic [label="yes"];    addpic -> qty [label="no"];      pic -> qty;
+  qty -> cart -> more;
+  more -> pick [label="yes", constraint=false];
+  more -> checkout [label="no"];
+  checkout -> saved [label="no"];  saved -> end_;
+  checkout -> login [label="yes"];
+  login -> account [label="no"];   login -> coupon [label="yes"];  account -> coupon;
+  coupon -> apply [label="yes"];   coupon -> ship [label="no"];    apply -> ship;
+  ship -> pay -> order -> review -> end_;
+}

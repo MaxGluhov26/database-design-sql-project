@@ -1,0 +1,489 @@
+{
+  "compatibilityLevel": 1567,
+  "model": {
+    "culture": "en-US",
+    "defaultPowerBIDataSourceVersion": "powerBI_V3",
+    "sourceQueryCulture": "en-US",
+    "dataAccessOptions": {
+      "legacyRedirects": true,
+      "returnErrorValuesAsNull": true
+    },
+    "tables": [
+      {
+        "name": "Order Lines",
+        "columns": [
+          {
+            "name": "Order_Number",
+            "dataType": "int64",
+            "sourceColumn": "Order_Number",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Order_Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Order_Date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "Email",
+            "dataType": "string",
+            "sourceColumn": "Email",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Coupon",
+            "dataType": "string",
+            "sourceColumn": "Coupon",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Used_Coupon",
+            "dataType": "int64",
+            "sourceColumn": "Used_Coupon",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Coupon Used",
+            "dataType": "string",
+            "sourceColumn": "Coupon Used",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ISN",
+            "dataType": "int64",
+            "sourceColumn": "ISN",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Custom",
+            "dataType": "int64",
+            "sourceColumn": "Custom",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Size",
+            "dataType": "string",
+            "sourceColumn": "Size",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Price",
+            "dataType": "decimal",
+            "sourceColumn": "Price",
+            "summarizeBy": "none",
+            "formatString": "\\$#,0.00"
+          },
+          {
+            "name": "Quantity",
+            "dataType": "int64",
+            "sourceColumn": "Quantity",
+            "summarizeBy": "none",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Line_Total",
+            "dataType": "decimal",
+            "sourceColumn": "Line_Total",
+            "summarizeBy": "none",
+            "formatString": "\\$#,0.00"
+          },
+          {
+            "name": "Country",
+            "dataType": "string",
+            "sourceColumn": "Country",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "City",
+            "dataType": "string",
+            "sourceColumn": "City",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Order Lines",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"order_lines.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"Order_Number\", Int64.Type}, {\"Order_Date\", type date}, {\"Email\", type text}, {\"Coupon\", type text}, {\"Used_Coupon\", Int64.Type}, {\"ISN\", Int64.Type}, {\"Custom\", Int64.Type}, {\"Size\", type text}, {\"Price\", Currency.Type}, {\"Quantity\", Int64.Type}, {\"Line_Total\", Currency.Type}, {\"Country\", type text}, {\"City\", type text}}, \"en-US\"),",
+                "    Result = Table.AddColumn(Typed, \"Coupon Used\", each if [Used_Coupon] = 1 then \"With coupon\" else \"No coupon\", type text)",
+                "in",
+                "    Result"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Revenue",
+            "expression": "SUM('Order Lines'[Line_Total])",
+            "formatString": "\\$#,0"
+          },
+          {
+            "name": "Pairs Sold",
+            "expression": "SUM('Order Lines'[Quantity])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Orders",
+            "expression": "DISTINCTCOUNT('Order Lines'[Order_Number])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Avg Order Value",
+            "expression": "DIVIDE([Revenue], [Orders])",
+            "formatString": "\\$#,0"
+          },
+          {
+            "name": "Customers",
+            "expression": "DISTINCTCOUNT('Order Lines'[Email])",
+            "formatString": "#,0"
+          },
+          {
+            "name": "Revenue YoY %",
+            "expression": [
+              "VAR CurrentRevenue = [Revenue]",
+              "VAR PriorRevenue = CALCULATE([Revenue], DATEADD('Date'[Date], -1, YEAR))",
+              "RETURN DIVIDE(CurrentRevenue - PriorRevenue, PriorRevenue)"
+            ],
+            "formatString": "0.0%;-0.0%;0.0%"
+          },
+          {
+            "name": "Coupon Order %",
+            "expression": "DIVIDE(CALCULATE([Orders], 'Order Lines'[Used_Coupon] = 1), [Orders])",
+            "formatString": "0.0%"
+          }
+        ]
+      },
+      {
+        "name": "Socks",
+        "columns": [
+          {
+            "name": "ISN",
+            "dataType": "int64",
+            "sourceColumn": "ISN",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Style",
+            "dataType": "string",
+            "sourceColumn": "Style",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Current_Price",
+            "dataType": "decimal",
+            "sourceColumn": "Current_Price",
+            "summarizeBy": "none",
+            "formatString": "\\$#,0.00"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Socks",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"socks.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"ISN\", Int64.Type}, {\"Style\", type text}, {\"Current_Price\", Currency.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Customers",
+        "columns": [
+          {
+            "name": "Email",
+            "dataType": "string",
+            "sourceColumn": "Email",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Join_Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Join_Date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "Full_Name",
+            "dataType": "string",
+            "sourceColumn": "Full_Name",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Customers",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"customers.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"Email\", type text}, {\"Join_Date\", type date}, {\"Full_Name\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Sizes",
+        "columns": [
+          {
+            "name": "Size",
+            "dataType": "string",
+            "sourceColumn": "Size",
+            "summarizeBy": "none",
+            "sortByColumn": "Sort_Order"
+          },
+          {
+            "name": "Sort_Order",
+            "dataType": "int64",
+            "sourceColumn": "Sort_Order",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Sizes",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"sizes.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"Size\", type text}, {\"Sort_Order\", Int64.Type}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "name": "Reviews",
+        "columns": [
+          {
+            "name": "Review",
+            "dataType": "int64",
+            "sourceColumn": "Review",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Review_Date",
+            "dataType": "dateTime",
+            "sourceColumn": "Review_Date",
+            "summarizeBy": "none",
+            "formatString": "yyyy-mm-dd"
+          },
+          {
+            "name": "Rating",
+            "dataType": "int64",
+            "sourceColumn": "Rating",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Verified_Customer",
+            "dataType": "int64",
+            "sourceColumn": "Verified_Customer",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "ISN",
+            "dataType": "int64",
+            "sourceColumn": "ISN",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Email",
+            "dataType": "string",
+            "sourceColumn": "Email",
+            "summarizeBy": "none",
+            "isHidden": true
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Reviews",
+            "mode": "import",
+            "source": {
+              "type": "m",
+              "expression": [
+                "let",
+                "    Source = Csv.Document(File.Contents(DataFolder & \"reviews.csv\"), [Delimiter=\",\", Encoding=65001, QuoteStyle=QuoteStyle.Csv]),",
+                "    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),",
+                "    Typed = Table.TransformColumnTypes(Promoted, {{\"Review\", Int64.Type}, {\"Review_Date\", type date}, {\"Rating\", Int64.Type}, {\"Verified_Customer\", Int64.Type}, {\"ISN\", Int64.Type}, {\"Email\", type text}}, \"en-US\")",
+                "in",
+                "    Typed"
+              ]
+            }
+          }
+        ],
+        "measures": [
+          {
+            "name": "Avg Rating",
+            "expression": "AVERAGE(Reviews[Rating])",
+            "formatString": "0.00"
+          },
+          {
+            "name": "Review Count",
+            "expression": "COUNTROWS(Reviews)",
+            "formatString": "#,0"
+          }
+        ]
+      },
+      {
+        "name": "Date",
+        "dataCategory": "Time",
+        "columns": [
+          {
+            "name": "Date",
+            "dataType": "dateTime",
+            "isNameInferred": true,
+            "sourceColumn": "[Date]",
+            "type": "calculatedTableColumn",
+            "isKey": true,
+            "formatString": "yyyy-mm-dd",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Year",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "sourceColumn": "[Year]",
+            "type": "calculatedTableColumn",
+            "summarizeBy": "none",
+            "formatString": "0"
+          },
+          {
+            "name": "Month Number",
+            "dataType": "int64",
+            "isNameInferred": true,
+            "sourceColumn": "[Month Number]",
+            "type": "calculatedTableColumn",
+            "summarizeBy": "none",
+            "isHidden": true
+          },
+          {
+            "name": "Month",
+            "dataType": "string",
+            "isNameInferred": true,
+            "sourceColumn": "[Month]",
+            "type": "calculatedTableColumn",
+            "sortByColumn": "Month Number",
+            "summarizeBy": "none"
+          },
+          {
+            "name": "Quarter",
+            "dataType": "string",
+            "isNameInferred": true,
+            "sourceColumn": "[Quarter]",
+            "type": "calculatedTableColumn",
+            "summarizeBy": "none"
+          }
+        ],
+        "partitions": [
+          {
+            "name": "Date",
+            "mode": "import",
+            "source": {
+              "type": "calculated",
+              "expression": "ADDCOLUMNS(CALENDAR(DATE(2015, 1, 1), DATE(2024, 12, 31)), \"Year\", YEAR([Date]), \"Month Number\", MONTH([Date]), \"Month\", FORMAT([Date], \"MMM\"), \"Quarter\", \"Q\" & QUARTER([Date]))"
+            }
+          }
+        ]
+      }
+    ],
+    "relationships": [
+      {
+        "name": "83d75c08-fa19-4fac-aa19-00526e52867c",
+        "fromTable": "Order Lines",
+        "fromColumn": "ISN",
+        "toTable": "Socks",
+        "toColumn": "ISN"
+      },
+      {
+        "name": "9fd9c986-eb19-47b8-80e0-1775b2f4f820",
+        "fromTable": "Reviews",
+        "fromColumn": "ISN",
+        "toTable": "Socks",
+        "toColumn": "ISN"
+      },
+      {
+        "name": "d6ad09e4-b28a-4c79-89a3-d5e3e085cf1c",
+        "fromTable": "Order Lines",
+        "fromColumn": "Email",
+        "toTable": "Customers",
+        "toColumn": "Email"
+      },
+      {
+        "name": "8d6b23b9-64d9-4676-8d81-317e092757a2",
+        "fromTable": "Reviews",
+        "fromColumn": "Email",
+        "toTable": "Customers",
+        "toColumn": "Email"
+      },
+      {
+        "name": "948c2a27-d7d6-49d0-ba35-e42b0b84982e",
+        "fromTable": "Order Lines",
+        "fromColumn": "Size",
+        "toTable": "Sizes",
+        "toColumn": "Size"
+      },
+      {
+        "name": "01451776-d19a-4f13-a831-452e9c09961a",
+        "fromTable": "Order Lines",
+        "fromColumn": "Order_Date",
+        "toTable": "Date",
+        "toColumn": "Date"
+      },
+      {
+        "name": "7d253219-f9b7-4ce4-adc2-3213670a43af",
+        "fromTable": "Reviews",
+        "fromColumn": "Review_Date",
+        "toTable": "Date",
+        "toColumn": "Date"
+      }
+    ],
+    "expressions": [
+      {
+        "name": "DataFolder",
+        "kind": "m",
+        "expression": "\"C:\\SocksRock\\powerbi\\data\\\" meta [IsParameterQuery=true, Type=\"Text\", IsParameterQueryRequired=true]"
+      }
+    ],
+    "annotations": [
+      {
+        "name": "__PBI_TimeIntelligenceEnabled",
+        "value": "0"
+      },
+      {
+        "name": "PBI_QueryOrder",
+        "value": "[\"DataFolder\", \"Order Lines\", \"Socks\", \"Customers\", \"Sizes\", \"Reviews\"]"
+      }
+    ]
+  }
+}
