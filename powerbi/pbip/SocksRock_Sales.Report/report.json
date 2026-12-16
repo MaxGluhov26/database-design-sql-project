@@ -1,0 +1,219 @@
+{
+  "config": "{\"version\": \"5.61\", \"themeCollection\": {\"baseTheme\": {\"name\": \"CY24SU10\", \"version\": \"5.61\", \"type\": 2}}, \"activeSectionIndex\": 0, \"defaultDrillFilterOtherVisuals\": true, \"settings\": {\"useNewFilterPaneExperience\": true, \"allowChangeFilterTypes\": true, \"useStylableVisualContainerHeader\": true, \"exportDataMode\": 1, \"useDefaultAggregateDisplayName\": true, \"useEnhancedTooltips\": true}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "name": "SharedResources",
+        "type": 2,
+        "disabled": false,
+        "items": [
+          {
+            "type": 202,
+            "path": "BaseThemes/CY24SU10.json",
+            "name": "CY24SU10"
+          }
+        ]
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": 0,
+      "name": "c029ad4fe7ba407b91a3",
+      "displayName": "Executive Dashboard",
+      "filters": "[]",
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 10,
+          "y": 5,
+          "z": 0,
+          "width": 900,
+          "height": 60,
+          "config": "{\"name\": \"3ffba90fece844d6b411\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 5, \"z\": 0, \"width\": 900, \"height\": 60}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"SocksRock - Executive Dashboard\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#1F4E79\"}}]}, {\"textRuns\": [{\"value\": \"Company-wide view for senior management: growth, markets and the effect of coupons (2015-2024)\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#595959\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10,
+          "y": 70,
+          "z": 1000,
+          "width": 235,
+          "height": 95,
+          "config": "{\"name\": \"0a063696004a4984bc6e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 70, \"z\": 1000, \"width\": 235, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Order Lines.Revenue\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Revenue\"}, \"Name\": \"Order Lines.Revenue\", \"NativeReferenceName\": \"Revenue\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E79'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"26D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 255,
+          "y": 70,
+          "z": 1000,
+          "width": 235,
+          "height": 95,
+          "config": "{\"name\": \"7c5fa1602261468ea43f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 255, \"y\": 70, \"z\": 1000, \"width\": 235, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Order Lines.Orders\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Orders\"}, \"Name\": \"Order Lines.Orders\", \"NativeReferenceName\": \"Orders\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E79'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"26D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 500,
+          "y": 70,
+          "z": 1000,
+          "width": 235,
+          "height": 95,
+          "config": "{\"name\": \"6c7275ffa16547d4a90d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 500, \"y\": 70, \"z\": 1000, \"width\": 235, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Order Lines.Avg Order Value\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Avg Order Value\"}, \"Name\": \"Order Lines.Avg Order Value\", \"NativeReferenceName\": \"Avg Order Value\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E79'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"26D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 745,
+          "y": 70,
+          "z": 1000,
+          "width": 235,
+          "height": 95,
+          "config": "{\"name\": \"b6a7c23e8870407db27c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 745, \"y\": 70, \"z\": 1000, \"width\": 235, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"Reviews.Avg Rating\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"r\", \"Entity\": \"Reviews\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Avg Rating\"}, \"Name\": \"Reviews.Avg Rating\", \"NativeReferenceName\": \"Avg Rating\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E79'\"}}}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"26D\"}}}}}], \"categoryLabels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1000,
+          "y": 70,
+          "z": 1000,
+          "width": 270,
+          "height": 95,
+          "config": "{\"name\": \"c1a2298ecc1242a3b87e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1000, \"y\": 70, \"z\": 1000, \"width\": 270, \"height\": 95}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Date.Year\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Year\"}, \"Name\": \"Date.Year\", \"NativeReferenceName\": \"Year\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Year'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10,
+          "y": 175,
+          "z": 1000,
+          "width": 625,
+          "height": 265,
+          "config": "{\"name\": \"2a2dc5f2a8cb45efb0c4\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 175, \"z\": 1000, \"width\": 625, \"height\": 265}}], \"singleVisual\": {\"visualType\": \"lineClusteredColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Date.Year\"}], \"Y\": [{\"queryRef\": \"Order Lines.Revenue\"}], \"Y2\": [{\"queryRef\": \"Order Lines.Pairs Sold\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Date\", \"Type\": 0}, {\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Year\"}, \"Name\": \"Date.Year\", \"NativeReferenceName\": \"Year\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Revenue\"}, \"Name\": \"Order Lines.Revenue\", \"NativeReferenceName\": \"Revenue\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Pairs Sold\"}, \"Name\": \"Order Lines.Pairs Sold\", \"NativeReferenceName\": \"Pairs Sold\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E79'\"}}}}}}, \"selector\": {\"metadata\": \"Order Lines.Revenue\"}}, {\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E07B39'\"}}}}}}, \"selector\": {\"metadata\": \"Order Lines.Pairs Sold\"}}], \"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"position\": {\"expr\": {\"Literal\": {\"Value\": \"'Top'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Revenue (columns) and pairs sold (line) by year'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 645,
+          "y": 175,
+          "z": 1000,
+          "width": 625,
+          "height": 265,
+          "config": "{\"name\": \"0695b21f77474df7a5b1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 645, \"y\": 175, \"z\": 1000, \"width\": 625, \"height\": 265}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Order Lines.Country\"}], \"Y\": [{\"queryRef\": \"Order Lines.Revenue\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Country\"}, \"Name\": \"Order Lines.Country\", \"NativeReferenceName\": \"Country\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Revenue\"}, \"Name\": \"Order Lines.Revenue\", \"NativeReferenceName\": \"Revenue\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Revenue\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E79'\"}}}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top 10 countries by revenue'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[{\"name\": \"71f95999b8cd42d39ca4\", \"type\": \"TopN\", \"howCreated\": 1, \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"Order Lines\"}}, \"Property\": \"Country\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"subquery\", \"Expression\": {\"Subquery\": {\"Query\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Country\"}, \"Name\": \"field\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Revenue\"}}}], \"Top\": 10}}}, \"Type\": 2}, {\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Country\"}}], \"Table\": {\"SourceRef\": {\"Source\": \"subquery\"}}}}}]}}]"
+        },
+        {
+          "x": 10,
+          "y": 450,
+          "z": 1000,
+          "width": 625,
+          "height": 262,
+          "config": "{\"name\": \"ebb23311ac7e4b6cacf6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 450, \"z\": 1000, \"width\": 625, \"height\": 262}}], \"singleVisual\": {\"visualType\": \"lineClusteredColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Socks.Style\"}], \"Y\": [{\"queryRef\": \"Order Lines.Revenue\"}], \"Y2\": [{\"queryRef\": \"Order Lines.Pairs Sold\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"Socks\", \"Type\": 0}, {\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Style\"}, \"Name\": \"Socks.Style\", \"NativeReferenceName\": \"Style\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Revenue\"}, \"Name\": \"Order Lines.Revenue\", \"NativeReferenceName\": \"Revenue\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Pairs Sold\"}, \"Name\": \"Order Lines.Pairs Sold\", \"NativeReferenceName\": \"Pairs Sold\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Revenue\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E79'\"}}}}}}, \"selector\": {\"metadata\": \"Order Lines.Revenue\"}}, {\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#E07B39'\"}}}}}}, \"selector\": {\"metadata\": \"Order Lines.Pairs Sold\"}}], \"lineStyles\": [{\"properties\": {\"strokeWidth\": {\"expr\": {\"Literal\": {\"Value\": \"0L\"}}}, \"showMarker\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"markerSize\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}], \"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"position\": {\"expr\": {\"Literal\": {\"Value\": \"'Top'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Top 10 styles: revenue (columns) and pairs sold (markers)'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[{\"name\": \"94382a9bdbf94dfa8324\", \"type\": \"TopN\", \"howCreated\": 1, \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"Socks\"}}, \"Property\": \"Style\"}}, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"subquery\", \"Expression\": {\"Subquery\": {\"Query\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"Socks\", \"Type\": 0}, {\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Style\"}, \"Name\": \"field\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Revenue\"}}}], \"Top\": 10}}}, \"Type\": 2}, {\"Name\": \"s\", \"Entity\": \"Socks\", \"Type\": 0}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Style\"}}], \"Table\": {\"SourceRef\": {\"Source\": \"subquery\"}}}}}]}}]"
+        },
+        {
+          "x": 645,
+          "y": 450,
+          "z": 1000,
+          "width": 625,
+          "height": 262,
+          "config": "{\"name\": \"9ef65bd3ccbc492893ba\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 645, \"y\": 450, \"z\": 1000, \"width\": 625, \"height\": 262}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Date.Year\"}], \"Series\": [{\"queryRef\": \"Order Lines.Coupon Used\"}], \"Y\": [{\"queryRef\": \"Order Lines.Avg Order Value\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Date\", \"Type\": 0}, {\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Year\"}, \"Name\": \"Date.Year\", \"NativeReferenceName\": \"Year\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Coupon Used\"}, \"Name\": \"Order Lines.Coupon Used\", \"NativeReferenceName\": \"Coupon Used\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Avg Order Value\"}, \"Name\": \"Order Lines.Avg Order Value\", \"NativeReferenceName\": \"Avg Order Value\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"legend\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"position\": {\"expr\": {\"Literal\": {\"Value\": \"'Top'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Average order value with and without a coupon'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": 1,
+      "name": "db4dc01ca03148c5bb9c",
+      "displayName": "Operations Report",
+      "filters": "[]",
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "x": 10,
+          "y": 5,
+          "z": 0,
+          "width": 900,
+          "height": 60,
+          "config": "{\"name\": \"c9759bb4dc00429a8ddd\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 5, \"z\": 0, \"width\": 900, \"height\": 60}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": true, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"SocksRock - Operations Report\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"20pt\", \"color\": \"#1F4E79\"}}]}, {\"textRuns\": [{\"value\": \"For production and operations managers: what to produce, in which sizes, and when\", \"textStyle\": {\"fontSize\": \"10pt\", \"color\": \"#595959\"}}]}]}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10,
+          "y": 70,
+          "z": 1000,
+          "width": 300,
+          "height": 70,
+          "config": "{\"name\": \"76d0f78324d948bcbd9e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 70, \"z\": 1000, \"width\": 300, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Date.Year\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Date\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Year\"}, \"Name\": \"Date.Year\", \"NativeReferenceName\": \"Year\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Year'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 320,
+          "y": 70,
+          "z": 1000,
+          "width": 300,
+          "height": 70,
+          "config": "{\"name\": \"e6b66e03ffd14ac7939c\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 320, \"y\": 70, \"z\": 1000, \"width\": 300, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Order Lines.Country\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Country\"}, \"Name\": \"Order Lines.Country\", \"NativeReferenceName\": \"Country\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Country'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 630,
+          "y": 70,
+          "z": 1000,
+          "width": 300,
+          "height": 70,
+          "config": "{\"name\": \"6a91682aec6047d5a777\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 630, \"y\": 70, \"z\": 1000, \"width\": 300, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Order Lines.Coupon Used\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Coupon Used\"}, \"Name\": \"Order Lines.Coupon Used\", \"NativeReferenceName\": \"Coupon Used\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Coupon'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 940,
+          "y": 70,
+          "z": 1000,
+          "width": 330,
+          "height": 70,
+          "config": "{\"name\": \"2b027dd6d9bd4113b72e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 940, \"y\": 70, \"z\": 1000, \"width\": 330, \"height\": 70}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"Sizes.Size\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"z\", \"Entity\": \"Sizes\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"z\"}}, \"Property\": \"Size\"}, \"Name\": \"Sizes.Size\", \"NativeReferenceName\": \"Size\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Dropdown'\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Size'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10,
+          "y": 150,
+          "z": 1000,
+          "width": 620,
+          "height": 562,
+          "config": "{\"name\": \"8f3aceb77d324a44a630\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 150, \"z\": 1000, \"width\": 620, \"height\": 562}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"projections\": {\"Rows\": [{\"queryRef\": \"Socks.Style\"}], \"Columns\": [{\"queryRef\": \"Sizes.Size\"}], \"Values\": [{\"queryRef\": \"Order Lines.Pairs Sold\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"Socks\", \"Type\": 0}, {\"Name\": \"z\", \"Entity\": \"Sizes\", \"Type\": 0}, {\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Style\"}, \"Name\": \"Socks.Style\", \"NativeReferenceName\": \"Style\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"z\"}}, \"Property\": \"Size\"}, \"Name\": \"Sizes.Size\", \"NativeReferenceName\": \"Size\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Pairs Sold\"}, \"Name\": \"Order Lines.Pairs Sold\", \"NativeReferenceName\": \"Pairs Sold\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Style\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Pairs sold by style and size (production plan)'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 640,
+          "y": 150,
+          "z": 1000,
+          "width": 630,
+          "height": 275,
+          "config": "{\"name\": \"d853ea4bbf994da29c58\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 640, \"y\": 150, \"z\": 1000, \"width\": 630, \"height\": 275}}], \"singleVisual\": {\"visualType\": \"lineChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Date.Month\"}], \"Y\": [{\"queryRef\": \"Order Lines.Pairs Sold\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"d\", \"Entity\": \"Date\", \"Type\": 0}, {\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"d\"}}, \"Property\": \"Month\"}, \"Name\": \"Date.Month\", \"NativeReferenceName\": \"Month\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Pairs Sold\"}, \"Name\": \"Order Lines.Pairs Sold\", \"NativeReferenceName\": \"Pairs Sold\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E79'\"}}}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Seasonality: pairs sold by month'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 640,
+          "y": 435,
+          "z": 1000,
+          "width": 270,
+          "height": 277,
+          "config": "{\"name\": \"1b52b29243544a069174\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 640, \"y\": 435, \"z\": 1000, \"width\": 270, \"height\": 277}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"Sizes.Size\"}], \"Y\": [{\"queryRef\": \"Order Lines.Pairs Sold\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"z\", \"Entity\": \"Sizes\", \"Type\": 0}, {\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"z\"}}, \"Property\": \"Size\"}, \"Name\": \"Sizes.Size\", \"NativeReferenceName\": \"Size\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Pairs Sold\"}, \"Name\": \"Order Lines.Pairs Sold\", \"NativeReferenceName\": \"Pairs Sold\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1F4E79'\"}}}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Pairs sold by size'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 920,
+          "y": 435,
+          "z": 1000,
+          "width": 350,
+          "height": 277,
+          "config": "{\"name\": \"504a76e0c7704a6a858a\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 920, \"y\": 435, \"z\": 1000, \"width\": 350, \"height\": 277}}], \"singleVisual\": {\"visualType\": \"tableEx\", \"projections\": {\"Values\": [{\"queryRef\": \"Socks.Style\"}, {\"queryRef\": \"Order Lines.Revenue\"}, {\"queryRef\": \"Order Lines.Pairs Sold\"}, {\"queryRef\": \"Reviews.Avg Rating\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"s\", \"Entity\": \"Socks\", \"Type\": 0}, {\"Name\": \"o\", \"Entity\": \"Order Lines\", \"Type\": 0}, {\"Name\": \"r\", \"Entity\": \"Reviews\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"s\"}}, \"Property\": \"Style\"}, \"Name\": \"Socks.Style\", \"NativeReferenceName\": \"Style\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Revenue\"}, \"Name\": \"Order Lines.Revenue\", \"NativeReferenceName\": \"Revenue\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Pairs Sold\"}, \"Name\": \"Order Lines.Pairs Sold\", \"NativeReferenceName\": \"Pairs Sold\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"r\"}}, \"Property\": \"Avg Rating\"}, \"Name\": \"Reviews.Avg Rating\", \"NativeReferenceName\": \"Avg Rating\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"o\"}}, \"Property\": \"Revenue\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Style performance'\"}}}, \"fontSize\": {\"expr\": {\"Literal\": {\"Value\": \"12D\"}}}, \"bold\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ],
+      "config": "{}",
+      "displayOption": 1,
+      "width": 1280,
+      "height": 720
+    }
+  ]
+}
