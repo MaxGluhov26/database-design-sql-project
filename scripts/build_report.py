@@ -165,7 +165,7 @@ bl(['Cards: revenue ($17.8M), orders (6,890), average order value ($2,581) and a
     'Revenue (columns) and pairs sold (line) by year: revenue grew every year and more than doubled between 2022 and 2024',
     'Top 10 countries by revenue (Myanmar, Bolivia and Belize lead)',
     'Top 10 styles: revenue as columns and pairs sold as markers. Revenue and quantity share one chart without a second chart repeating the same data',
-    'Average order value with and without a coupon, by year',
+    'Average order value with and without a coupon, from 2019 (the years with at least 30 orders in each group)',
     'Year slicer'])
 img('docs/images/powerbi_executive_dashboard.png',6.3)
 d.add_heading('Page 2: Operations Report',2)
