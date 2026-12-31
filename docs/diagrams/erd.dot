@@ -45,18 +45,27 @@ digraph SocksRock {
 
   ORDERS [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
     <tr><td bgcolor="#1f4e79" colspan="2"><font color="white"><b>ORDERS</b></font></td></tr>
-    <tr><td align="left"><b>PK</b></td><td align="left">Order_Number  INT</td></tr>
+    <tr><td align="left"><b>PK</b></td><td port="pk" align="left">Order_Number  INT</td></tr>
     <tr><td></td><td align="left">Order_Date  DATE</td></tr>
     <tr><td port="country" align="left">FK</td><td align="left">Country  VARCHAR(60)</td></tr>
     <tr><td></td><td align="left">City / Street / House_Number</td></tr>
     <tr><td></td><td align="left">Comment  VARCHAR(250)</td></tr>
-    <tr><td port="card" align="left">FK</td><td align="left">Card_Number  VARCHAR(16)</td></tr>
+    <tr><td port="coupon" align="left">FK</td><td align="left">Coupon  VARCHAR(20)</td></tr>
+    <tr><td port="card" align="left">FK</td><td align="left">Card_ID  INT</td></tr>
     <tr><td port="cart" align="left">FK</td><td align="left">Email, Cart</td></tr></table>>];
 
   CREDIT_CARDS [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
     <tr><td bgcolor="#1f4e79" colspan="2"><font color="white"><b>CREDIT_CARDS</b></font></td></tr>
-    <tr><td align="left"><b>PK</b></td><td port="pk" align="left">Card_Number  VARCHAR(16)</td></tr>
+    <tr><td align="left"><b>PK</b></td><td port="pk" align="left">Card_ID  INT</td></tr>
+    <tr><td></td><td align="left">Last_Four  CHAR(4)</td></tr>
     <tr><td></td><td align="left">Expiration_Date  DATE</td></tr></table>>];
+
+  ORDER_ITEMS [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
+    <tr><td bgcolor="#1f4e79" colspan="2"><font color="white"><b>ORDER_ITEMS</b></font></td></tr>
+    <tr><td port="order" align="left"><b>PK, FK</b></td><td align="left">Order_Number</td></tr>
+    <tr><td port="sock" align="left"><b>PK, FK</b></td><td align="left">ISN, Custom</td></tr>
+    <tr><td></td><td align="left">Quantity  INT  (&gt;= 12)</td></tr>
+    <tr><td></td><td align="left">Unit_Price  MONEY  (at checkout)</td></tr></table>>];
 
   REVIEWS [label=<<table border="0" cellborder="1" cellspacing="0" cellpadding="4">
     <tr><td bgcolor="#1f4e79" colspan="2"><font color="white"><b>REVIEWS</b></font></td></tr>
@@ -78,6 +87,7 @@ digraph SocksRock {
   { rank=same; SOCKS; ACCOUNTS; CREDIT_CARDS; SIZES; COLORS; COUPONS; COUNTRIES; }
   { rank=same; CUSTOM_SOCKS; CARTS; REVIEWS; }
   { rank=same; CART_ITEMS; ORDERS; }
+  { rank=same; ORDER_ITEMS; }
 
   // ---------- relationships: arrowtail = parent side, arrowhead = child side ----------
   SOCKS:pk:e        -> CUSTOM_SOCKS:pk:w   [arrowtail=teetee, arrowhead=crowodot, label="customised as"];
@@ -91,5 +101,8 @@ digraph SocksRock {
   SIZES:pk:e        -> CUSTOM_SOCKS:size:w [arrowtail=teetee, arrowhead=crowodot, style=dashed];
   COLORS:pk:e       -> CUSTOM_SOCKS:color:w[arrowtail=teetee, arrowhead=crowodot, style=dashed];
   COUPONS:pk:e      -> CARTS:coupon:w      [arrowtail=odottee, arrowhead=crowodot, style=dashed];
+  ORDERS:pk:e       -> ORDER_ITEMS:order:w  [arrowtail=teetee, arrowhead=crowtee,  label="records"];
+  CUSTOM_SOCKS:out:e -> ORDER_ITEMS:sock:w  [arrowtail=teetee, arrowhead=crowodot, label="sold as"];
+  COUPONS:pk:e      -> ORDERS:coupon:w     [arrowtail=odottee, arrowhead=crowodot, style=dashed];
   COUNTRIES:pk:e    -> ORDERS:country:w    [arrowtail=teetee, arrowhead=crowodot, style=dashed];
 }

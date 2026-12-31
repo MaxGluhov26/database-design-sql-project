@@ -3,11 +3,11 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 81820707,225535,Medium,Neon Pink,Blue,Olive,Happy,https://example.com/product/2736
 64645061,657106,X-Large,Black,Bubblegum Pink,Neon Blue,Li,https://example.com/product/2773
 99928412,539835,X-Small,Neon Pink,Kelly Green,Silver,Smile,https://example.com/product/6279
-50674552,241991,Large,Naby,Silver,Bubblegum Pink,Li,https://example.com/product/4322
-70975415,827855,Large,Naby,Sky,,Li,
+50674552,241991,Large,Navy,Silver,Bubblegum Pink,Li,https://example.com/product/4322
+70975415,827855,Large,Navy,Sky,,Li,
 83600469,912660,X-Large,White,Lime,Olive,Li,https://example.com/product/2271
 36262836,830141,Large,Blue,Sky,,Li,https://example.com/product/8634
-30333370,865979,Small,Forest,Grey,Naby,oops,https://example.com/product/7465
+30333370,865979,Small,Forest,Grey,Navy,oops,https://example.com/product/7465
 70975415,215679,Large,Olive,Texas Orange,Neon Green,chips,
 99928412,786676,Medium,Vegas Gold,,Orange,Pea,https://example.com/product/3625
 64645061,623443,X-Small,Neon Orange,White,Kelly Green,Love,https://example.com/product/7465
@@ -18,7 +18,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 14388603,551186,Small,Vegas Gold,Vegas Gold,Grey,nono,
 50674552,141387,Large,Texas Orange,Athletic Gold,Lime,euro,https://example.com/product/7899
 89735991,698656,X-Large,Kelly Green,Olive,Blue,euro,https://example.com/product/3625
-87752455,876211,X-Large,Naby,Cardinal,Graphite,nono,
+87752455,876211,X-Large,Navy,Cardinal,Graphite,nono,
 47962050,946747,Small,Maroon,Grey,Maroon,oops,https://example.com/product/9086
 51755383,132455,X-Large,Neon Green,Scarlet,Neon Orange,Peace,https://example.com/product/9366
 68960830,494975,X-Small,Grey,,,Peace,https://example.com/product/6279
@@ -26,7 +26,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 16573393,484854,Medium,Lime,Olive,Neon Yellow,Li,https://example.com/product/3625
 14405519,100821,Small,Cardinal,,Texas Orange,oops,https://example.com/product/6279
 26616684,245945,Medium,Silver,Texas Orange,Marlin Teal,,https://example.com/product/7899
-97225401,125096,Small,Naby,Blue,Olive,Lov,https://example.com/product/3130
+97225401,125096,Small,Navy,Blue,Olive,Lov,https://example.com/product/3130
 82313200,253576,Medium,Neon Green,Teal,Neon Blue,Lov,https://example.com/product/4242
 81820707,785484,Large,Silver,,Vegas Gold,euro,
 14405519,343505,X-Large,Kelly Green,Graphite,Forest,Happy,https://example.com/product/8634
@@ -34,7 +34,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 47962050,179102,Medium,Neon Blue,Brown,Neon Yellow,bob,https://example.com/product/6279
 57210977,253047,Small,Neon Pink,Neon Green,,bob,https://example.com/product/9086
 26512149,983365,Large,Marlin Teal,Orange,Sky,Smile,https://example.com/product/4918
-14388603,429645,Medium,Neon Yellow,Texas Orange,Naby,oops,https://example.com/product/9086
+14388603,429645,Medium,Neon Yellow,Texas Orange,Navy,oops,https://example.com/product/9086
 81820707,912732,Small,Vegas Gold,Neon Blue,Kelly Green,chips,https://example.com/product/4322
 96504764,108591,Large,Purple,Neon Yellow,Scarlet,Happy,https://example.com/product/2271
 57210977,137629,X-Small,Teal,Lime,Black,Happy,https://example.com/product/1948
@@ -45,12 +45,12 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 96504764,334463,Large,Athletic Gold,Neon Yellow,Neon Orange,oops,https://example.com/product/9592
 57559343,808732,Medium,Kelly Green,Teal,Cardinal,Happy,
 35784485,677778,Medium,Olive,Neon Pink,Bubblegum Pink,Peace,https://example.com/product/9366
-16573393,508170,Large,Cardinal,Orange,Naby,euro,https://example.com/product/3625
+16573393,508170,Large,Cardinal,Orange,Navy,euro,https://example.com/product/3625
 36262836,871527,Small,Lime,Teal,Kelly Green,Smile,https://example.com/product/8634
 89735991,670991,Medium,Neon Green,Grey,Texas Orange,chips,https://example.com/product/2271
 30333370,451738,X-Small,Black,Brown,Grey,Lov,
 16573393,425091,X-Small,Cardinal,Cardinal,Neon Pink,Love,https://example.com/product/9086
-81820707,963630,Medium,Naby,Neon Orange,Olive,Smile,https://example.com/product/2736
+81820707,963630,Medium,Navy,Neon Orange,Olive,Smile,https://example.com/product/2736
 61972249,574031,Large,White,Graphite,Marlin Teal,euro,https://example.com/product/1948
 30333370,119845,Large,Brown,Neon Blue,Yellow,Lov,https://example.com/product/7465
 78804273,205703,X-Large,White,Neon Blue,Lime,Li,https://example.com/product/9086
@@ -64,14 +64,14 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 87752455,323305,X-Small,Blue,Texas Orange,Cardinal,euro,https://example.com/product/9366
 83600469,145735,Large,Brown,Neon Blue,Lime,dove,https://example.com/product/9366
 99928412,268516,X-Small,Olive,Neon Pink,Brown,bob,https://example.com/product/4918
-70975415,412271,X-Small,Blue,Neon Green,Naby,Happy,https://example.com/product/4918
+70975415,412271,X-Small,Blue,Neon Green,Navy,Happy,https://example.com/product/4918
 82635591,531358,Large,Silver,Texas Orange,Brown,Peace,
 97225401,315902,X-Large,Scarlet,Olive,Neon Pink,Hello,https://example.com/product/2736
 89735991,758509,X-Large,Teal,Bubblegum Pink,Kelly Green,chips,https://example.com/product/9086
 29982865,661507,X-Large,Neon Pink,Texas Orange,Texas Orange,bob,https://example.com/product/7899
 14405519,498946,Large,Silver,Bubblegum Pink,Dark Navy,Pea,https://example.com/product/2271
 82635591,102516,X-Small,Teal,Scarlet,Orange,Pea,https://example.com/product/8634
-64645061,150016,Medium,White,White,Naby,Smile,https://example.com/product/9086
+64645061,150016,Medium,White,White,Navy,Smile,https://example.com/product/9086
 61972249,788528,X-Large,Neon Pink,Sky,Cardinal,bob,https://example.com/product/9086
 16573393,656830,Small,Neon Pink,Dark Navy,Maroon,Lov,https://example.com/product/2736
 29982865,994715,Large,Bubblegum Pink,Brown,Teal,Hello,https://example.com/product/6279
@@ -115,7 +115,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 96504764,123274,X-Large,Maroon,White,Neon Pink,,https://example.com/product/7465
 68960830,388147,Small,Neon Green,Neon Blue,Kelly Green,bob,https://example.com/product/4242
 64645061,559901,Medium,Orange,Graphite,Teal,Happy,https://example.com/product/3625
-87752455,516000,Small,Neon Yellow,Naby,Naby,Peace,https://example.com/product/9086
+87752455,516000,Small,Neon Yellow,Navy,Navy,Peace,https://example.com/product/9086
 36262836,133530,X-Large,Black,Neon Green,Marlin Teal,Li,https://example.com/product/9592
 57559343,707595,Small,Purple,Forest,Athletic Gold,dove,https://example.com/product/2271
 57210977,497863,X-Large,Brown,,Sky,nono,https://example.com/product/9592
@@ -145,28 +145,28 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 83600469,288430,Medium,Orange,Dark Navy,Maroon,Li,https://example.com/product/4242
 47962050,560466,X-Small,Silver,Neon Pink,Neon Blue,Pea,
 99928412,414886,Medium,Purple,Neon Orange,Neon Green,Peace,https://example.com/product/7465
-29982865,727124,Large,Naby,Athletic Gold,Neon Yellow,,https://example.com/product/7899
+29982865,727124,Large,Navy,Athletic Gold,Neon Yellow,,https://example.com/product/7899
 89735991,410545,Small,Bubblegum Pink,White,Forest,Peace,https://example.com/product/3625
 87752455,316138,Large,Purple,Neon Green,Olive,Lov,https://example.com/product/8634
 76531484,623933,Large,Olive,White,,euro,https://example.com/product/7465
 87752455,683924,X-Large,Dark Navy,Kelly Green,Teal,Love,https://example.com/product/2773
 26616684,964990,Large,Texas Orange,Purple,Olive,nono,https://example.com/product/3625
-68960830,917259,X-Small,Neon Pink,Neon Pink,Naby,Smile,https://example.com/product/9592
+68960830,917259,X-Small,Neon Pink,Neon Pink,Navy,Smile,https://example.com/product/9592
 82313200,905664,X-Large,Neon Orange,Black,Kelly Green,Lov,https://example.com/product/2271
 99928412,833158,Small,Lime,Lime,Black,Peace,
 76531484,188685,Medium,Maroon,Teal,Purple,Love,https://example.com/product/3625
 26512149,344016,Small,Dark Navy,Neon Green,Teal,Love,https://example.com/product/2736
-64645061,335436,X-Large,Neon Orange,Naby,Cardinal,,https://example.com/product/4918
+64645061,335436,X-Large,Neon Orange,Navy,Cardinal,,https://example.com/product/4918
 61972249,181056,X-Small,Scarlet,Texas Orange,Purple,Pea,https://example.com/product/4918
 87752455,528286,X-Small,Neon Pink,Neon Blue,Sky,Peace,https://example.com/product/4673
 70975415,238836,Small,Forest,Teal,Dark Navy,euro,https://example.com/product/7465
 81820707,598922,Large,Maroon,Graphite,Orange,Smile,https://example.com/product/7465
-82635591,929105,X-Large,Purple,Naby,Sky,Happy,https://example.com/product/2736
+82635591,929105,X-Large,Purple,Navy,Sky,Happy,https://example.com/product/2736
 89735991,496308,X-Small,Olive,Athletic Gold,Olive,dove,https://example.com/product/4673
 29982865,508009,X-Small,Marlin Teal,Maroon,Neon Blue,Love,
 70975415,965195,X-Large,Athletic Gold,Teal,Silver,euro,https://example.com/product/2271
 36262836,883168,Medium,Maroon,Teal,Silver,Peace,https://example.com/product/6279
-26512149,915543,Large,Neon Blue,White,Naby,chips,
+26512149,915543,Large,Neon Blue,White,Navy,chips,
 89171469,736021,Small,Dark Navy,Sky,Olive,oops,
 26512149,215980,Medium,Neon Yellow,Purple,,Hello,https://example.com/product/9592
 76531484,575716,Small,Brown,Marlin Teal,Blue,Happy,https://example.com/product/6279
@@ -178,11 +178,11 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 29982865,950636,Large,Teal,White,Cardinal,chips,https://example.com/product/3130
 89171469,741403,X-Small,Lime,Neon Blue,Yellow,Lov,https://example.com/product/9366
 35784485,190008,X-Large,Yellow,Vegas Gold,Purple,Pea,https://example.com/product/4918
-97225401,260521,Large,Neon Green,Sky,Naby,nono,https://example.com/product/9592
+97225401,260521,Large,Neon Green,Sky,Navy,nono,https://example.com/product/9592
 61972249,689760,X-Large,Yellow,Bubblegum Pink,Texas Orange,Smile,https://example.com/product/7899
 35784485,829174,X-Large,Bubblegum Pink,White,Olive,Pea,https://example.com/product/9366
-64645061,223932,Small,Neon Blue,Naby,Athletic Gold,Love,https://example.com/product/9366
-76531484,132246,Small,White,Dark Navy,Naby,Hello,https://example.com/product/9592
+64645061,223932,Small,Neon Blue,Navy,Athletic Gold,Love,https://example.com/product/9366
+76531484,132246,Small,White,Dark Navy,Navy,Hello,https://example.com/product/9592
 47962050,342924,X-Small,Texas Orange,Texas Orange,Maroon,,https://example.com/product/6279
 16573393,108060,Medium,Yellow,Silver,Brown,euro,https://example.com/product/4242
 50674552,914062,Medium,Dark Navy,Athletic Gold,Purple,dove,https://example.com/product/9592
@@ -197,7 +197,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 82313200,732088,Large,Marlin Teal,Grey,Lime,dove,https://example.com/product/4322
 99928412,625771,Large,Brown,Athletic Gold,Vegas Gold,Happy,https://example.com/product/9592
 35784485,718628,Large,Texas Orange,Neon Yellow,Kelly Green,Li,https://example.com/product/2271
-29982865,575721,X-Large,Neon Green,Naby,Dark Navy,Happy,
+29982865,575721,X-Large,Neon Green,Navy,Dark Navy,Happy,
 89171469,137976,Small,Kelly Green,Marlin Teal,Purple,Smile,https://example.com/product/7899
 16573393,906925,X-Large,Neon Pink,Teal,Teal,Smile,https://example.com/product/4242
 57210977,847937,Medium,Sky,Black,White,Happy,https://example.com/product/4673
@@ -211,14 +211,14 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 61972249,577046,Medium,Olive,Silver,Neon Green,Li,https://example.com/product/9086
 57210977,139993,Large,Scarlet,Orange,,Love,
 82313200,334013,Small,Yellow,Grey,White,dove,
-14405519,361987,X-Large,Cardinal,Naby,Scarlet,Pea,https://example.com/product/9592
+14405519,361987,X-Large,Cardinal,Navy,Scarlet,Pea,https://example.com/product/9592
 82635591,304297,X-Small,Lime,Olive,Texas Orange,bob,https://example.com/product/3625
 82635591,937948,Medium,Neon Pink,Forest,Grey,Pea,
 30333370,242506,X-Small,Kelly Green,Brown,Graphite,Pea,https://example.com/product/6279
 30333370,535605,Small,Purple,Dark Navy,Vegas Gold,Lov,https://example.com/product/4673
 97225401,206313,X-Large,White,Purple,Brown,Lov,https://example.com/product/2736
 30333370,630221,Medium,Lime,Forest,Neon Orange,Hello,https://example.com/product/4322
-57210977,436218,Large,Orange,Bubblegum Pink,Naby,Happy,https://example.com/product/4918
+57210977,436218,Large,Orange,Bubblegum Pink,Navy,Happy,https://example.com/product/4918
 68960830,473996,Small,Blue,Neon Pink,Graphite,Li,https://example.com/product/6279
 35784485,951524,X-Small,Grey,Olive,Teal,nono,https://example.com/product/2271
 50674552,885169,Large,Vegas Gold,Neon Yellow,Dark Navy,dove,https://example.com/product/4673
@@ -238,12 +238,12 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 26512149,834657,Medium,Neon Blue,Neon Green,Scarlet,,https://example.com/product/4673
 87752455,620345,Medium,Dark Navy,Cardinal,Neon Orange,,https://example.com/product/6279
 68960830,876480,X-Large,Orange,Purple,Texas Orange,euro,
-89171469,976044,Large,Naby,Maroon,Cardinal,,https://example.com/product/6279
+89171469,976044,Large,Navy,Maroon,Cardinal,,https://example.com/product/6279
 35784485,578819,Medium,Purple,Athletic Gold,Silver,,https://example.com/product/7465
 14388603,305824,Small,Vegas Gold,Yellow,Kelly Green,Smile,https://example.com/product/4322
 89735991,501067,X-Large,Dark Navy,Purple,Neon Yellow,dove,https://example.com/product/4322
 57559343,823104,Large,Silver,Neon Blue,Brown,,https://example.com/product/9592
-76531484,453883,Medium,Naby,Sky,Vegas Gold,Pea,https://example.com/product/4322
+76531484,453883,Medium,Navy,Sky,Vegas Gold,Pea,https://example.com/product/4322
 26616684,703692,X-Small,Blue,Neon Blue,Marlin Teal,Happy,https://example.com/product/9366
 14388603,765709,X-Small,Cardinal,Neon Pink,Orange,nono,https://example.com/product/7465
 64645061,382429,X-Small,Forest,Neon Pink,Neon Blue,Hello,https://example.com/product/9086
@@ -271,10 +271,10 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 81820707,569047,Medium,Kelly Green,Graphite,Vegas Gold,Love,https://example.com/product/9366
 64645061,724833,Medium,Grey,Neon Pink,Neon Orange,Love,https://example.com/product/9592
 14405519,246505,X-Small,Neon Yellow,Marlin Teal,Neon Orange,nono,
-89735991,518038,Medium,Grey,Naby,Vegas Gold,euro,https://example.com/product/4918
+89735991,518038,Medium,Grey,Navy,Vegas Gold,euro,https://example.com/product/4918
 89735991,553655,X-Small,Scarlet,Kelly Green,Vegas Gold,bob,https://example.com/product/9086
 82635591,734032,Small,Purple,Athletic Gold,Purple,,https://example.com/product/2271
-36262836,454978,X-Large,Graphite,Naby,Brown,nono,https://example.com/product/9086
+36262836,454978,X-Large,Graphite,Navy,Brown,nono,https://example.com/product/9086
 78804273,770417,Small,Maroon,Orange,Purple,chips,https://example.com/product/3130
 89735991,956087,Medium,Vegas Gold,Bubblegum Pink,Purple,Happy,https://example.com/product/4242
 29982865,633232,Small,Brown,Neon Yellow,Orange,Lov,
@@ -296,9 +296,9 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 30333370,276855,X-Small,Scarlet,Black,Olive,Hello,https://example.com/product/9086
 14405519,786594,Medium,Sky,Black,Vegas Gold,bob,https://example.com/product/4918
 35784485,605436,Small,Neon Blue,Teal,Scarlet,Peace,https://example.com/product/9366
-29982865,561800,X-Small,White,Naby,Kelly Green,Hello,https://example.com/product/2773
+29982865,561800,X-Small,White,Navy,Kelly Green,Hello,https://example.com/product/2773
 78804273,850343,Small,Brown,Lime,Lime,Happy,https://example.com/product/4242
-82635591,228964,X-Small,Forest,Naby,,bob,https://example.com/product/9086
+82635591,228964,X-Small,Forest,Navy,,bob,https://example.com/product/9086
 96504764,505184,Medium,Lime,,Teal,euro,https://example.com/product/9366
 96504764,330837,Large,Grey,Olive,Brown,euro,https://example.com/product/4242
 96504764,115006,Small,Black,Neon Green,Bubblegum Pink,dove,https://example.com/product/2271
@@ -321,8 +321,8 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 16573393,185701,X-Large,Kelly Green,Neon Green,Grey,Pea,https://example.com/product/1948
 26616684,964239,Large,Olive,Blue,Silver,Peace,https://example.com/product/1948
 76531484,274508,X-Large,Cardinal,Cardinal,Grey,bob,https://example.com/product/7899
-99928412,194429,Large,Naby,Black,Silver,Pea,
-96504764,145084,X-Large,Naby,Cardinal,Neon Yellow,Lov,https://example.com/product/4322
+99928412,194429,Large,Navy,Black,Silver,Pea,
+96504764,145084,X-Large,Navy,Cardinal,Neon Yellow,Lov,https://example.com/product/4322
 76531484,675445,Medium,Cardinal,Orange,Blue,Li,https://example.com/product/9366
 81820707,908526,X-Large,Lime,Teal,Bubblegum Pink,oops,https://example.com/product/3625
 57210977,145089,Medium,Purple,Brown,Neon Orange,,https://example.com/product/7465
@@ -331,7 +331,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 47962050,621335,X-Small,Graphite,,Bubblegum Pink,dove,https://example.com/product/2271
 61972249,670610,Medium,Scarlet,Marlin Teal,Sky,Happy,https://example.com/product/4673
 89171469,707517,X-Small,Scarlet,Sky,Vegas Gold,Lov,https://example.com/product/4242
-87752455,110249,X-Large,Yellow,Teal,Naby,Lov,https://example.com/product/9086
+87752455,110249,X-Large,Yellow,Teal,Navy,Lov,https://example.com/product/9086
 76531484,356698,Medium,Neon Yellow,Yellow,,Lov,https://example.com/product/8634
 82635591,353988,X-Large,Lime,,Vegas Gold,Love,https://example.com/product/4242
 64645061,436362,X-Large,Brown,Olive,Teal,Hello,https://example.com/product/2271
@@ -347,7 +347,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 26512149,775594,Large,Silver,Silver,Yellow,Smile,https://example.com/product/3130
 78804273,637597,Large,Forest,Cardinal,Graphite,Peace,https://example.com/product/4673
 87752455,344759,Small,Neon Blue,Purple,,Hello,https://example.com/product/7899
-47962050,288933,X-Large,Marlin Teal,Neon Orange,Naby,,https://example.com/product/7899
+47962050,288933,X-Large,Marlin Teal,Neon Orange,Navy,,https://example.com/product/7899
 14405519,892184,Large,Neon Green,Cardinal,Neon Orange,Hello,https://example.com/product/2736
 57559343,517585,X-Small,Silver,Brown,Olive,nono,https://example.com/product/3130
 76531484,232112,Small,Grey,Cardinal,Blue,Li,
@@ -356,7 +356,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 68960830,779097,X-Large,Cardinal,Purple,Maroon,Peace,https://example.com/product/4322
 57559343,669852,Small,Brown,Graphite,Texas Orange,Happy,https://example.com/product/3130
 16573393,197769,Large,Neon Pink,Kelly Green,Neon Orange,Peace,https://example.com/product/6279
-89171469,444261,Medium,Naby,Sky,,Lov,https://example.com/product/6279
+89171469,444261,Medium,Navy,Sky,,Lov,https://example.com/product/6279
 57210977,685360,Small,Texas Orange,Brown,Neon Orange,chips,https://example.com/product/7465
 76531484,991510,Small,Texas Orange,Neon Yellow,Texas Orange,chips,
 99928412,231863,Large,Maroon,Grey,Neon Pink,oops,https://example.com/product/8634
@@ -367,7 +367,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 99928412,380256,Small,Athletic Gold,Neon Blue,Teal,nono,https://example.com/product/6279
 82635591,751431,X-Large,Purple,Neon Green,Dark Navy,Smile,https://example.com/product/3130
 29982865,918349,Small,Scarlet,Grey,Silver,Happy,https://example.com/product/8634
-36262836,483014,X-Large,Neon Yellow,Sky,Naby,Happy,https://example.com/product/4918
+36262836,483014,X-Large,Neon Yellow,Sky,Navy,Happy,https://example.com/product/4918
 29982865,207897,X-Small,Blue,Silver,,,https://example.com/product/3625
 78804273,732708,Small,Athletic Gold,Sky,Maroon,Hello,https://example.com/product/2736
 70975415,385175,Large,Vegas Gold,Athletic Gold,Vegas Gold,Pea,https://example.com/product/9592
@@ -383,13 +383,13 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 89171469,399802,Large,Blue,Lime,Marlin Teal,nono,https://example.com/product/4673
 89171469,768679,Large,Neon Pink,Brown,Texas Orange,oops,https://example.com/product/9086
 61972249,918454,X-Large,Purple,Neon Blue,Neon Yellow,chips,https://example.com/product/7899
-14388603,966751,Large,Dark Navy,Naby,Kelly Green,dove,
+14388603,966751,Large,Dark Navy,Navy,Kelly Green,dove,
 57559343,455845,Small,Purple,Grey,Orange,Peace,https://example.com/product/7899
 64645061,316261,Small,Olive,Cardinal,Neon Yellow,Love,https://example.com/product/6279
 99928412,429483,Medium,White,Purple,Neon Green,bob,https://example.com/product/9366
 97225401,188295,Small,Yellow,Silver,Neon Orange,Smile,https://example.com/product/4242
-35784485,445264,X-Large,Teal,Graphite,Naby,Happy,https://example.com/product/7465
-82313200,623747,Small,Black,Naby,Maroon,dove,https://example.com/product/1948
+35784485,445264,X-Large,Teal,Graphite,Navy,Happy,https://example.com/product/7465
+82313200,623747,Small,Black,Navy,Maroon,dove,https://example.com/product/1948
 26616684,480037,X-Small,Teal,Kelly Green,Grey,Smile,https://example.com/product/9592
 87752455,117491,Large,White,Neon Green,Athletic Gold,euro,https://example.com/product/9366
 82313200,396842,Small,Sky,Forest,Kelly Green,euro,https://example.com/product/6279
@@ -418,7 +418,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 57559343,626614,Large,Black,Purple,Texas Orange,Smile,https://example.com/product/2773
 57559343,565481,Medium,Yellow,Purple,Maroon,Love,https://example.com/product/2736
 14405519,384104,X-Large,Neon Blue,Texas Orange,Neon Yellow,chips,
-82635591,361926,X-Small,Neon Green,Naby,Marlin Teal,Love,https://example.com/product/2736
+82635591,361926,X-Small,Neon Green,Navy,Marlin Teal,Love,https://example.com/product/2736
 50674552,733486,X-Small,Grey,Bubblegum Pink,Texas Orange,Lov,https://example.com/product/8634
 81820707,562545,Large,Vegas Gold,Neon Blue,Blue,dove,https://example.com/product/8634
 87752455,846488,Medium,Neon Yellow,Orange,Neon Yellow,dove,
@@ -431,7 +431,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 26616684,310282,X-Large,Vegas Gold,Grey,Kelly Green,Lov,https://example.com/product/8634
 26512149,322458,Small,Olive,Cardinal,Neon Blue,Love,
 89171469,333698,Large,Graphite,Neon Green,Bubblegum Pink,bob,
-64645061,895767,Medium,Naby,Silver,Neon Yellow,Happy,https://example.com/product/9366
+64645061,895767,Medium,Navy,Silver,Neon Yellow,Happy,https://example.com/product/9366
 57559343,573030,Small,Dark Navy,Neon Blue,Neon Blue,Hello,
 29982865,698345,X-Small,Vegas Gold,Sky,Neon Blue,Hello,
 26512149,436033,Medium,Cardinal,Grey,Black,Hello,https://example.com/product/3625
@@ -441,7 +441,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 82635591,198611,Small,Orange,Lime,Blue,euro,
 76531484,287475,X-Small,Bubblegum Pink,Sky,Maroon,nono,https://example.com/product/9086
 14388603,961083,X-Small,Neon Green,Texas Orange,White,oops,https://example.com/product/2773
-14405519,851254,X-Small,Yellow,Maroon,Naby,chips,https://example.com/product/2736
+14405519,851254,X-Small,Yellow,Maroon,Navy,chips,https://example.com/product/2736
 14405519,182586,X-Large,Dark Navy,Lime,Dark Navy,euro,
 26616684,641921,Medium,Lime,Grey,Graphite,euro,https://example.com/product/2271
 89171469,295742,Large,Neon Orange,Teal,Neon Green,chips,https://example.com/product/7899
@@ -453,7 +453,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 50674552,486663,Small,Purple,Neon Pink,Grey,,https://example.com/product/3625
 81820707,433564,X-Large,Olive,Maroon,Kelly Green,,
 57559343,108909,Small,Neon Green,Purple,Texas Orange,Love,https://example.com/product/2736
-57210977,578958,Small,Neon Green,Black,Naby,,https://example.com/product/9086
+57210977,578958,Small,Neon Green,Black,Navy,,https://example.com/product/9086
 82313200,226441,X-Small,Grey,Athletic Gold,Athletic Gold,dove,https://example.com/product/3130
 76531484,544869,X-Large,Sky,Black,Neon Blue,chips,https://example.com/product/8634
 14405519,578725,Small,Neon Yellow,Neon Green,Teal,Happy,
@@ -468,7 +468,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 64645061,433668,X-Large,Athletic Gold,Grey,Black,Smile,https://example.com/product/8634
 70975415,393539,X-Large,Teal,Black,Scarlet,Li,https://example.com/product/3625
 96504764,115562,X-Large,Scarlet,Brown,Lime,Peace,
-64645061,384008,Medium,Maroon,Naby,Sky,Pea,https://example.com/product/4918
+64645061,384008,Medium,Maroon,Navy,Sky,Pea,https://example.com/product/4918
 81820707,379131,X-Small,Bubblegum Pink,Neon Green,Maroon,,https://example.com/product/3130
 87752455,645466,X-Large,Kelly Green,Brown,Neon Green,dove,https://example.com/product/4242
 83600469,260664,X-Small,Yellow,Texas Orange,Yellow,nono,https://example.com/product/3130
@@ -477,9 +477,9 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 78804273,962540,Small,Black,Olive,Dark Navy,Pea,https://example.com/product/2271
 87752455,752109,Medium,Silver,Brown,Bubblegum Pink,Hello,https://example.com/product/3625
 78804273,826236,Small,Neon Yellow,Neon Orange,White,Hello,https://example.com/product/2773
-35784485,773949,X-Large,Sky,Scarlet,Naby,dove,
+35784485,773949,X-Large,Sky,Scarlet,Navy,dove,
 89735991,364987,Small,Texas Orange,Marlin Teal,Dark Navy,oops,https://example.com/product/4322
-57210977,213726,X-Small,Athletic Gold,,Naby,Li,https://example.com/product/3625
+57210977,213726,X-Small,Athletic Gold,,Navy,Li,https://example.com/product/3625
 89171469,902124,X-Small,Blue,Neon Yellow,Kelly Green,Love,https://example.com/product/6279
 26512149,703356,X-Large,Grey,Vegas Gold,Maroon,nono,https://example.com/product/7899
 26616684,307960,Medium,Yellow,Athletic Gold,Texas Orange,bob,https://example.com/product/1948
@@ -488,7 +488,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 14405519,541048,X-Large,Bubblegum Pink,Forest,Purple,Happy,https://example.com/product/4673
 82313200,955665,Medium,Cardinal,Black,Kelly Green,Happy,https://example.com/product/9366
 76531484,815617,Medium,Blue,Graphite,Neon Yellow,Pea,https://example.com/product/9086
-87752455,753016,X-Large,Naby,Neon Orange,Vegas Gold,Lov,https://example.com/product/7899
+87752455,753016,X-Large,Navy,Neon Orange,Vegas Gold,Lov,https://example.com/product/7899
 87752455,441318,Small,Athletic Gold,Silver,Vegas Gold,dove,https://example.com/product/3130
 29982865,160579,Small,Graphite,Sky,Orange,euro,https://example.com/product/8634
 57559343,220573,X-Small,Vegas Gold,Orange,Teal,bob,https://example.com/product/4242
@@ -512,7 +512,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 35784485,986558,Large,Brown,White,Forest,bob,https://example.com/product/9592
 82313200,544091,Large,Neon Green,Silver,Vegas Gold,Li,https://example.com/product/4242
 99928412,950525,Medium,Vegas Gold,Silver,,euro,https://example.com/product/3130
-57559343,652388,X-Large,White,Black,Naby,Happy,https://example.com/product/4918
+57559343,652388,X-Large,White,Black,Navy,Happy,https://example.com/product/4918
 81820707,852847,Small,Dark Navy,Texas Orange,Brown,bob,https://example.com/product/4242
 64645061,718007,X-Small,Bubblegum Pink,Yellow,Neon Orange,Happy,
 78804273,410633,Medium,Texas Orange,Silver,Olive,Li,https://example.com/product/9592
@@ -531,7 +531,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 89171469,423521,X-Large,Yellow,Yellow,Graphite,euro,https://example.com/product/9086
 51755383,263085,Medium,Vegas Gold,Athletic Gold,Neon Blue,euro,https://example.com/product/4242
 35784485,916901,Large,Bubblegum Pink,Graphite,Neon Green,Lov,https://example.com/product/3625
-89735991,851544,Medium,Brown,Forest,Naby,Lov,https://example.com/product/3625
+89735991,851544,Medium,Brown,Forest,Navy,Lov,https://example.com/product/3625
 36262836,596878,X-Small,Neon Blue,Texas Orange,,Lov,https://example.com/product/3130
 16573393,575063,Small,Silver,Black,,euro,https://example.com/product/3130
 29982865,393529,Medium,Kelly Green,Neon Blue,Teal,Li,
@@ -559,28 +559,28 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 14405519,442590,Large,Scarlet,Silver,Black,dove,https://example.com/product/3130
 89735991,652276,X-Large,Olive,Neon Yellow,Grey,Lov,https://example.com/product/9592
 89735991,651538,X-Small,Olive,Grey,Neon Blue,Pea,https://example.com/product/7899
-99928412,102704,X-Small,Naby,Sky,Marlin Teal,,https://example.com/product/6279
+99928412,102704,X-Small,Navy,Sky,Marlin Teal,,https://example.com/product/6279
 47962050,932686,Large,Graphite,,Vegas Gold,Love,
 26616684,426743,Large,Texas Orange,Grey,Texas Orange,Hello,
 96504764,899560,X-Large,Grey,Neon Yellow,Black,Happy,https://example.com/product/6279
 70975415,573096,Small,Neon Orange,Sky,Olive,Hello,https://example.com/product/4322
 82635591,287719,X-Small,Olive,Cardinal,Silver,,https://example.com/product/7465
-47962050,656428,X-Small,Neon Pink,Naby,,bob,https://example.com/product/1948
+47962050,656428,X-Small,Neon Pink,Navy,,bob,https://example.com/product/1948
 82635591,546793,Small,White,Black,Vegas Gold,nono,https://example.com/product/2271
 70975415,312000,Large,Marlin Teal,Marlin Teal,Yellow,Smile,
 14388603,475931,Medium,White,Teal,Teal,Pea,https://example.com/product/8634
 96504764,973608,X-Small,Teal,Neon Yellow,Forest,bob,https://example.com/product/7899
-57559343,671486,Small,Naby,,Lime,Li,https://example.com/product/9366
+57559343,671486,Small,Navy,,Lime,Li,https://example.com/product/9366
 50674552,319988,Large,Teal,Teal,Dark Navy,chips,https://example.com/product/9086
 82635591,356926,X-Small,Bubblegum Pink,Blue,Teal,Happy,https://example.com/product/4242
 36262836,304678,Small,Neon Orange,Cardinal,Marlin Teal,oops,
 68960830,498665,Medium,Sky,Scarlet,Bubblegum Pink,Li,https://example.com/product/4918
-99928412,990991,Small,Purple,Dark Navy,Naby,bob,https://example.com/product/8634
+99928412,990991,Small,Purple,Dark Navy,Navy,bob,https://example.com/product/8634
 82313200,242242,Medium,Dark Navy,Maroon,Scarlet,dove,https://example.com/product/2271
 16573393,711150,X-Large,Lime,Teal,Yellow,oops,https://example.com/product/3625
 35784485,513730,Large,Vegas Gold,Purple,,oops,https://example.com/product/8634
-97225401,359800,X-Small,Scarlet,Naby,Neon Green,nono,https://example.com/product/6279
-14388603,894761,Medium,Olive,Vegas Gold,Naby,Hello,https://example.com/product/3625
+97225401,359800,X-Small,Scarlet,Navy,Neon Green,nono,https://example.com/product/6279
+14388603,894761,Medium,Olive,Vegas Gold,Navy,Hello,https://example.com/product/3625
 99928412,471968,Large,Kelly Green,White,White,Pea,https://example.com/product/4918
 50674552,472419,Medium,Yellow,Teal,Forest,Lov,https://example.com/product/4322
 29982865,953976,Medium,Neon Orange,Lime,Blue,dove,
@@ -609,13 +609,13 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 83600469,448194,Medium,Brown,Maroon,,euro,https://example.com/product/4242
 51755383,250297,Large,Black,,Olive,Happy,https://example.com/product/6279
 97225401,237020,Small,Maroon,Brown,,Lov,https://example.com/product/9592
-50674552,723997,Small,Kelly Green,Naby,Athletic Gold,bob,https://example.com/product/3625
+50674552,723997,Small,Kelly Green,Navy,Athletic Gold,bob,https://example.com/product/3625
 82313200,288034,Medium,Dark Navy,Orange,Vegas Gold,oops,https://example.com/product/3625
 99928412,502024,Small,Yellow,Olive,Neon Pink,Love,https://example.com/product/2271
 99928412,290811,Medium,Maroon,Cardinal,Bubblegum Pink,Love,https://example.com/product/6279
 57559343,852547,Small,Texas Orange,Yellow,Neon Green,nono,https://example.com/product/1948
 57559343,133903,Medium,Kelly Green,Blue,Dark Navy,nono,https://example.com/product/8634
-82635591,262404,Medium,Silver,Naby,Neon Pink,oops,
+82635591,262404,Medium,Silver,Navy,Neon Pink,oops,
 51755383,950806,Large,Grey,Marlin Teal,Neon Pink,,https://example.com/product/9086
 36262836,152920,X-Large,Dark Navy,Teal,Neon Orange,dove,https://example.com/product/9366
 96504764,741880,Large,Texas Orange,Purple,Neon Green,Love,https://example.com/product/4673
@@ -624,15 +624,15 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 81820707,780362,Medium,Bubblegum Pink,Graphite,Blue,Smile,https://example.com/product/3130
 57210977,712223,Medium,Neon Blue,,Vegas Gold,Hello,https://example.com/product/4673
 68960830,442012,Small,Dark Navy,Yellow,Silver,,https://example.com/product/2271
-51755383,178804,X-Small,Blue,,Naby,euro,https://example.com/product/2773
+51755383,178804,X-Small,Blue,,Navy,euro,https://example.com/product/2773
 51755383,223783,X-Large,Neon Blue,Forest,Silver,dove,https://example.com/product/4322
-89735991,605524,Large,Naby,Neon Yellow,Sky,Li,https://example.com/product/9086
+89735991,605524,Large,Navy,Neon Yellow,Sky,Li,https://example.com/product/9086
 99928412,222611,Medium,Marlin Teal,Purple,Vegas Gold,Pea,https://example.com/product/8634
 78804273,893617,Large,Forest,Black,Neon Orange,Pea,
 47962050,377335,Small,Grey,White,Dark Navy,Peace,https://example.com/product/8634
 50674552,485657,Large,Dark Navy,Neon Yellow,Neon Yellow,dove,https://example.com/product/8634
 83600469,133241,X-Large,Purple,Lime,Neon Pink,oops,https://example.com/product/7899
-82313200,609674,X-Small,Lime,Naby,Grey,Love,
+82313200,609674,X-Small,Lime,Navy,Grey,Love,
 51755383,368755,X-Large,Forest,Blue,,Peace,https://example.com/product/1948
 83600469,841264,Small,Athletic Gold,Vegas Gold,Cardinal,Smile,
 81820707,759656,X-Small,Neon Orange,Texas Orange,Neon Pink,chips,https://example.com/product/2271
@@ -644,8 +644,8 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 70975415,283632,Small,Athletic Gold,Neon Green,White,bob,https://example.com/product/2773
 97225401,646257,Small,Scarlet,Texas Orange,Scarlet,Pea,https://example.com/product/4322
 26512149,824814,Small,Sky,Black,Scarlet,,https://example.com/product/4242
-14405519,386939,Medium,Naby,Neon Yellow,Athletic Gold,nono,https://example.com/product/2773
-68960830,538920,X-Large,Naby,,Neon Orange,Lov,https://example.com/product/2736
+14405519,386939,Medium,Navy,Neon Yellow,Athletic Gold,nono,https://example.com/product/2773
+68960830,538920,X-Large,Navy,,Neon Orange,Lov,https://example.com/product/2736
 97225401,260335,Large,Lime,Athletic Gold,Purple,Li,https://example.com/product/7899
 26616684,902221,Medium,Neon Orange,Forest,Graphite,euro,https://example.com/product/9366
 68960830,847550,Medium,Vegas Gold,Forest,Olive,Li,https://example.com/product/7465
@@ -661,7 +661,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 76531484,554265,X-Small,Marlin Teal,Neon Yellow,,chips,https://example.com/product/8634
 30333370,209570,Small,Purple,White,Kelly Green,Li,https://example.com/product/9366
 97225401,129754,Medium,Neon Green,,Marlin Teal,Love,https://example.com/product/4242
-78804273,518836,X-Large,Neon Green,Athletic Gold,Naby,Li,https://example.com/product/4322
+78804273,518836,X-Large,Neon Green,Athletic Gold,Navy,Li,https://example.com/product/4322
 61972249,803735,Small,Forest,Teal,Cardinal,oops,https://example.com/product/2736
 96504764,294642,Large,Neon Orange,White,Neon Green,nono,https://example.com/product/2271
 87752455,508715,Small,Forest,White,Olive,Hello,https://example.com/product/2773
@@ -687,7 +687,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 47962050,462742,Medium,Purple,Vegas Gold,Lime,oops,
 81820707,283557,Small,Marlin Teal,Bubblegum Pink,Neon Pink,euro,https://example.com/product/7899
 29982865,819425,X-Large,Athletic Gold,Vegas Gold,Teal,Lov,
-14388603,612899,X-Small,Purple,Naby,,Lov,https://example.com/product/4918
+14388603,612899,X-Small,Purple,Navy,,Lov,https://example.com/product/4918
 16573393,512407,Medium,Olive,Grey,Sky,euro,https://example.com/product/2736
 64645061,700548,X-Large,Maroon,Neon Green,Olive,oops,https://example.com/product/2271
 26512149,749630,Small,Neon Orange,Yellow,Neon Pink,chips,https://example.com/product/9086
@@ -702,7 +702,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 76531484,185500,Small,Olive,Teal,Sky,Li,https://example.com/product/4242
 64645061,772025,X-Small,Scarlet,Neon Pink,Vegas Gold,euro,https://example.com/product/4242
 76531484,318987,X-Small,Scarlet,Grey,,Hello,https://example.com/product/4322
-16573393,595672,Large,Athletic Gold,Naby,Scarlet,dove,https://example.com/product/9086
+16573393,595672,Large,Athletic Gold,Navy,Scarlet,dove,https://example.com/product/9086
 70975415,699410,X-Small,Vegas Gold,White,Neon Blue,oops,https://example.com/product/3130
 82635591,843331,X-Large,Marlin Teal,Black,,nono,https://example.com/product/7465
 81820707,860817,Large,Texas Orange,Dark Navy,Cardinal,,https://example.com/product/7465
@@ -710,7 +710,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 30333370,620691,Medium,Grey,Marlin Teal,Olive,Hello,https://example.com/product/9366
 50674552,439443,Small,Brown,Purple,,Hello,https://example.com/product/2271
 14388603,204711,Medium,Grey,Black,Yellow,bob,https://example.com/product/9086
-47962050,141748,X-Large,Naby,White,Olive,Happy,https://example.com/product/2773
+47962050,141748,X-Large,Navy,White,Olive,Happy,https://example.com/product/2773
 61972249,985408,Medium,Neon Green,Orange,Black,bob,https://example.com/product/4918
 57210977,834541,X-Large,Scarlet,Marlin Teal,Dark Navy,Pea,https://example.com/product/9592
 89735991,175517,Large,Marlin Teal,,Neon Yellow,,https://example.com/product/4322
@@ -730,7 +730,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 83600469,252839,Small,Neon Pink,Teal,White,chips,https://example.com/product/3625
 14388603,709501,Large,Graphite,Neon Pink,Graphite,,https://example.com/product/3130
 76531484,367039,Large,Dark Navy,Teal,Lime,Love,https://example.com/product/2271
-14388603,616653,Large,Athletic Gold,Naby,Silver,dove,https://example.com/product/4242
+14388603,616653,Large,Athletic Gold,Navy,Silver,dove,https://example.com/product/4242
 81820707,931588,X-Large,Marlin Teal,Forest,Neon Pink,euro,https://example.com/product/2271
 47962050,840648,X-Large,Kelly Green,Texas Orange,Vegas Gold,Peace,https://example.com/product/4673
 57210977,213906,X-Small,Teal,Lime,Neon Yellow,Peace,
@@ -751,24 +751,24 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 30333370,326136,X-Small,Blue,Purple,Neon Blue,chips,https://example.com/product/8634
 47962050,886260,X-Small,Teal,Teal,Bubblegum Pink,Lov,https://example.com/product/8634
 82635591,370386,X-Large,White,Silver,Forest,,
-26512149,480569,Medium,Naby,Purple,Graphite,Pea,https://example.com/product/4242
+26512149,480569,Medium,Navy,Purple,Graphite,Pea,https://example.com/product/4242
 96504764,349532,Small,Forest,Forest,Marlin Teal,Li,
-99928412,862846,Medium,Black,,Naby,Peace,https://example.com/product/7899
+99928412,862846,Medium,Black,,Navy,Peace,https://example.com/product/7899
 26616684,979055,Small,Bubblegum Pink,Texas Orange,Marlin Teal,euro,https://example.com/product/6279
 89171469,254946,Medium,Teal,Yellow,Texas Orange,Happy,https://example.com/product/7465
 61972249,732061,Medium,Black,Kelly Green,Forest,chips,https://example.com/product/9366
 16573393,325597,Large,Marlin Teal,Vegas Gold,Silver,Happy,https://example.com/product/6279
 68960830,800037,X-Large,Neon Green,Silver,Dark Navy,Lov,https://example.com/product/2736
 82313200,931059,Large,Blue,Neon Orange,Orange,Lov,https://example.com/product/4918
-30333370,325042,X-Large,Purple,Naby,Brown,dove,
+30333370,325042,X-Large,Purple,Navy,Brown,dove,
 30333370,841925,Large,Neon Blue,Orange,Lime,Happy,https://example.com/product/4918
 35784485,275053,Large,Bubblegum Pink,Neon Blue,Neon Yellow,nono,https://example.com/product/7465
-26616684,518719,Large,Graphite,Naby,Yellow,Peace,https://example.com/product/1948
+26616684,518719,Large,Graphite,Navy,Yellow,Peace,https://example.com/product/1948
 14405519,453429,Medium,Olive,Silver,Teal,Li,https://example.com/product/6279
 51755383,448378,Large,Neon Pink,Forest,Olive,oops,https://example.com/product/3130
 51755383,377073,Large,Marlin Teal,Neon Green,Blue,Peace,https://example.com/product/4322
 78804273,628324,Medium,Forest,Purple,Brown,Smile,https://example.com/product/9592
-30333370,582906,Small,Naby,Orange,Orange,Happy,https://example.com/product/9086
+30333370,582906,Small,Navy,Orange,Orange,Happy,https://example.com/product/9086
 87752455,527526,X-Small,Teal,Kelly Green,Cardinal,dove,https://example.com/product/4242
 81820707,955446,X-Large,Black,Forest,Neon Pink,Peace,https://example.com/product/7465
 89171469,730349,Small,Cardinal,Graphite,Brown,Happy,https://example.com/product/4918
@@ -777,7 +777,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 87752455,989558,X-Small,Cardinal,Bubblegum Pink,,,https://example.com/product/9592
 14388603,264852,Medium,Olive,Grey,Yellow,dove,https://example.com/product/3625
 89171469,458554,X-Small,Athletic Gold,Olive,Neon Green,Lov,https://example.com/product/4673
-29982865,362007,Medium,Naby,,Brown,nono,https://example.com/product/4673
+29982865,362007,Medium,Navy,,Brown,nono,https://example.com/product/4673
 83600469,151374,Medium,Purple,Marlin Teal,Black,chips,https://example.com/product/1948
 89171469,131606,X-Small,Bubblegum Pink,Scarlet,,nono,https://example.com/product/9592
 16573393,493379,Large,Neon Green,Forest,Bubblegum Pink,nono,https://example.com/product/7899
@@ -787,11 +787,11 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 64645061,675129,X-Small,Purple,Forest,,euro,
 29982865,625568,Large,Neon Orange,Olive,Yellow,Smile,https://example.com/product/3625
 36262836,834248,Medium,Kelly Green,Texas Orange,Graphite,,https://example.com/product/4673
-81820707,995295,Large,Neon Yellow,Purple,Naby,Love,https://example.com/product/3130
+81820707,995295,Large,Neon Yellow,Purple,Navy,Love,https://example.com/product/3130
 29982865,160781,X-Small,Olive,,Cardinal,dove,https://example.com/product/3625
 50674552,576299,Small,Orange,Scarlet,Neon Orange,dove,https://example.com/product/9592
 14388603,535293,Medium,Lime,Yellow,Texas Orange,nono,https://example.com/product/9366
-16573393,233023,Small,Naby,Neon Green,Purple,Hello,https://example.com/product/4673
+16573393,233023,Small,Navy,Neon Green,Purple,Hello,https://example.com/product/4673
 29982865,172185,Medium,Silver,White,Silver,Pea,https://example.com/product/4673
 51755383,420097,X-Small,Black,Neon Blue,Vegas Gold,dove,https://example.com/product/7899
 83600469,556294,X-Large,Black,Lime,Orange,oops,https://example.com/product/7465
@@ -815,7 +815,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 81820707,634068,Small,White,Kelly Green,Marlin Teal,nono,https://example.com/product/4673
 30333370,572660,X-Small,Kelly Green,Forest,,Li,https://example.com/product/9592
 83600469,171085,X-Small,Grey,Vegas Gold,Maroon,Happy,https://example.com/product/9592
-47962050,730356,X-Large,Dark Navy,Yellow,Naby,Smile,https://example.com/product/4322
+47962050,730356,X-Large,Dark Navy,Yellow,Navy,Smile,https://example.com/product/4322
 61972249,892934,X-Small,Black,Brown,,oops,https://example.com/product/4322
 51755383,131188,Medium,Dark Navy,Graphite,Neon Blue,nono,https://example.com/product/4918
 51755383,526739,X-Large,Olive,Bubblegum Pink,Kelly Green,dove,https://example.com/product/4322
@@ -850,7 +850,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 96504764,464993,X-Small,Sky,Kelly Green,Teal,Peace,https://example.com/product/8634
 82313200,737868,X-Small,Marlin Teal,Neon Pink,Dark Navy,oops,https://example.com/product/9366
 82635591,410377,Medium,Silver,Silver,Black,,https://example.com/product/2736
-36262836,567295,X-Small,Scarlet,Naby,Silver,bob,https://example.com/product/3130
+36262836,567295,X-Small,Scarlet,Navy,Silver,bob,https://example.com/product/3130
 16573393,459780,Large,Neon Orange,Bubblegum Pink,Sky,nono,https://example.com/product/9086
 57559343,739948,Large,Neon Orange,Neon Pink,Olive,Li,https://example.com/product/8634
 97225401,933386,X-Large,Maroon,Dark Navy,Graphite,chips,https://example.com/product/6279
@@ -865,11 +865,11 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 61972249,198898,X-Small,Cardinal,Kelly Green,Neon Yellow,Lov,
 64645061,411270,X-Small,Forest,Black,Neon Yellow,Li,https://example.com/product/2271
 68960830,686359,Medium,Neon Pink,,White,Love,https://example.com/product/2271
-87752455,920146,Large,Athletic Gold,Naby,Neon Blue,,https://example.com/product/9592
+87752455,920146,Large,Athletic Gold,Navy,Neon Blue,,https://example.com/product/9592
 97225401,983275,Medium,Scarlet,Yellow,Neon Green,Love,https://example.com/product/8634
 50674552,727246,X-Small,White,Purple,White,chips,https://example.com/product/1948
 57559343,636049,Medium,Maroon,Lime,Forest,Lov,https://example.com/product/9086
-70975415,914071,X-Small,Naby,Sky,Graphite,nono,https://example.com/product/2736
+70975415,914071,X-Small,Navy,Sky,Graphite,nono,https://example.com/product/2736
 82635591,786490,X-Large,Bubblegum Pink,Olive,Marlin Teal,bob,https://example.com/product/4322
 14388603,543017,X-Large,Black,Brown,Teal,Peace,https://example.com/product/7465
 47962050,182223,X-Small,Neon Orange,Neon Orange,Orange,oops,
@@ -939,13 +939,13 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 36262836,345746,X-Large,Yellow,Black,White,Li,
 70975415,941800,Medium,Maroon,Forest,Scarlet,bob,https://example.com/product/2773
 76531484,851499,Small,Grey,Marlin Teal,Grey,Li,https://example.com/product/9592
-82313200,750318,Large,Neon Green,Neon Yellow,Naby,Pea,https://example.com/product/9366
+82313200,750318,Large,Neon Green,Neon Yellow,Navy,Pea,https://example.com/product/9366
 78804273,391116,Medium,Maroon,Neon Blue,Sky,Lov,
 89171469,508927,X-Large,Neon Pink,Yellow,Neon Green,oops,https://example.com/product/2271
 81820707,618731,Medium,Forest,Silver,Neon Green,chips,https://example.com/product/4242
 35784485,655852,Small,Kelly Green,Silver,Orange,Pea,
 30333370,703984,Small,Neon Green,,Silver,euro,https://example.com/product/4322
-70975415,906224,Medium,Naby,Grey,Neon Yellow,nono,https://example.com/product/7899
+70975415,906224,Medium,Navy,Grey,Neon Yellow,nono,https://example.com/product/7899
 89735991,251106,Small,White,Lime,Neon Blue,Hello,
 99928412,316946,Small,Kelly Green,Texas Orange,Brown,,https://example.com/product/7899
 36262836,290889,Small,Vegas Gold,Vegas Gold,Dark Navy,chips,https://example.com/product/8634
@@ -956,18 +956,18 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 76531484,153004,Small,Forest,Cardinal,Yellow,Happy,https://example.com/product/8634
 68960830,347803,X-Small,Lime,,,,https://example.com/product/3130
 14388603,204863,Large,Teal,Orange,Kelly Green,Pea,https://example.com/product/4242
-83600469,144331,X-Small,Naby,Athletic Gold,Yellow,Lov,https://example.com/product/2271
+83600469,144331,X-Small,Navy,Athletic Gold,Yellow,Lov,https://example.com/product/2271
 50674552,535285,X-Large,Olive,Neon Yellow,Grey,dove,https://example.com/product/4918
-87752455,683503,Large,Naby,Marlin Teal,Brown,Li,https://example.com/product/3625
+87752455,683503,Large,Navy,Marlin Teal,Brown,Li,https://example.com/product/3625
 70975415,846686,X-Large,Scarlet,Cardinal,Vegas Gold,Smile,https://example.com/product/2736
-26616684,266411,Large,Orange,Cardinal,Naby,chips,https://example.com/product/9592
+26616684,266411,Large,Orange,Cardinal,Navy,chips,https://example.com/product/9592
 89735991,869726,X-Large,Blue,Forest,Cardinal,Li,https://example.com/product/4673
 26616684,227810,Small,Yellow,Brown,Purple,Peace,https://example.com/product/4242
 30333370,988707,X-Small,Maroon,Black,Cardinal,,
-51755383,350841,Large,Neon Pink,Neon Green,Naby,Li,
+51755383,350841,Large,Neon Pink,Neon Green,Navy,Li,
 14405519,294480,Small,Olive,Cardinal,Kelly Green,Hello,https://example.com/product/2271
 70975415,504440,X-Large,White,Blue,Sky,bob,
-81820707,547485,Small,Cardinal,Naby,Olive,nono,https://example.com/product/3130
+81820707,547485,Small,Cardinal,Navy,Olive,nono,https://example.com/product/3130
 83600469,257388,Small,Blue,Cardinal,Neon Blue,,https://example.com/product/9366
 30333370,401699,X-Small,Olive,Kelly Green,,Peace,https://example.com/product/7899
 26512149,528516,Small,Lime,Dark Navy,Kelly Green,nono,https://example.com/product/1948
@@ -991,38 +991,38 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 89171469,632246,X-Small,Purple,Neon Orange,Brown,Love,https://example.com/product/2271
 14405519,471359,X-Large,Neon Pink,Kelly Green,Maroon,Love,https://example.com/product/7465
 16573393,399654,X-Small,Purple,Orange,Purple,oops,https://example.com/product/4242
-50674552,105971,X-Small,Lime,Naby,Olive,dove,https://example.com/product/8634
+50674552,105971,X-Small,Lime,Navy,Olive,dove,https://example.com/product/8634
 61972249,277860,Medium,Orange,Purple,Teal,Hello,https://example.com/product/3130
 57210977,197606,Medium,Athletic Gold,Brown,Vegas Gold,Peace,https://example.com/product/7465
 83600469,323564,Small,Forest,Olive,Neon Blue,bob,https://example.com/product/6279
-14388603,593215,Small,Naby,Cardinal,Neon Orange,chips,https://example.com/product/4242
+14388603,593215,Small,Navy,Cardinal,Neon Orange,chips,https://example.com/product/4242
 61972249,526815,X-Large,Maroon,Cardinal,Purple,Love,
 36262836,500516,Small,Cardinal,Purple,,chips,https://example.com/product/6279
 26616684,826238,Small,Neon Orange,Texas Orange,Marlin Teal,euro,https://example.com/product/3625
 29982865,241504,X-Small,White,Forest,Grey,Happy,https://example.com/product/2773
 14388603,218027,Medium,Olive,Forest,Bubblegum Pink,Smile,https://example.com/product/4918
-76531484,465271,Large,White,Maroon,Naby,Hello,https://example.com/product/2773
+76531484,465271,Large,White,Maroon,Navy,Hello,https://example.com/product/2773
 89171469,453686,X-Large,Black,Lime,Blue,Smile,https://example.com/product/9086
 78804273,902000,Medium,Teal,Vegas Gold,Silver,Hello,https://example.com/product/2736
 64645061,636766,Small,Blue,Silver,Cardinal,bob,https://example.com/product/7899
 26512149,488781,Large,Neon Yellow,White,Black,Smile,https://example.com/product/3625
 47962050,405631,X-Large,Neon Blue,Cardinal,Kelly Green,Hello,https://example.com/product/9366
 26512149,626247,Large,Bubblegum Pink,Black,Graphite,euro,https://example.com/product/7899
-61972249,242387,X-Small,Marlin Teal,Naby,Bubblegum Pink,bob,https://example.com/product/7465
+61972249,242387,X-Small,Marlin Teal,Navy,Bubblegum Pink,bob,https://example.com/product/7465
 57210977,804751,X-Small,Forest,Silver,White,oops,https://example.com/product/3625
 57559343,847803,X-Small,Scarlet,Black,Neon Pink,Pea,https://example.com/product/7465
 68960830,635092,X-Small,Scarlet,Graphite,Cardinal,Lov,
 47962050,727782,Small,White,Marlin Teal,Neon Green,Peace,https://example.com/product/9592
-81820707,902067,Large,Naby,Sky,Vegas Gold,Peace,https://example.com/product/4673
+81820707,902067,Large,Navy,Sky,Vegas Gold,Peace,https://example.com/product/4673
 83600469,960085,Large,Maroon,Neon Orange,Yellow,Smile,https://example.com/product/6279
-78804273,883103,Small,Naby,Kelly Green,Cardinal,Pea,https://example.com/product/9592
-29982865,545189,Medium,Naby,Purple,Neon Pink,nono,https://example.com/product/9086
+78804273,883103,Small,Navy,Kelly Green,Cardinal,Pea,https://example.com/product/9592
+29982865,545189,Medium,Navy,Purple,Neon Pink,nono,https://example.com/product/9086
 82635591,860133,X-Small,Blue,Marlin Teal,Lime,dove,https://example.com/product/2736
 51755383,833137,Large,Graphite,Purple,Brown,,https://example.com/product/4673
 87752455,123611,Large,Orange,Cardinal,Olive,Li,https://example.com/product/6279
 29982865,698089,Small,Grey,Sky,Dark Navy,Li,https://example.com/product/7899
-14405519,988149,Small,Athletic Gold,Naby,Orange,bob,https://example.com/product/4673
-26512149,946744,Large,Grey,Naby,Scarlet,Happy,https://example.com/product/4322
+14405519,988149,Small,Athletic Gold,Navy,Orange,bob,https://example.com/product/4673
+26512149,946744,Large,Grey,Navy,Scarlet,Happy,https://example.com/product/4322
 36262836,997264,Medium,Athletic Gold,Black,Purple,chips,https://example.com/product/2271
 57210977,255232,Medium,Vegas Gold,Purple,White,Love,https://example.com/product/9366
 64645061,727234,X-Large,Lime,Yellow,Grey,bob,
@@ -1037,7 +1037,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 51755383,643948,X-Small,Black,Athletic Gold,Neon Blue,chips,https://example.com/product/8634
 30333370,450197,Medium,Orange,Silver,Texas Orange,Pea,https://example.com/product/2736
 26616684,572761,Medium,Maroon,Blue,Olive,bob,
-70975415,330495,X-Large,Orange,Naby,Teal,Hello,
+70975415,330495,X-Large,Orange,Navy,Teal,Hello,
 16573393,120920,X-Small,Brown,Neon Pink,,dove,
 70975415,315207,Medium,Neon Pink,Purple,Marlin Teal,Pea,
 64645061,502496,Large,Olive,Olive,Grey,euro,https://example.com/product/9592
@@ -1056,9 +1056,9 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 76531484,807016,X-Large,Silver,Cardinal,Brown,Hello,
 35784485,237443,Large,Olive,,Maroon,bob,https://example.com/product/4918
 26616684,464423,Large,Dark Navy,Grey,Athletic Gold,chips,https://example.com/product/4322
-83600469,454726,Large,Naby,Silver,Cardinal,chips,https://example.com/product/2773
+83600469,454726,Large,Navy,Silver,Cardinal,chips,https://example.com/product/2773
 35784485,440681,Medium,Grey,,Purple,bob,https://example.com/product/4918
-82635591,150001,Large,Forest,Naby,Neon Green,Peace,https://example.com/product/4673
+82635591,150001,Large,Forest,Navy,Neon Green,Peace,https://example.com/product/4673
 35784485,131332,X-Small,Dark Navy,,Olive,Pea,https://example.com/product/6279
 64645061,752874,Medium,Maroon,Neon Yellow,Graphite,bob,https://example.com/product/2773
 16573393,384009,X-Large,Neon Green,Vegas Gold,Cardinal,oops,https://example.com/product/4322
@@ -1072,7 +1072,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 26512149,744934,Medium,Forest,Athletic Gold,Forest,Lov,https://example.com/product/8634
 61972249,522673,X-Large,Yellow,Teal,Marlin Teal,Hello,https://example.com/product/4242
 57210977,577877,Small,Neon Blue,Blue,Dark Navy,oops,https://example.com/product/1948
-16573393,494089,Large,Naby,Kelly Green,,bob,https://example.com/product/7899
+16573393,494089,Large,Navy,Kelly Green,,bob,https://example.com/product/7899
 82635591,804661,X-Small,Maroon,Black,,euro,https://example.com/product/8634
 35784485,418823,Large,Kelly Green,Grey,Neon Pink,nono,https://example.com/product/7899
 87752455,590616,X-Large,Maroon,Neon Yellow,Vegas Gold,Smile,https://example.com/product/9592
@@ -1080,7 +1080,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 14405519,291661,X-Small,Silver,Forest,Marlin Teal,Peace,https://example.com/product/6279
 78804273,361742,Medium,Marlin Teal,Scarlet,,Lov,https://example.com/product/4322
 70975415,672330,Small,Yellow,,Graphite,Li,https://example.com/product/2773
-99928412,771629,Medium,Naby,Neon Pink,Orange,oops,https://example.com/product/4242
+99928412,771629,Medium,Navy,Neon Pink,Orange,oops,https://example.com/product/4242
 97225401,571162,Medium,Neon Blue,Marlin Teal,Dark Navy,bob,https://example.com/product/4242
 81820707,225473,Small,Kelly Green,Blue,Vegas Gold,Happy,https://example.com/product/4918
 26512149,944398,X-Large,Neon Yellow,Maroon,Neon Yellow,Happy,https://example.com/product/9086
@@ -1110,12 +1110,12 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 26512149,614099,Small,Dark Navy,Neon Yellow,Yellow,Love,
 16573393,898566,Medium,Orange,Cardinal,Lime,,https://example.com/product/9592
 87752455,173988,X-Small,Sky,Neon Orange,Olive,Lov,
-82313200,527699,X-Large,Marlin Teal,Yellow,Naby,Smile,https://example.com/product/4918
+82313200,527699,X-Large,Marlin Teal,Yellow,Navy,Smile,https://example.com/product/4918
 96504764,924225,X-Large,Brown,Vegas Gold,Neon Green,Pea,
 36262836,323258,Large,Black,Marlin Teal,Maroon,bob,https://example.com/product/7465
 14405519,300935,Small,Purple,Lime,Lime,dove,https://example.com/product/7899
-26512149,735374,Large,Vegas Gold,Grey,Naby,Lov,https://example.com/product/3130
-64645061,235250,Small,Cardinal,Naby,Lime,Love,https://example.com/product/3625
+26512149,735374,Large,Vegas Gold,Grey,Navy,Lov,https://example.com/product/3130
+64645061,235250,Small,Cardinal,Navy,Lime,Love,https://example.com/product/3625
 89171469,905148,Medium,Texas Orange,Neon Blue,Neon Blue,Hello,https://example.com/product/7899
 16573393,178776,Large,Cardinal,Dark Navy,Kelly Green,chips,
 89735991,248665,X-Large,Athletic Gold,Dark Navy,Sky,Li,
@@ -1140,7 +1140,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 82313200,743854,Large,Graphite,Forest,Brown,euro,
 81820707,122728,X-Large,Athletic Gold,Black,Neon Green,Smile,https://example.com/product/4322
 26616684,684141,Medium,Orange,Bubblegum Pink,Lime,euro,https://example.com/product/4322
-78804273,706332,Small,Neon Blue,Bubblegum Pink,Naby,oops,https://example.com/product/3130
+78804273,706332,Small,Neon Blue,Bubblegum Pink,Navy,oops,https://example.com/product/3130
 96504764,750547,Small,Maroon,Teal,Neon Yellow,Li,https://example.com/product/2736
 76531484,659474,Medium,Brown,Dark Navy,Vegas Gold,,
 83600469,497712,Large,Lime,,Kelly Green,Lov,https://example.com/product/2773
@@ -1192,7 +1192,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 87752455,964606,Medium,Forest,Neon Blue,Orange,nono,https://example.com/product/7465
 61972249,290484,X-Small,Texas Orange,,,oops,
 61972249,243584,Small,Bubblegum Pink,Lime,Sky,Love,https://example.com/product/3130
-26616684,619855,Medium,Kelly Green,Naby,Cardinal,Smile,https://example.com/product/6279
+26616684,619855,Medium,Kelly Green,Navy,Cardinal,Smile,https://example.com/product/6279
 96504764,790950,Medium,Forest,Yellow,Marlin Teal,bob,
 82313200,252328,Large,Graphite,Neon Blue,Dark Navy,Pea,https://example.com/product/3625
 89735991,864240,Large,Cardinal,Purple,Olive,oops,https://example.com/product/9366
@@ -1201,9 +1201,9 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 96504764,167341,Small,Blue,Vegas Gold,Lime,dove,https://example.com/product/8634
 96504764,304551,Large,Lime,Cardinal,Neon Pink,Happy,https://example.com/product/3625
 36262836,832377,Large,Scarlet,Olive,Athletic Gold,dove,https://example.com/product/7465
-47962050,630704,Large,Naby,Neon Orange,Texas Orange,,https://example.com/product/2736
+47962050,630704,Large,Navy,Neon Orange,Texas Orange,,https://example.com/product/2736
 26616684,811916,X-Large,Neon Pink,Athletic Gold,Teal,bob,https://example.com/product/2773
-61972249,115215,Small,Naby,Yellow,Neon Orange,chips,https://example.com/product/7465
+61972249,115215,Small,Navy,Yellow,Neon Orange,chips,https://example.com/product/7465
 47962050,337094,Large,Brown,Teal,Black,Hello,https://example.com/product/9366
 81820707,281275,Large,Olive,Marlin Teal,Cardinal,nono,https://example.com/product/9366
 47962050,635780,Large,Brown,Silver,Neon Pink,,
@@ -1222,7 +1222,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 64645061,557048,X-Large,Scarlet,Neon Orange,Purple,nono,
 97225401,407055,Medium,Scarlet,Silver,Marlin Teal,Smile,https://example.com/product/9592
 51755383,994757,Small,Teal,Graphite,Vegas Gold,nono,https://example.com/product/6279
-57559343,920315,Medium,Neon Orange,Naby,Silver,Love,https://example.com/product/9592
+57559343,920315,Medium,Neon Orange,Navy,Silver,Love,https://example.com/product/9592
 35784485,112103,Medium,Grey,Purple,Neon Green,nono,https://example.com/product/9592
 61972249,465365,Large,Sky,Athletic Gold,Forest,bob,https://example.com/product/4918
 64645061,188489,Medium,Cardinal,Neon Yellow,Bubblegum Pink,,https://example.com/product/8634
@@ -1235,16 +1235,16 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 29982865,625344,Small,Silver,Black,,Peace,https://example.com/product/3625
 16573393,496408,Small,White,Neon Green,Yellow,Hello,https://example.com/product/7899
 30333370,823875,X-Large,Neon Green,Orange,Silver,,https://example.com/product/4673
-89735991,731962,Medium,Athletic Gold,Naby,Scarlet,bob,https://example.com/product/7465
+89735991,731962,Medium,Athletic Gold,Navy,Scarlet,bob,https://example.com/product/7465
 14405519,102136,X-Large,Blue,Silver,Scarlet,Love,https://example.com/product/2736
 51755383,841565,Large,Yellow,Sky,Brown,oops,https://example.com/product/2773
 96504764,208079,X-Small,Bubblegum Pink,White,Neon Green,Pea,https://example.com/product/4918
 87752455,551201,Small,Graphite,Athletic Gold,Dark Navy,chips,https://example.com/product/9366
 83600469,779604,Large,Bubblegum Pink,Grey,Bubblegum Pink,bob,https://example.com/product/9366
 30333370,540453,Small,Athletic Gold,Vegas Gold,Blue,oops,https://example.com/product/4918
-89735991,507104,X-Large,Purple,Naby,Kelly Green,dove,https://example.com/product/7899
+89735991,507104,X-Large,Purple,Navy,Kelly Green,dove,https://example.com/product/7899
 14388603,345356,Small,Athletic Gold,Marlin Teal,Dark Navy,Love,https://example.com/product/2773
-89735991,343296,X-Small,Olive,Naby,Orange,dove,
+89735991,343296,X-Small,Olive,Navy,Orange,dove,
 82635591,607971,X-Large,Neon Orange,Neon Pink,Kelly Green,Peace,https://example.com/product/2271
 78804273,162169,Large,Neon Green,Forest,Brown,Li,
 26616684,167582,Medium,Vegas Gold,Kelly Green,Teal,Love,https://example.com/product/4673
@@ -1260,10 +1260,10 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 35784485,971639,Large,Dark Navy,,Athletic Gold,nono,https://example.com/product/3625
 78804273,537825,X-Small,Purple,White,Marlin Teal,Lov,
 78804273,721115,Small,Grey,Black,Forest,Peace,https://example.com/product/1948
-57210977,975521,X-Large,Neon Pink,Naby,Texas Orange,oops,
+57210977,975521,X-Large,Neon Pink,Navy,Texas Orange,oops,
 35784485,519018,Small,Kelly Green,Neon Pink,Graphite,euro,https://example.com/product/2271
 30333370,689610,X-Large,Scarlet,Neon Pink,,Pea,
-47962050,741957,X-Large,Maroon,Kelly Green,Naby,Peace,https://example.com/product/3130
+47962050,741957,X-Large,Maroon,Kelly Green,Navy,Peace,https://example.com/product/3130
 14388603,306220,Small,Lime,Neon Yellow,Athletic Gold,Lov,https://example.com/product/4242
 78804273,860660,X-Small,Graphite,Kelly Green,Orange,Smile,https://example.com/product/8634
 29982865,952103,X-Large,Neon Pink,Neon Pink,Silver,Love,https://example.com/product/8634
@@ -1283,12 +1283,12 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 64645061,503308,X-Large,Lime,,Vegas Gold,nono,https://example.com/product/1948
 50674552,658433,X-Large,Silver,Kelly Green,Orange,Li,https://example.com/product/8634
 81820707,353611,Large,Kelly Green,Scarlet,Silver,euro,https://example.com/product/9086
-14405519,395492,Medium,Naby,Texas Orange,Forest,oops,https://example.com/product/9086
+14405519,395492,Medium,Navy,Texas Orange,Forest,oops,https://example.com/product/9086
 89171469,157716,X-Large,Forest,Yellow,Neon Yellow,chips,https://example.com/product/3130
 64645061,161223,X-Small,Teal,Grey,Neon Yellow,,https://example.com/product/6279
 78804273,848066,Large,Lime,Cardinal,Neon Yellow,Lov,https://example.com/product/9366
 57559343,303865,Small,Marlin Teal,Bubblegum Pink,Yellow,nono,https://example.com/product/2736
-89735991,422920,Medium,Neon Pink,Texas Orange,Naby,,
+89735991,422920,Medium,Neon Pink,Texas Orange,Navy,,
 26512149,604703,X-Small,Neon Green,Yellow,Sky,chips,https://example.com/product/9592
 61972249,438604,Medium,Neon Yellow,,Teal,Happy,https://example.com/product/2773
 29982865,624585,Large,Marlin Teal,Neon Green,Athletic Gold,Hello,https://example.com/product/4242
@@ -1314,7 +1314,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 97225401,545093,Large,Blue,Cardinal,Purple,Li,https://example.com/product/4322
 14388603,785970,Large,Blue,Graphite,,euro,https://example.com/product/2736
 26616684,480319,X-Small,White,Bubblegum Pink,Forest,Smile,
-29982865,709957,X-Small,Dark Navy,Orange,Naby,euro,https://example.com/product/1948
+29982865,709957,X-Small,Dark Navy,Orange,Navy,euro,https://example.com/product/1948
 57210977,176137,Medium,Neon Blue,Texas Orange,White,euro,https://example.com/product/2271
 26512149,267886,X-Small,Neon Orange,Black,Kelly Green,Happy,
 89735991,409238,Medium,Neon Yellow,Yellow,Sky,euro,https://example.com/product/6279
@@ -1332,7 +1332,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 89171469,784402,Large,Neon Green,Black,Bubblegum Pink,chips,https://example.com/product/1948
 61972249,352103,Small,Purple,Yellow,White,Happy,https://example.com/product/7465
 70975415,416423,Small,Athletic Gold,,Vegas Gold,Love,https://example.com/product/4322
-29982865,204960,X-Large,Naby,Sky,Dark Navy,Love,https://example.com/product/9592
+29982865,204960,X-Large,Navy,Sky,Dark Navy,Love,https://example.com/product/9592
 83600469,836971,X-Small,Bubblegum Pink,Purple,Cardinal,Peace,https://example.com/product/1948
 81820707,509337,Large,Scarlet,Neon Yellow,Scarlet,dove,https://example.com/product/4322
 70975415,298639,Medium,Brown,Lime,Vegas Gold,nono,https://example.com/product/3130
@@ -1354,7 +1354,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 14405519,894098,Large,Neon Pink,Athletic Gold,Yellow,,
 14405519,632759,Large,Neon Blue,Neon Pink,Lime,,
 70975415,683409,X-Small,Lime,Kelly Green,Neon Yellow,dove,https://example.com/product/7899
-78804273,166676,X-Small,Cardinal,Naby,Lime,Happy,https://example.com/product/3130
+78804273,166676,X-Small,Cardinal,Navy,Lime,Happy,https://example.com/product/3130
 61972249,646544,Large,Brown,Lime,Orange,chips,https://example.com/product/9086
 14405519,110918,Small,Grey,Orange,Grey,chips,https://example.com/product/4673
 50674552,275296,Small,Olive,Brown,Bubblegum Pink,nono,https://example.com/product/4322
@@ -1384,9 +1384,9 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 89735991,330879,X-Small,Grey,Maroon,Graphite,dove,https://example.com/product/4242
 97225401,696682,Small,Silver,Texas Orange,Marlin Teal,Love,https://example.com/product/9086
 81820707,892021,X-Large,Graphite,Yellow,Maroon,dove,
-78804273,434546,X-Small,Marlin Teal,Naby,Athletic Gold,,https://example.com/product/1948
+78804273,434546,X-Small,Marlin Teal,Navy,Athletic Gold,,https://example.com/product/1948
 14405519,767009,Large,Graphite,Vegas Gold,Teal,oops,https://example.com/product/9086
-68960830,314396,Medium,Naby,Yellow,Vegas Gold,Peace,https://example.com/product/3625
+68960830,314396,Medium,Navy,Yellow,Vegas Gold,Peace,https://example.com/product/3625
 14388603,723319,X-Small,Neon Pink,Vegas Gold,Grey,Pea,https://example.com/product/9592
 29982865,131083,X-Large,Maroon,White,Neon Yellow,dove,https://example.com/product/2773
 96504764,542480,Large,Graphite,Olive,Vegas Gold,,https://example.com/product/7465
@@ -1406,18 +1406,18 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 47962050,271704,X-Large,Neon Green,Bubblegum Pink,Silver,bob,https://example.com/product/7899
 99928412,979852,Medium,Black,Kelly Green,Cardinal,chips,https://example.com/product/1948
 82313200,285079,X-Small,Neon Pink,Olive,White,Hello,
-29982865,423304,X-Large,Naby,Dark Navy,Black,Love,https://example.com/product/1948
-35784485,859952,Large,Blue,Naby,Bubblegum Pink,chips,https://example.com/product/2736
+29982865,423304,X-Large,Navy,Dark Navy,Black,Love,https://example.com/product/1948
+35784485,859952,Large,Blue,Navy,Bubblegum Pink,chips,https://example.com/product/2736
 64645061,581191,X-Small,Orange,Athletic Gold,Neon Orange,chips,https://example.com/product/3625
 29982865,684807,Medium,Vegas Gold,,,euro,https://example.com/product/2736
-68960830,972490,Large,Orange,Neon Pink,Naby,Happy,https://example.com/product/8634
+68960830,972490,Large,Orange,Neon Pink,Navy,Happy,https://example.com/product/8634
 29982865,209291,Large,Silver,Neon Pink,Sky,nono,https://example.com/product/4673
 57210977,171177,Small,Neon Yellow,Olive,Maroon,oops,https://example.com/product/4322
 76531484,576696,Large,Marlin Teal,Dark Navy,Graphite,chips,https://example.com/product/6279
 36262836,599635,X-Large,Black,Olive,Grey,Hello,https://example.com/product/4322
 50674552,817121,X-Large,Cardinal,Grey,Neon Green,,https://example.com/product/6279
 35784485,475248,Large,Neon Blue,Neon Orange,Teal,nono,https://example.com/product/2773
-76531484,963115,X-Small,White,Orange,Naby,oops,https://example.com/product/1948
+76531484,963115,X-Small,White,Orange,Navy,oops,https://example.com/product/1948
 26616684,530158,Medium,Brown,Orange,Forest,oops,https://example.com/product/2271
 82635591,400571,Small,Purple,Vegas Gold,,bob,
 36262836,687928,Medium,Cardinal,Athletic Gold,Orange,chips,https://example.com/product/9086
@@ -1428,7 +1428,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 29982865,579075,X-Small,Neon Blue,Purple,Olive,Happy,https://example.com/product/2271
 76531484,309601,X-Small,Kelly Green,Kelly Green,Teal,Happy,https://example.com/product/4242
 14405519,969632,Medium,Grey,Grey,Olive,nono,https://example.com/product/9086
-26512149,436768,X-Small,Olive,Cardinal,Naby,,https://example.com/product/9086
+26512149,436768,X-Small,Olive,Cardinal,Navy,,https://example.com/product/9086
 14388603,473682,Large,Brown,Athletic Gold,Cardinal,bob,https://example.com/product/7465
 30333370,470147,Medium,Neon Yellow,Athletic Gold,Lime,Love,https://example.com/product/3625
 87752455,480735,X-Small,Neon Pink,,Silver,nono,https://example.com/product/3130
@@ -1444,7 +1444,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 47962050,482944,X-Small,Neon Yellow,Athletic Gold,Cardinal,Hello,https://example.com/product/2736
 64645061,748442,X-Small,Bubblegum Pink,Dark Navy,Brown,Happy,https://example.com/product/6279
 47962050,946960,Medium,Texas Orange,Kelly Green,Brown,dove,
-16573393,369351,Small,Marlin Teal,Naby,Yellow,dove,https://example.com/product/2773
+16573393,369351,Small,Marlin Teal,Navy,Yellow,dove,https://example.com/product/2773
 30333370,637644,Medium,Athletic Gold,Olive,Lime,Smile,https://example.com/product/9366
 36262836,983207,Large,Graphite,Neon Orange,Neon Blue,Hello,
 57559343,169690,X-Large,Texas Orange,Cardinal,Olive,Happy,https://example.com/product/2736
@@ -1473,7 +1473,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 70975415,561602,X-Large,Silver,Neon Yellow,Graphite,Peace,https://example.com/product/1948
 57210977,213398,Large,Teal,Teal,Dark Navy,Peace,https://example.com/product/4322
 87752455,704258,X-Small,Silver,Cardinal,Orange,Happy,https://example.com/product/1948
-57210977,633277,Large,Athletic Gold,Naby,Brown,chips,https://example.com/product/4322
+57210977,633277,Large,Athletic Gold,Navy,Brown,chips,https://example.com/product/4322
 89735991,234778,Large,Maroon,Kelly Green,Grey,Li,https://example.com/product/9086
 61972249,699829,Small,Lime,Teal,Dark Navy,oops,https://example.com/product/4673
 83600469,636594,X-Large,Cardinal,Grey,Purple,Lov,https://example.com/product/6279
@@ -1505,7 +1505,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 57210977,983091,X-Small,Neon Pink,Athletic Gold,Lime,chips,https://example.com/product/6279
 82635591,922628,X-Large,Graphite,Athletic Gold,Scarlet,Peace,https://example.com/product/7465
 68960830,597361,Medium,Scarlet,,Texas Orange,Lov,https://example.com/product/7899
-57559343,411837,Medium,Neon Yellow,Naby,,Pea,https://example.com/product/4242
+57559343,411837,Medium,Neon Yellow,Navy,,Pea,https://example.com/product/4242
 61972249,717477,Large,Neon Orange,Vegas Gold,Kelly Green,Li,https://example.com/product/7465
 36262836,741256,X-Small,Neon Blue,Graphite,Scarlet,bob,
 47962050,871437,X-Small,Neon Blue,Cardinal,Orange,dove,https://example.com/product/4242
@@ -1530,7 +1530,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 47962050,680526,Medium,Olive,,,Hello,https://example.com/product/6279
 47962050,587933,Small,Maroon,Black,Maroon,Smile,
 51755383,928086,X-Large,Forest,Vegas Gold,Brown,oops,https://example.com/product/4673
-26512149,175197,X-Small,Sky,Naby,Neon Pink,euro,
+26512149,175197,X-Small,Sky,Navy,Neon Pink,euro,
 64645061,193027,X-Small,Vegas Gold,Graphite,Lime,,https://example.com/product/3625
 96504764,552621,X-Small,Neon Pink,Yellow,White,euro,https://example.com/product/4242
 82313200,488695,Large,Texas Orange,Silver,Sky,Smile,https://example.com/product/8634
@@ -1548,7 +1548,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 57210977,573295,X-Large,Orange,Neon Yellow,Neon Green,Pea,https://example.com/product/1948
 82635591,136890,X-Large,Neon Green,Neon Green,Neon Pink,Hello,https://example.com/product/3625
 83600469,527669,X-Large,Orange,Graphite,Olive,bob,https://example.com/product/9592
-51755383,926486,Large,Vegas Gold,Naby,Yellow,Peace,https://example.com/product/2736
+51755383,926486,Large,Vegas Gold,Navy,Yellow,Peace,https://example.com/product/2736
 99928412,979325,X-Small,Texas Orange,Sky,Cardinal,Lov,https://example.com/product/8634
 14388603,459782,X-Small,Maroon,Neon Yellow,Neon Blue,Li,https://example.com/product/4918
 87752455,483531,Medium,Purple,Olive,Dark Navy,,https://example.com/product/2736
@@ -1574,7 +1574,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 89735991,996886,X-Small,Lime,Bubblegum Pink,Silver,Li,https://example.com/product/2271
 26616684,655427,Large,Purple,Marlin Teal,Lime,bob,https://example.com/product/9086
 83600469,486287,Small,Marlin Teal,Bubblegum Pink,Sky,Smile,
-82635591,207352,X-Small,Naby,Texas Orange,Silver,nono,https://example.com/product/6279
+82635591,207352,X-Small,Navy,Texas Orange,Silver,nono,https://example.com/product/6279
 50674552,636227,Small,Neon Orange,Scarlet,Bubblegum Pink,euro,https://example.com/product/6279
 70975415,373535,Small,Bubblegum Pink,Texas Orange,Grey,Li,https://example.com/product/9592
 61972249,602734,X-Small,Lime,,Texas Orange,chips,https://example.com/product/4322
@@ -1587,7 +1587,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 57559343,890428,X-Large,Purple,Orange,Neon Blue,Smile,https://example.com/product/4673
 47962050,254478,X-Large,Orange,Dark Navy,Grey,Peace,https://example.com/product/4242
 47962050,633587,Small,Kelly Green,Black,Maroon,chips,https://example.com/product/2736
-51755383,309170,X-Large,Scarlet,Silver,Naby,Peace,https://example.com/product/4242
+51755383,309170,X-Large,Scarlet,Silver,Navy,Peace,https://example.com/product/4242
 76531484,156931,Large,Olive,Bubblegum Pink,Black,,
 89735991,658861,Small,Neon Green,Purple,Texas Orange,oops,https://example.com/product/2773
 70975415,228385,Medium,Silver,Forest,Olive,dove,
@@ -1602,7 +1602,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 70975415,365708,X-Large,Purple,Orange,Neon Blue,Hello,https://example.com/product/7465
 35784485,946313,Small,Purple,Texas Orange,,oops,https://example.com/product/2271
 82635591,628576,Medium,Teal,Texas Orange,Purple,bob,https://example.com/product/4242
-51755383,729636,X-Large,Naby,Texas Orange,Maroon,bob,https://example.com/product/9592
+51755383,729636,X-Large,Navy,Texas Orange,Maroon,bob,https://example.com/product/9592
 36262836,797675,X-Large,Texas Orange,,Neon Yellow,oops,https://example.com/product/9592
 57210977,451866,Large,Graphite,Cardinal,Silver,Peace,https://example.com/product/2271
 99928412,294164,Medium,Maroon,Teal,Neon Yellow,dove,
@@ -1619,7 +1619,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 68960830,896989,Large,Neon Yellow,,,,https://example.com/product/4322
 36262836,941906,Large,Neon Green,Cardinal,Purple,Love,
 82313200,183883,X-Large,Marlin Teal,Neon Pink,Bubblegum Pink,Hello,https://example.com/product/4322
-87752455,550114,Medium,Brown,Black,Naby,nono,https://example.com/product/7465
+87752455,550114,Medium,Brown,Black,Navy,nono,https://example.com/product/7465
 50674552,806389,X-Small,Brown,Yellow,Neon Green,dove,https://example.com/product/2736
 81820707,798832,Small,Blue,Neon Yellow,Maroon,dove,https://example.com/product/9086
 96504764,722458,Large,Grey,,Marlin Teal,euro,https://example.com/product/9086
@@ -1632,14 +1632,14 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 97225401,297480,Small,Purple,,Marlin Teal,Li,https://example.com/product/4918
 14388603,767346,Medium,Neon Yellow,Neon Yellow,Cardinal,dove,https://example.com/product/9086
 70975415,222464,X-Large,Sky,Purple,Grey,Hello,
-82313200,615388,Medium,Kelly Green,Naby,Bubblegum Pink,Happy,https://example.com/product/9366
+82313200,615388,Medium,Kelly Green,Navy,Bubblegum Pink,Happy,https://example.com/product/9366
 57210977,367673,Medium,Orange,Marlin Teal,Marlin Teal,Smile,https://example.com/product/7899
 61972249,894628,X-Small,Grey,Brown,Olive,bob,https://example.com/product/9086
 36262836,395960,Small,Maroon,Marlin Teal,Vegas Gold,Lov,https://example.com/product/4918
 97225401,846854,Medium,Kelly Green,Neon Yellow,Brown,bob,https://example.com/product/4242
 89171469,616410,X-Small,White,Neon Green,Dark Navy,,
 57210977,711105,Large,Kelly Green,Vegas Gold,Lime,Peace,https://example.com/product/7899
-57559343,904744,Medium,Marlin Teal,Brown,Naby,Happy,https://example.com/product/2773
+57559343,904744,Medium,Marlin Teal,Brown,Navy,Happy,https://example.com/product/2773
 26512149,183962,Medium,Neon Orange,Bubblegum Pink,Neon Green,dove,https://example.com/product/4242
 14405519,958640,X-Small,Scarlet,Neon Yellow,Forest,euro,https://example.com/product/4918
 51755383,174348,Medium,Athletic Gold,Neon Yellow,Neon Blue,chips,https://example.com/product/7465
@@ -1651,8 +1651,8 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 89171469,242041,Medium,Marlin Teal,Scarlet,Yellow,chips,https://example.com/product/4918
 47962050,110789,X-Small,Graphite,,Maroon,Love,https://example.com/product/2271
 76531484,818827,Large,Neon Pink,Grey,Yellow,Pea,https://example.com/product/3625
-99928412,389065,X-Small,Bubblegum Pink,Maroon,Naby,Pea,https://example.com/product/9086
-68960830,107209,X-Large,Teal,,Naby,Lov,
+99928412,389065,X-Small,Bubblegum Pink,Maroon,Navy,Pea,https://example.com/product/9086
+68960830,107209,X-Large,Teal,,Navy,Lov,
 30333370,444500,X-Small,Blue,Sky,Scarlet,Love,https://example.com/product/3130
 47962050,997521,Medium,Lime,Texas Orange,Scarlet,Pea,https://example.com/product/9592
 57559343,607906,Large,Cardinal,Teal,Vegas Gold,dove,https://example.com/product/4242
@@ -1669,10 +1669,10 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 61972249,871213,Medium,Olive,Neon Yellow,Orange,Pea,https://example.com/product/4673
 30333370,303092,Large,Maroon,Neon Orange,Blue,Peace,
 26616684,937322,X-Small,Purple,Scarlet,Teal,Li,
-14388603,635852,Small,Orange,Naby,Neon Yellow,euro,https://example.com/product/8634
+14388603,635852,Small,Orange,Navy,Neon Yellow,euro,https://example.com/product/8634
 68960830,352013,Large,Graphite,Texas Orange,Orange,Peace,https://example.com/product/8634
 99928412,648650,X-Large,Blue,Neon Pink,Maroon,oops,https://example.com/product/2271
-26512149,393548,Large,Naby,Sky,Black,nono,https://example.com/product/2271
+26512149,393548,Large,Navy,Sky,Black,nono,https://example.com/product/2271
 36262836,316758,Large,Bubblegum Pink,Bubblegum Pink,Neon Blue,Love,https://example.com/product/9592
 99928412,669641,Small,Silver,Neon Yellow,Purple,Happy,https://example.com/product/2736
 14405519,146131,Large,Teal,Scarlet,Vegas Gold,bob,https://example.com/product/3130
@@ -1684,8 +1684,8 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 83600469,398166,X-Small,Sky,Yellow,Marlin Teal,Peace,
 14388603,252152,Large,Blue,Black,Olive,bob,https://example.com/product/9592
 29982865,362946,X-Large,Neon Pink,,Yellow,oops,https://example.com/product/4673
-97225401,249857,Medium,Naby,Blue,Grey,bob,https://example.com/product/7899
-96504764,828275,Medium,Neon Yellow,Naby,,dove,
+97225401,249857,Medium,Navy,Blue,Grey,bob,https://example.com/product/7899
+96504764,828275,Medium,Neon Yellow,Navy,,dove,
 30333370,745182,Medium,Blue,Orange,,Lov,https://example.com/product/9366
 61972249,291973,Medium,Kelly Green,Athletic Gold,Neon Orange,Smile,https://example.com/product/2736
 26512149,532255,X-Large,Silver,Neon Pink,Black,Li,https://example.com/product/4673
@@ -1698,8 +1698,8 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 51755383,701471,Medium,Lime,,Texas Orange,Pea,https://example.com/product/3130
 36262836,695244,Medium,Maroon,Neon Yellow,Olive,Lov,https://example.com/product/3130
 64645061,621712,X-Large,Forest,Dark Navy,Purple,Li,https://example.com/product/8634
-36262836,705235,Medium,Naby,Neon Orange,Brown,dove,https://example.com/product/4242
-57210977,141522,Medium,Naby,Neon Orange,Scarlet,bob,https://example.com/product/7899
+36262836,705235,Medium,Navy,Neon Orange,Brown,dove,https://example.com/product/4242
+57210977,141522,Medium,Navy,Neon Orange,Scarlet,bob,https://example.com/product/7899
 64645061,306942,Small,Neon Orange,Grey,Yellow,Peace,https://example.com/product/7899
 50674552,982374,Small,Dark Navy,Vegas Gold,Neon Yellow,Pea,https://example.com/product/9592
 81820707,670695,Small,Scarlet,Dark Navy,Olive,Love,https://example.com/product/2773
@@ -1718,7 +1718,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 61972249,591147,X-Large,Sky,,Kelly Green,nono,https://example.com/product/8634
 70975415,609344,X-Large,Neon Yellow,Kelly Green,Black,Peace,https://example.com/product/2271
 78804273,812214,X-Large,Teal,Silver,Silver,Love,https://example.com/product/7465
-26616684,133908,X-Large,Naby,White,Blue,Love,https://example.com/product/3625
+26616684,133908,X-Large,Navy,White,Blue,Love,https://example.com/product/3625
 16573393,717292,Large,Teal,Blue,Scarlet,bob,https://example.com/product/1948
 51755383,235222,X-Large,Olive,Orange,Black,chips,https://example.com/product/4918
 16573393,548028,X-Large,Texas Orange,Scarlet,Vegas Gold,Happy,https://example.com/product/3130
@@ -1731,7 +1731,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 35784485,441860,Small,Kelly Green,Athletic Gold,Silver,,https://example.com/product/2271
 57210977,555248,X-Small,Orange,Olive,Kelly Green,Smile,https://example.com/product/8634
 14388603,213155,X-Large,Maroon,Forest,Olive,,https://example.com/product/7465
-64645061,500401,X-Large,Naby,Neon Blue,Neon Orange,euro,https://example.com/product/4242
+64645061,500401,X-Large,Navy,Neon Blue,Neon Orange,euro,https://example.com/product/4242
 14405519,627768,Medium,Neon Blue,Texas Orange,Blue,bob,https://example.com/product/7899
 68960830,671148,X-Small,Scarlet,Grey,Vegas Gold,Lov,https://example.com/product/3130
 26616684,945589,Small,Lime,Grey,Purple,nono,
@@ -1749,10 +1749,10 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 14405519,671611,X-Small,Sky,Grey,Vegas Gold,chips,https://example.com/product/8634
 61972249,540037,Small,Cardinal,,Dark Navy,Li,https://example.com/product/8634
 51755383,776635,Small,Neon Yellow,Athletic Gold,Silver,Li,https://example.com/product/8634
-30333370,570142,Small,Naby,Maroon,Black,nono,https://example.com/product/4673
+30333370,570142,Small,Navy,Maroon,Black,nono,https://example.com/product/4673
 51755383,833166,Large,Sky,Bubblegum Pink,Blue,nono,https://example.com/product/9592
 82313200,474029,Medium,Yellow,Forest,Blue,Pea,https://example.com/product/2271
-35784485,256660,Small,Naby,Vegas Gold,,oops,https://example.com/product/9592
+35784485,256660,Small,Navy,Vegas Gold,,oops,https://example.com/product/9592
 16573393,835175,X-Large,Scarlet,Teal,Neon Green,nono,https://example.com/product/2736
 29982865,469647,X-Small,Silver,Brown,Forest,nono,https://example.com/product/4322
 30333370,781048,Large,Neon Pink,Graphite,Neon Pink,,https://example.com/product/2773
@@ -1786,7 +1786,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 97225401,811536,Medium,Sky,Yellow,Blue,chips,https://example.com/product/3625
 99928412,704342,Medium,Grey,Cardinal,Purple,chips,https://example.com/product/2773
 68960830,330405,Large,Blue,Grey,Cardinal,nono,https://example.com/product/8634
-82313200,402943,X-Large,Neon Yellow,Naby,,Smile,https://example.com/product/6279
+82313200,402943,X-Large,Neon Yellow,Navy,,Smile,https://example.com/product/6279
 29982865,819550,Large,Blue,Neon Blue,Blue,chips,
 47962050,810456,Small,Kelly Green,Athletic Gold,Vegas Gold,Li,https://example.com/product/9366
 61972249,161319,Large,Neon Blue,Graphite,Silver,euro,https://example.com/product/2271
@@ -1800,7 +1800,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 14388603,844778,Medium,Bubblegum Pink,Teal,Dark Navy,Love,https://example.com/product/2773
 68960830,661326,Medium,Sky,Neon Orange,Blue,euro,https://example.com/product/3625
 26512149,419273,Small,Bubblegum Pink,Bubblegum Pink,Yellow,Lov,
-83600469,734959,Medium,Neon Pink,Purple,Naby,Love,https://example.com/product/1948
+83600469,734959,Medium,Neon Pink,Purple,Navy,Love,https://example.com/product/1948
 47962050,514655,X-Large,Neon Orange,Sky,Sky,Hello,https://example.com/product/1948
 36262836,434763,Medium,Athletic Gold,Yellow,Kelly Green,,https://example.com/product/1948
 29982865,101833,Large,Neon Yellow,Grey,Lime,,https://example.com/product/9366
@@ -1812,7 +1812,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 26616684,413553,Large,Blue,White,Cardinal,Pea,
 50674552,465810,X-Small,Teal,Dark Navy,Forest,Smile,https://example.com/product/1948
 14388603,519619,X-Small,Teal,Black,Grey,Love,https://example.com/product/6279
-64645061,781806,Medium,Neon Orange,Naby,Lime,,https://example.com/product/4242
+64645061,781806,Medium,Neon Orange,Navy,Lime,,https://example.com/product/4242
 61972249,170877,X-Large,Olive,Neon Orange,Black,nono,
 16573393,350837,X-Small,Teal,,Orange,Hello,
 51755383,548965,Large,Vegas Gold,Sky,Maroon,Happy,https://example.com/product/3625
@@ -1821,7 +1821,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 26616684,264422,Medium,Scarlet,Teal,Kelly Green,Love,https://example.com/product/4322
 70975415,800221,Large,Neon Blue,Neon Green,Texas Orange,dove,https://example.com/product/3625
 97225401,508668,X-Small,Neon Blue,Neon Pink,Texas Orange,Peace,https://example.com/product/4242
-61972249,879761,X-Large,Forest,Naby,Cardinal,euro,https://example.com/product/2773
+61972249,879761,X-Large,Forest,Navy,Cardinal,euro,https://example.com/product/2773
 16573393,608492,X-Large,Kelly Green,Purple,Scarlet,Pea,https://example.com/product/7465
 14405519,323376,X-Small,Blue,Bubblegum Pink,Lime,bob,https://example.com/product/3625
 82635591,982683,X-Large,Neon Pink,Athletic Gold,Athletic Gold,bob,https://example.com/product/9592
@@ -1851,7 +1851,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 70975415,354670,X-Large,Bubblegum Pink,Lime,Neon Yellow,,https://example.com/product/4673
 50674552,520510,Small,Bubblegum Pink,White,Olive,Lov,https://example.com/product/1948
 51755383,585023,Small,Black,Neon Blue,Texas Orange,Li,https://example.com/product/7465
-26512149,210901,Medium,Naby,Neon Pink,Kelly Green,Li,
+26512149,210901,Medium,Navy,Neon Pink,Kelly Green,Li,
 76531484,744634,X-Small,White,Marlin Teal,Brown,Hello,https://example.com/product/7899
 87752455,320434,Small,Dark Navy,Yellow,Dark Navy,Peace,https://example.com/product/9592
 68960830,876346,Medium,Blue,Lime,Neon Blue,nono,https://example.com/product/8634
@@ -1868,16 +1868,16 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 51755383,799364,Large,Cardinal,Kelly Green,Black,chips,https://example.com/product/4673
 26616684,488282,Medium,Bubblegum Pink,Neon Orange,Sky,bob,https://example.com/product/7465
 30333370,578651,Small,Maroon,Blue,Forest,Smile,https://example.com/product/2773
-96504764,245507,X-Large,Naby,Dark Navy,Silver,Peace,https://example.com/product/2271
+96504764,245507,X-Large,Navy,Dark Navy,Silver,Peace,https://example.com/product/2271
 83600469,471131,Small,Silver,Neon Orange,Maroon,Lov,https://example.com/product/7899
 16573393,770053,Small,Neon Green,Brown,Teal,Peace,https://example.com/product/1948
 76531484,361826,Small,Texas Orange,Marlin Teal,Grey,Lov,https://example.com/product/3625
 81820707,138310,Small,Grey,Sky,Kelly Green,chips,https://example.com/product/1948
-36262836,827198,X-Large,Naby,Neon Yellow,Lime,Hello,https://example.com/product/3625
+36262836,827198,X-Large,Navy,Neon Yellow,Lime,Hello,https://example.com/product/3625
 70975415,681425,X-Small,Neon Blue,Brown,Kelly Green,Lov,https://example.com/product/9366
 50674552,516997,X-Large,Neon Blue,Olive,Blue,oops,
 26512149,610741,Large,Neon Green,Neon Pink,Olive,euro,https://example.com/product/8634
-89735991,286032,Small,Graphite,Naby,Purple,Smile,https://example.com/product/9086
+89735991,286032,Small,Graphite,Navy,Purple,Smile,https://example.com/product/9086
 57210977,364324,Small,Neon Orange,White,Olive,chips,https://example.com/product/4242
 14405519,407509,Large,Teal,Kelly Green,,Peace,
 87752455,441010,Small,Athletic Gold,Olive,Neon Yellow,Pea,https://example.com/product/9086
@@ -1889,17 +1889,17 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 82635591,390615,Large,Texas Orange,Yellow,Scarlet,Peace,https://example.com/product/4673
 57559343,769835,Small,Kelly Green,Blue,Grey,Happy,https://example.com/product/2773
 97225401,947374,Small,Neon Yellow,White,Neon Pink,Lov,https://example.com/product/2271
-26616684,546459,Large,Naby,Silver,Blue,nono,https://example.com/product/7465
+26616684,546459,Large,Navy,Silver,Blue,nono,https://example.com/product/7465
 47962050,797451,X-Large,Kelly Green,Vegas Gold,Kelly Green,bob,https://example.com/product/3625
 97225401,272241,Medium,Kelly Green,Neon Pink,Forest,oops,https://example.com/product/1948
 89735991,362146,Small,Brown,Graphite,Grey,Peace,https://example.com/product/4322
 57559343,364036,Medium,Kelly Green,Orange,Silver,Li,https://example.com/product/8634
 96504764,348577,Small,Blue,Olive,,chips,https://example.com/product/4918
-78804273,185647,Medium,Kelly Green,Naby,Sky,bob,https://example.com/product/4673
+78804273,185647,Medium,Kelly Green,Navy,Sky,bob,https://example.com/product/4673
 64645061,245222,X-Large,Purple,Orange,Sky,Happy,https://example.com/product/6279
 51755383,918413,Small,Neon Orange,Olive,Neon Green,Happy,https://example.com/product/9086
 76531484,106523,Medium,Neon Yellow,Grey,Lime,oops,
-57559343,263090,Medium,White,Naby,Neon Yellow,Hello,https://example.com/product/4673
+57559343,263090,Medium,White,Navy,Neon Yellow,Hello,https://example.com/product/4673
 57559343,319795,X-Large,Neon Green,White,,dove,https://example.com/product/4242
 50674552,570956,Large,Bubblegum Pink,Forest,Orange,oops,https://example.com/product/6279
 61972249,439245,Large,Brown,Sky,,Pea,https://example.com/product/1948
@@ -1909,21 +1909,21 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 16573393,271339,Large,Neon Orange,Olive,Lime,Smile,https://example.com/product/9366
 70975415,335054,X-Small,Blue,Neon Blue,Olive,bob,https://example.com/product/4322
 26616684,642713,Medium,Scarlet,Grey,Texas Orange,Happy,https://example.com/product/4673
-82635591,403148,X-Small,Naby,Maroon,Forest,Love,https://example.com/product/1948
-83600469,306842,Small,Olive,Naby,Neon Orange,Li,https://example.com/product/8634
+82635591,403148,X-Small,Navy,Maroon,Forest,Love,https://example.com/product/1948
+83600469,306842,Small,Olive,Navy,Neon Orange,Li,https://example.com/product/8634
 83600469,640140,Medium,Silver,Olive,Purple,chips,https://example.com/product/4322
 26616684,699174,Medium,Marlin Teal,Yellow,Texas Orange,,https://example.com/product/1948
 30333370,124535,X-Large,Yellow,Marlin Teal,Forest,Hello,https://example.com/product/4673
 99928412,359395,Large,Kelly Green,Kelly Green,Silver,dove,https://example.com/product/7465
 57210977,526588,Large,Olive,Blue,Olive,Lov,
-30333370,452842,Small,Maroon,Dark Navy,Naby,Happy,https://example.com/product/3130
+30333370,452842,Small,Maroon,Dark Navy,Navy,Happy,https://example.com/product/3130
 82313200,506620,X-Large,Orange,Yellow,Athletic Gold,oops,https://example.com/product/2736
 36262836,729761,X-Large,Neon Blue,Brown,Black,Smile,https://example.com/product/1948
 14388603,148946,Medium,Athletic Gold,Neon Orange,Brown,Pea,https://example.com/product/4918
 29982865,596056,Medium,Neon Pink,Neon Orange,Vegas Gold,euro,https://example.com/product/1948
 36262836,942884,Small,Graphite,Forest,Neon Green,,https://example.com/product/9592
 47962050,994277,X-Large,Yellow,Cardinal,Yellow,nono,
-57210977,887279,Large,Lime,Naby,Blue,bob,https://example.com/product/1948
+57210977,887279,Large,Lime,Navy,Blue,bob,https://example.com/product/1948
 57210977,795757,X-Small,Kelly Green,Dark Navy,,Hello,https://example.com/product/3130
 57559343,570367,Large,Graphite,Grey,Maroon,Lov,https://example.com/product/9592
 78804273,768829,X-Small,Teal,Neon Yellow,Graphite,Smile,https://example.com/product/9366
@@ -1945,7 +1945,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 14388603,979278,Large,Olive,Brown,Teal,Hello,https://example.com/product/2736
 16573393,185061,Medium,White,Yellow,Dark Navy,Happy,https://example.com/product/9366
 51755383,858397,Large,Grey,Graphite,Neon Orange,Smile,https://example.com/product/7465
-57559343,216448,Large,Texas Orange,Kelly Green,Naby,Lov,https://example.com/product/2271
+57559343,216448,Large,Texas Orange,Kelly Green,Navy,Lov,https://example.com/product/2271
 96504764,377629,Medium,Lime,Blue,Blue,nono,https://example.com/product/7465
 14405519,792617,Large,Orange,Yellow,Bubblegum Pink,Li,
 68960830,217527,Medium,Yellow,Kelly Green,Scarlet,Li,https://example.com/product/2271
@@ -1978,7 +1978,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 30333370,720934,X-Large,Neon Blue,Kelly Green,Lime,dove,
 57559343,375983,Small,Sky,,,dove,https://example.com/product/4322
 82635591,595473,X-Large,Graphite,Silver,,Pea,https://example.com/product/9592
-14405519,898518,X-Small,Graphite,Black,Naby,Lov,https://example.com/product/2736
+14405519,898518,X-Small,Graphite,Black,Navy,Lov,https://example.com/product/2736
 99928412,808869,X-Small,Graphite,Cardinal,Vegas Gold,Smile,https://example.com/product/2271
 29982865,296229,Medium,Blue,Maroon,Neon Orange,nono,https://example.com/product/2271
 76531484,658880,Medium,Texas Orange,Marlin Teal,Maroon,Li,
@@ -1990,30 +1990,30 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 64645061,551326,X-Large,Teal,,Neon Orange,Smile,
 89735991,848121,X-Small,Graphite,Neon Green,Forest,bob,
 61972249,108637,X-Small,White,Athletic Gold,Kelly Green,bob,https://example.com/product/3130
-97225401,663237,X-Large,Naby,White,Blue,Pea,https://example.com/product/6279
+97225401,663237,X-Large,Navy,White,Blue,Pea,https://example.com/product/6279
 57210977,393430,Small,Sky,Grey,Lime,bob,https://example.com/product/3625
 70975415,578922,X-Small,Lime,Maroon,Texas Orange,euro,https://example.com/product/1948
 78804273,293515,Large,Dark Navy,Neon Blue,Blue,oops,https://example.com/product/7899
 14388603,116880,X-Small,Neon Yellow,Kelly Green,Orange,Love,https://example.com/product/3625
-81820707,459753,X-Small,Naby,Blue,Purple,bob,
+81820707,459753,X-Small,Navy,Blue,Purple,bob,
 16573393,743802,X-Small,Teal,,,Peace,https://example.com/product/9366
-97225401,799110,Medium,Naby,Forest,Maroon,Pea,https://example.com/product/4673
+97225401,799110,Medium,Navy,Forest,Maroon,Pea,https://example.com/product/4673
 57559343,612610,X-Small,White,,Brown,,https://example.com/product/7899
 16573393,934833,X-Small,Blue,Marlin Teal,Sky,euro,https://example.com/product/3130
 35784485,988772,X-Large,Texas Orange,Neon Blue,Maroon,chips,
 70975415,428046,Medium,Brown,Neon Orange,Purple,Hello,https://example.com/product/2773
 82313200,206428,X-Small,White,Texas Orange,,euro,https://example.com/product/2736
 50674552,810022,X-Large,Olive,Neon Orange,Orange,bob,https://example.com/product/7899
-26616684,825956,Medium,White,Olive,Naby,euro,https://example.com/product/4918
+26616684,825956,Medium,White,Olive,Navy,euro,https://example.com/product/4918
 87752455,925539,Small,Dark Navy,Lime,Maroon,oops,https://example.com/product/9086
 97225401,711695,Small,Grey,White,,bob,https://example.com/product/7899
 26616684,356369,Medium,Olive,Forest,Neon Blue,oops,https://example.com/product/9366
 96504764,687669,X-Large,Dark Navy,Brown,Dark Navy,Li,https://example.com/product/7465
 78804273,776521,X-Large,Graphite,Vegas Gold,Neon Orange,euro,https://example.com/product/1948
 82635591,286420,Medium,Bubblegum Pink,,,Hello,https://example.com/product/9086
-76531484,803248,Small,Naby,Teal,Grey,Love,https://example.com/product/3130
+76531484,803248,Small,Navy,Teal,Grey,Love,https://example.com/product/3130
 97225401,213598,X-Small,Kelly Green,Neon Blue,Marlin Teal,Happy,https://example.com/product/7899
-14388603,263240,Large,Neon Pink,Naby,Olive,Peace,https://example.com/product/2736
+14388603,263240,Large,Neon Pink,Navy,Olive,Peace,https://example.com/product/2736
 76531484,426743,Small,Maroon,Neon Green,Orange,Lov,https://example.com/product/3130
 51755383,226946,X-Small,Neon Orange,Lime,Kelly Green,dove,https://example.com/product/3625
 76531484,541435,Small,Orange,Neon Blue,Lime,Lov,https://example.com/product/2736
@@ -2032,7 +2032,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 47962050,475307,Large,Neon Pink,Neon Yellow,,chips,https://example.com/product/9086
 16573393,799159,X-Large,Olive,Graphite,Dark Navy,oops,https://example.com/product/6279
 87752455,332050,X-Small,Dark Navy,Kelly Green,Vegas Gold,Pea,https://example.com/product/4673
-57559343,310472,X-Small,Cardinal,Blue,Naby,nono,https://example.com/product/4918
+57559343,310472,X-Small,Cardinal,Blue,Navy,nono,https://example.com/product/4918
 64645061,373047,Small,Cardinal,,Brown,chips,https://example.com/product/3130
 47962050,592517,X-Small,Kelly Green,Black,Cardinal,nono,https://example.com/product/2736
 81820707,351756,Large,Olive,Grey,Neon Blue,Happy,
@@ -2047,7 +2047,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 51755383,408140,Medium,White,Vegas Gold,Neon Pink,euro,https://example.com/product/1948
 82635591,757983,X-Large,Neon Green,Neon Yellow,Silver,oops,https://example.com/product/8634
 83600469,279306,Large,White,Yellow,Cardinal,Happy,
-51755383,510349,X-Small,Black,Lime,Naby,Hello,https://example.com/product/9592
+51755383,510349,X-Small,Black,Lime,Navy,Hello,https://example.com/product/9592
 30333370,656470,Large,Maroon,Orange,Neon Blue,dove,https://example.com/product/2773
 97225401,656195,X-Small,Grey,Purple,Lime,Peace,https://example.com/product/2736
 36262836,716734,Large,Yellow,Orange,Athletic Gold,oops,https://example.com/product/8634
@@ -2061,7 +2061,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 14405519,171600,X-Large,Graphite,Athletic Gold,White,Pea,https://example.com/product/6279
 29982865,746608,X-Small,Dark Navy,Blue,Kelly Green,,https://example.com/product/7465
 76531484,817046,Medium,Forest,Neon Yellow,Forest,nono,https://example.com/product/2271
-83600469,865346,X-Small,Naby,Olive,Teal,Pea,https://example.com/product/4322
+83600469,865346,X-Small,Navy,Olive,Teal,Pea,https://example.com/product/4322
 26616684,553315,Small,Silver,White,Teal,Peace,
 14405519,625813,Medium,Blue,Sky,Olive,Lov,https://example.com/product/3625
 61972249,833451,X-Small,Cardinal,Texas Orange,Neon Pink,euro,https://example.com/product/1948
@@ -2071,7 +2071,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 29982865,701117,Small,Cardinal,Maroon,Kelly Green,nono,https://example.com/product/3130
 82313200,594353,X-Small,Cardinal,Kelly Green,Forest,chips,
 47962050,422480,Medium,White,Marlin Teal,,Smile,https://example.com/product/4673
-89735991,292726,X-Large,Scarlet,Kelly Green,Naby,,https://example.com/product/6279
+89735991,292726,X-Large,Scarlet,Kelly Green,Navy,,https://example.com/product/6279
 64645061,356664,X-Small,Brown,Bubblegum Pink,Scarlet,Happy,https://example.com/product/4242
 70975415,713908,Small,Texas Orange,White,Neon Green,Pea,https://example.com/product/7899
 87752455,839438,Medium,Teal,Orange,Scarlet,Peace,https://example.com/product/4673
@@ -2079,14 +2079,14 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 14388603,358272,X-Large,Grey,Cardinal,Graphite,Pea,https://example.com/product/9086
 57210977,893256,X-Small,Vegas Gold,Sky,Scarlet,dove,
 30333370,366014,Medium,Scarlet,Forest,Vegas Gold,dove,https://example.com/product/2773
-96504764,262337,Small,Naby,Olive,Naby,chips,https://example.com/product/7465
-36262836,726695,Large,Black,Naby,White,Hello,https://example.com/product/4673
+96504764,262337,Small,Navy,Olive,Navy,chips,https://example.com/product/7465
+36262836,726695,Large,Black,Navy,White,Hello,https://example.com/product/4673
 14388603,846025,X-Small,White,Marlin Teal,Sky,nono,https://example.com/product/7465
 47962050,129812,X-Large,Purple,Neon Blue,Athletic Gold,Smile,https://example.com/product/4242
 89735991,964459,X-Small,Neon Orange,Grey,Sky,dove,https://example.com/product/2773
 87752455,402802,X-Large,Neon Pink,Orange,Black,,https://example.com/product/6279
 83600469,173649,Large,Dark Navy,Graphite,Lime,bob,https://example.com/product/9592
-76531484,500720,X-Small,Naby,Neon Blue,Blue,chips,
+76531484,500720,X-Small,Navy,Neon Blue,Blue,chips,
 83600469,363853,Large,Neon Blue,Maroon,Graphite,Peace,https://example.com/product/4242
 82635591,587826,Large,Purple,Neon Orange,Yellow,Love,https://example.com/product/3130
 50674552,589535,Small,Forest,Texas Orange,Teal,,https://example.com/product/3130
@@ -2114,7 +2114,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 82635591,820871,Large,Athletic Gold,Marlin Teal,Sky,Love,https://example.com/product/1948
 99928412,185675,Large,Neon Blue,Cardinal,Dark Navy,,https://example.com/product/4242
 96504764,592821,Medium,Sky,Silver,White,bob,https://example.com/product/4242
-70975415,497384,X-Small,Purple,Naby,Neon Blue,Peace,https://example.com/product/2271
+70975415,497384,X-Small,Purple,Navy,Neon Blue,Peace,https://example.com/product/2271
 30333370,472248,Medium,Neon Yellow,Neon Green,Maroon,Love,https://example.com/product/7899
 64645061,913514,X-Small,Neon Yellow,Teal,Bubblegum Pink,Lov,https://example.com/product/2271
 36262836,290441,Small,Dark Navy,Purple,Texas Orange,oops,
@@ -2138,7 +2138,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 47962050,112052,Medium,Forest,Lime,Sky,Happy,https://example.com/product/4242
 76531484,497990,Small,Bubblegum Pink,Orange,Teal,Li,
 57210977,154780,X-Small,Grey,Black,Grey,Smile,https://example.com/product/4673
-26616684,289338,Large,Athletic Gold,Teal,Naby,Happy,https://example.com/product/2736
+26616684,289338,Large,Athletic Gold,Teal,Navy,Happy,https://example.com/product/2736
 64645061,743709,Large,Texas Orange,Forest,Bubblegum Pink,Love,https://example.com/product/2736
 26616684,393345,Medium,Brown,Olive,,Smile,https://example.com/product/4242
 78804273,667639,Medium,Grey,Kelly Green,,Happy,https://example.com/product/4918
@@ -2182,10 +2182,10 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 82635591,469725,Medium,Neon Orange,Purple,Lime,Hello,https://example.com/product/9592
 29982865,137321,Medium,Purple,Blue,Texas Orange,Peace,https://example.com/product/7465
 16573393,305473,Medium,Graphite,Athletic Gold,Olive,Lov,
-57559343,618049,Small,Silver,Naby,Purple,bob,https://example.com/product/8634
+57559343,618049,Small,Silver,Navy,Purple,bob,https://example.com/product/8634
 29982865,957558,Large,Dark Navy,Teal,Purple,oops,https://example.com/product/8634
-16573393,591976,X-Large,Naby,Texas Orange,Olive,Love,https://example.com/product/2271
-78804273,725391,Large,Naby,Forest,Yellow,Happy,https://example.com/product/9366
+16573393,591976,X-Large,Navy,Texas Orange,Olive,Love,https://example.com/product/2271
+78804273,725391,Large,Navy,Forest,Yellow,Happy,https://example.com/product/9366
 61972249,619214,Large,White,Grey,Grey,Hello,https://example.com/product/7899
 26512149,998161,X-Large,Cardinal,Maroon,Lime,Love,https://example.com/product/7465
 64645061,300839,X-Small,Neon Green,Teal,Neon Orange,Smile,https://example.com/product/3625
@@ -2193,23 +2193,23 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 29982865,338201,Small,Brown,Silver,Neon Pink,Lov,https://example.com/product/1948
 97225401,627472,Small,Dark Navy,Neon Green,Maroon,chips,https://example.com/product/9592
 26616684,370639,X-Large,Teal,Purple,Vegas Gold,Peace,https://example.com/product/4673
-97225401,118248,Large,Yellow,Brown,Naby,bob,https://example.com/product/1948
+97225401,118248,Large,Yellow,Brown,Navy,bob,https://example.com/product/1948
 97225401,898769,Large,Scarlet,Blue,Black,nono,https://example.com/product/9592
 70975415,258004,X-Small,Blue,Grey,Neon Pink,Lov,https://example.com/product/4673
 61972249,977121,Large,Neon Yellow,Texas Orange,Orange,Happy,https://example.com/product/1948
 14405519,733598,X-Large,Forest,Dark Navy,Forest,chips,
-89735991,165369,Medium,Naby,,,Li,
+89735991,165369,Medium,Navy,,,Li,
 29982865,863909,Small,Sky,Scarlet,Neon Pink,euro,https://example.com/product/6279
 68960830,291784,X-Large,Neon Orange,Maroon,Scarlet,Peace,
 89735991,504185,Large,Athletic Gold,Marlin Teal,Neon Green,chips,https://example.com/product/6279
 51755383,224906,X-Small,Graphite,Vegas Gold,Teal,Happy,https://example.com/product/4242
-64645061,605171,X-Small,Naby,Maroon,Kelly Green,Pea,https://example.com/product/6279
+64645061,605171,X-Small,Navy,Maroon,Kelly Green,Pea,https://example.com/product/6279
 82313200,727689,Small,Kelly Green,Athletic Gold,Silver,bob,https://example.com/product/9366
 14388603,979413,X-Large,Neon Green,Cardinal,White,Pea,https://example.com/product/2773
-61972249,383121,X-Large,Marlin Teal,Naby,Bubblegum Pink,Love,https://example.com/product/4322
+61972249,383121,X-Large,Marlin Teal,Navy,Bubblegum Pink,Love,https://example.com/product/4322
 87752455,360223,Small,Maroon,Marlin Teal,Graphite,oops,https://example.com/product/4673
 16573393,394538,X-Large,Vegas Gold,Dark Navy,Maroon,Pea,https://example.com/product/3625
-81820707,751151,X-Small,Grey,Naby,,Li,
+81820707,751151,X-Small,Grey,Navy,,Li,
 70975415,152240,X-Small,Neon Yellow,Brown,White,Li,https://example.com/product/2773
 89171469,432689,Small,Cardinal,Silver,Marlin Teal,Lov,https://example.com/product/7465
 16573393,357408,X-Large,Teal,White,Neon Pink,nono,
@@ -2244,7 +2244,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 76531484,747710,Large,White,,Blue,euro,https://example.com/product/6279
 47962050,282306,Small,Vegas Gold,Teal,Lime,Peace,https://example.com/product/7465
 81820707,371442,X-Large,Forest,Texas Orange,Vegas Gold,Hello,https://example.com/product/8634
-68960830,713260,X-Small,Naby,Olive,Black,Love,https://example.com/product/7465
+68960830,713260,X-Small,Navy,Olive,Black,Love,https://example.com/product/7465
 97225401,649795,X-Large,Bubblegum Pink,Black,Purple,Pea,https://example.com/product/8634
 47962050,175486,Medium,Neon Pink,Teal,Neon Blue,Lov,https://example.com/product/9592
 26616684,468081,Small,Marlin Teal,Kelly Green,Lime,Peace,https://example.com/product/7899
@@ -2256,7 +2256,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 14405519,385506,X-Large,Black,Kelly Green,Vegas Gold,Lov,https://example.com/product/2773
 50674552,302891,X-Large,Cardinal,Lime,Neon Yellow,bob,https://example.com/product/2773
 96504764,799199,Small,Marlin Teal,Neon Green,Lime,,https://example.com/product/7465
-35784485,523537,X-Small,Naby,Yellow,Scarlet,Smile,https://example.com/product/2271
+35784485,523537,X-Small,Navy,Yellow,Scarlet,Smile,https://example.com/product/2271
 97225401,903961,Medium,Grey,Dark Navy,Neon Orange,Hello,https://example.com/product/9592
 82635591,208958,Large,Forest,Silver,Vegas Gold,bob,https://example.com/product/2271
 57210977,792753,Medium,Scarlet,Grey,Scarlet,,
@@ -2266,28 +2266,28 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 16573393,106178,Small,Forest,Grey,Texas Orange,Lov,https://example.com/product/1948
 76531484,786072,X-Small,Neon Yellow,Teal,Cardinal,Pea,https://example.com/product/3130
 83600469,552195,X-Large,Silver,Neon Yellow,White,Smile,https://example.com/product/4242
-57559343,252749,X-Small,Neon Blue,Forest,Naby,nono,https://example.com/product/7465
+57559343,252749,X-Small,Neon Blue,Forest,Navy,nono,https://example.com/product/7465
 82313200,362831,X-Large,Graphite,Black,Neon Pink,,https://example.com/product/9592
 61972249,928035,Medium,Graphite,Scarlet,Athletic Gold,euro,https://example.com/product/4918
-47962050,879293,X-Small,Neon Pink,Naby,Sky,Pea,https://example.com/product/7899
+47962050,879293,X-Small,Neon Pink,Navy,Sky,Pea,https://example.com/product/7899
 76531484,893531,Large,Neon Orange,Texas Orange,Maroon,Happy,https://example.com/product/9086
 57210977,515717,Small,Olive,Olive,Black,Happy,
 36262836,745275,X-Large,Vegas Gold,Blue,White,euro,https://example.com/product/3130
-14405519,654717,X-Large,Naby,Silver,Neon Orange,dove,https://example.com/product/2773
+14405519,654717,X-Large,Navy,Silver,Neon Orange,dove,https://example.com/product/2773
 78804273,928582,X-Large,Orange,Forest,Sky,Lov,https://example.com/product/2271
 61972249,295938,X-Small,Black,Forest,Scarlet,nono,https://example.com/product/4322
 14388603,863004,X-Small,Maroon,Graphite,Scarlet,Happy,https://example.com/product/4242
-26616684,611511,X-Large,Naby,,Athletic Gold,oops,https://example.com/product/8634
+26616684,611511,X-Large,Navy,,Athletic Gold,oops,https://example.com/product/8634
 70975415,172340,Small,Texas Orange,Neon Pink,Orange,euro,https://example.com/product/3130
 83600469,606288,Medium,Blue,Neon Blue,Silver,Love,https://example.com/product/7465
-30333370,928462,X-Large,Athletic Gold,Naby,Neon Blue,bob,https://example.com/product/9366
+30333370,928462,X-Large,Athletic Gold,Navy,Neon Blue,bob,https://example.com/product/9366
 57559343,299259,Large,Athletic Gold,Texas Orange,White,Lov,https://example.com/product/4322
 82313200,591166,Small,Graphite,Graphite,Olive,nono,https://example.com/product/3625
 96504764,249065,X-Large,Silver,Lime,Sky,Happy,https://example.com/product/9086
 29982865,932618,X-Large,Purple,Brown,Texas Orange,Love,https://example.com/product/9086
 16573393,409409,Large,White,Lime,Silver,chips,https://example.com/product/6279
 68960830,677284,Small,Cardinal,Neon Blue,White,chips,https://example.com/product/2271
-14405519,712746,X-Small,Naby,Lime,Grey,nono,https://example.com/product/4322
+14405519,712746,X-Small,Navy,Lime,Grey,nono,https://example.com/product/4322
 14388603,139373,Small,Forest,Athletic Gold,Olive,,https://example.com/product/3130
 68960830,152959,Small,Neon Orange,Kelly Green,Grey,Love,https://example.com/product/4322
 51755383,251424,Medium,Athletic Gold,Bubblegum Pink,Lime,Lov,https://example.com/product/3625
@@ -2299,7 +2299,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 89735991,985874,Large,Silver,Purple,Scarlet,,https://example.com/product/7465
 89735991,146333,Small,Blue,Teal,Graphite,nono,https://example.com/product/3625
 89735991,312672,Large,Cardinal,Athletic Gold,Brown,oops,https://example.com/product/4242
-50674552,591242,Large,Dark Navy,Naby,White,Hello,https://example.com/product/3625
+50674552,591242,Large,Dark Navy,Navy,White,Hello,https://example.com/product/3625
 30333370,171450,Small,Marlin Teal,Vegas Gold,White,Li,https://example.com/product/2773
 61972249,464706,Medium,Neon Pink,Bubblegum Pink,Texas Orange,Peace,https://example.com/product/2773
 97225401,253016,Medium,Marlin Teal,Brown,Neon Green,,https://example.com/product/1948
@@ -2327,7 +2327,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 36262836,977587,X-Large,Yellow,Sky,,Peace,https://example.com/product/3130
 68960830,181980,Small,Vegas Gold,Orange,Purple,Peace,https://example.com/product/4673
 29982865,499617,Small,White,Graphite,Vegas Gold,bob,https://example.com/product/9592
-57559343,918442,Small,Sky,Naby,Yellow,oops,https://example.com/product/2271
+57559343,918442,Small,Sky,Navy,Yellow,oops,https://example.com/product/2271
 30333370,826856,X-Large,Neon Green,Texas Orange,Black,Smile,https://example.com/product/2271
 64645061,649868,X-Small,Brown,Black,Sky,Happy,https://example.com/product/3625
 29982865,767968,Medium,Blue,Neon Green,Scarlet,oops,https://example.com/product/8634
@@ -2354,17 +2354,17 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 70975415,603114,X-Small,Brown,Neon Yellow,,Happy,https://example.com/product/8634
 89171469,208970,X-Large,Scarlet,,Dark Navy,chips,https://example.com/product/2271
 26512149,276435,X-Large,Dark Navy,Maroon,Sky,Love,https://example.com/product/9086
-26616684,647458,Medium,Bubblegum Pink,Naby,Neon Yellow,oops,https://example.com/product/9592
+26616684,647458,Medium,Bubblegum Pink,Navy,Neon Yellow,oops,https://example.com/product/9592
 96504764,839657,X-Large,Black,White,Sky,Love,
 36262836,873353,X-Small,Olive,Graphite,Scarlet,Lov,https://example.com/product/3625
-51755383,673546,Medium,Naby,,Silver,Happy,https://example.com/product/4918
+51755383,673546,Medium,Navy,,Silver,Happy,https://example.com/product/4918
 78804273,384777,X-Small,Black,Dark Navy,Teal,oops,https://example.com/product/7899
-64645061,278785,X-Small,Blue,Naby,Silver,Happy,https://example.com/product/9366
+64645061,278785,X-Small,Blue,Navy,Silver,Happy,https://example.com/product/9366
 57559343,764479,Large,Maroon,Purple,Blue,,https://example.com/product/2736
 36262836,558054,X-Small,Neon Blue,Neon Pink,Neon Blue,bob,https://example.com/product/4918
 14388603,895623,Medium,Grey,Silver,Sky,Hello,https://example.com/product/4673
 51755383,399694,X-Large,Blue,Vegas Gold,Neon Orange,Peace,https://example.com/product/9086
-50674552,851024,X-Large,Silver,Grey,Naby,Love,https://example.com/product/4918
+50674552,851024,X-Large,Silver,Grey,Navy,Love,https://example.com/product/4918
 35784485,241264,X-Large,Cardinal,Dark Navy,Neon Green,Pea,https://example.com/product/7899
 51755383,638068,X-Large,Orange,Scarlet,Blue,Smile,https://example.com/product/3625
 82313200,175603,Medium,Yellow,Neon Orange,Bubblegum Pink,Love,https://example.com/product/1948
@@ -2377,7 +2377,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 99928412,554321,X-Small,Yellow,Cardinal,Vegas Gold,dove,https://example.com/product/2271
 14405519,779795,X-Large,Marlin Teal,Black,Kelly Green,Smile,
 82313200,632187,X-Large,Neon Pink,Orange,Bubblegum Pink,,https://example.com/product/4322
-57210977,837737,Small,Yellow,,Naby,Love,https://example.com/product/9366
+57210977,837737,Small,Yellow,,Navy,Love,https://example.com/product/9366
 35784485,687935,X-Large,Orange,Grey,Olive,chips,https://example.com/product/7899
 30333370,124324,Small,Neon Pink,Brown,Texas Orange,Happy,
 76531484,636095,Small,Silver,Purple,Blue,chips,https://example.com/product/3130
@@ -2397,7 +2397,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 29982865,840224,Large,Grey,Vegas Gold,Orange,dove,
 14388603,133578,Large,Sky,Neon Yellow,,Peace,https://example.com/product/2271
 97225401,769306,Medium,Neon Yellow,Athletic Gold,Scarlet,oops,https://example.com/product/4673
-14388603,750519,X-Large,Purple,Naby,Teal,Smile,https://example.com/product/9592
+14388603,750519,X-Large,Purple,Navy,Teal,Smile,https://example.com/product/9592
 89171469,615100,Medium,Brown,Silver,Marlin Teal,Li,https://example.com/product/4322
 89171469,499973,Medium,Teal,Vegas Gold,Yellow,Peace,https://example.com/product/8634
 99928412,837447,Medium,Black,Bubblegum Pink,Grey,Peace,
@@ -2409,7 +2409,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 89171469,363780,X-Small,Bubblegum Pink,Athletic Gold,White,nono,https://example.com/product/4242
 82313200,247270,Large,Grey,Neon Blue,Forest,nono,https://example.com/product/1948
 82313200,508903,Small,Neon Pink,Yellow,Brown,oops,https://example.com/product/9592
-29982865,683650,Medium,Brown,Naby,Black,Smile,
+29982865,683650,Medium,Brown,Navy,Black,Smile,
 57210977,187449,X-Small,Yellow,Athletic Gold,Orange,chips,https://example.com/product/4918
 61972249,619394,X-Large,Grey,Bubblegum Pink,Bubblegum Pink,Smile,https://example.com/product/7899
 47962050,788147,X-Large,Neon Green,,Forest,Pea,https://example.com/product/2271
@@ -2427,7 +2427,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 14405519,434964,X-Large,Vegas Gold,Bubblegum Pink,,Love,https://example.com/product/4242
 57559343,204413,X-Large,Orange,Neon Yellow,,dove,https://example.com/product/3625
 76531484,347476,Medium,Orange,Marlin Teal,Purple,,https://example.com/product/9366
-61972249,354856,X-Large,Black,Naby,Brown,Li,https://example.com/product/7465
+61972249,354856,X-Large,Black,Navy,Brown,Li,https://example.com/product/7465
 76531484,384323,Medium,Black,Olive,Maroon,dove,https://example.com/product/7465
 26512149,506042,Large,Bubblegum Pink,Neon Pink,Maroon,Happy,https://example.com/product/9086
 47962050,601468,Small,Neon Blue,Texas Orange,,Pea,https://example.com/product/4918
@@ -2438,20 +2438,20 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 30333370,187047,Large,Dark Navy,Yellow,Brown,bob,https://example.com/product/9592
 30333370,132643,Large,Black,Neon Green,Marlin Teal,Hello,https://example.com/product/4242
 14405519,829350,Small,Marlin Teal,Texas Orange,Olive,Hello,https://example.com/product/2271
-76531484,544497,X-Large,Naby,Graphite,Scarlet,,https://example.com/product/8634
+76531484,544497,X-Large,Navy,Graphite,Scarlet,,https://example.com/product/8634
 64645061,654102,Small,Texas Orange,Forest,Teal,Lov,https://example.com/product/7465
 57559343,522686,Large,Cardinal,Texas Orange,Grey,Pea,https://example.com/product/3130
 57559343,193719,X-Small,Scarlet,Blue,Orange,Li,https://example.com/product/4242
 50674552,236378,Small,Scarlet,Silver,Marlin Teal,,https://example.com/product/4242
 57210977,928646,Large,Texas Orange,Neon Yellow,Kelly Green,Li,https://example.com/product/7899
-82313200,603007,Large,Naby,,Blue,chips,https://example.com/product/7465
+82313200,603007,Large,Navy,,Blue,chips,https://example.com/product/7465
 81820707,964912,X-Small,Neon Blue,Orange,Graphite,dove,https://example.com/product/4673
 14388603,531023,X-Large,Olive,Forest,Neon Blue,chips,https://example.com/product/8634
 47962050,376962,Large,Maroon,Black,Neon Orange,chips,
 64645061,641134,Small,Kelly Green,Sky,Athletic Gold,Lov,https://example.com/product/2271
 51755383,802645,X-Large,Athletic Gold,Teal,Neon Orange,dove,https://example.com/product/2773
 99928412,320327,Medium,Kelly Green,Neon Pink,Dark Navy,,https://example.com/product/9592
-51755383,829434,Large,Silver,Blue,Naby,Li,https://example.com/product/9592
+51755383,829434,Large,Silver,Blue,Navy,Li,https://example.com/product/9592
 29982865,181810,X-Large,Scarlet,Blue,Purple,Smile,https://example.com/product/9592
 70975415,596319,X-Small,Athletic Gold,Olive,Purple,Happy,https://example.com/product/2736
 26616684,873192,Medium,Lime,Teal,Blue,chips,https://example.com/product/2271
@@ -2467,17 +2467,17 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 14405519,797045,Medium,Neon Blue,Blue,Grey,Smile,https://example.com/product/4242
 14388603,600762,Small,Neon Orange,Maroon,Blue,euro,https://example.com/product/4242
 68960830,349042,Medium,Kelly Green,Dark Navy,Grey,chips,https://example.com/product/8634
-29982865,170246,X-Large,Bubblegum Pink,Naby,Grey,Pea,https://example.com/product/2271
+29982865,170246,X-Large,Bubblegum Pink,Navy,Grey,Pea,https://example.com/product/2271
 47962050,485245,Large,White,Brown,Scarlet,dove,https://example.com/product/9086
 36262836,533356,X-Large,Neon Orange,Athletic Gold,Silver,bob,https://example.com/product/8634
 14405519,198910,Small,Teal,Neon Orange,Neon Blue,Pea,
 29982865,661200,Medium,Neon Yellow,Athletic Gold,Neon Orange,Li,
 83600469,701694,Large,Brown,Sky,Bubblegum Pink,oops,
-97225401,297083,X-Large,Naby,Olive,Purple,Peace,https://example.com/product/7899
+97225401,297083,X-Large,Navy,Olive,Purple,Peace,https://example.com/product/7899
 83600469,110328,Medium,Brown,Sky,Kelly Green,oops,https://example.com/product/7899
 89735991,246869,Large,Athletic Gold,Athletic Gold,Yellow,Lov,https://example.com/product/9086
 70975415,269501,X-Large,Orange,Dark Navy,Kelly Green,Love,
-57559343,620995,X-Small,Grey,Olive,Naby,Lov,https://example.com/product/4322
+57559343,620995,X-Small,Grey,Olive,Navy,Lov,https://example.com/product/4322
 16573393,355201,Small,Texas Orange,Bubblegum Pink,Neon Orange,nono,https://example.com/product/3625
 64645061,369801,Large,Athletic Gold,Cardinal,Bubblegum Pink,bob,
 89171469,186863,X-Small,Scarlet,Lime,Dark Navy,Love,https://example.com/product/3130
@@ -2499,7 +2499,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 26616684,360813,Large,Neon Pink,Olive,Blue,dove,https://example.com/product/9086
 26616684,528043,X-Large,Yellow,Forest,Texas Orange,dove,https://example.com/product/7465
 81820707,787126,Medium,Sky,Texas Orange,Forest,,https://example.com/product/4242
-82635591,414983,X-Large,Teal,Bubblegum Pink,Naby,Hello,https://example.com/product/9086
+82635591,414983,X-Large,Teal,Bubblegum Pink,Navy,Hello,https://example.com/product/9086
 16573393,290050,Small,Brown,Purple,Vegas Gold,Peace,
 96504764,791446,Large,Maroon,Scarlet,Marlin Teal,Pea,https://example.com/product/8634
 36262836,352281,Small,Cardinal,Lime,,chips,https://example.com/product/1948
@@ -2509,13 +2509,13 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 96504764,305511,Large,Blue,Scarlet,Marlin Teal,Smile,https://example.com/product/2773
 97225401,474790,Small,Silver,Bubblegum Pink,,Li,
 51755383,126928,Medium,Teal,Maroon,,,https://example.com/product/8634
-57559343,438853,Small,Naby,Naby,Neon Blue,Lov,https://example.com/product/4918
+57559343,438853,Small,Navy,Navy,Neon Blue,Lov,https://example.com/product/4918
 57210977,252029,X-Small,Black,Kelly Green,Vegas Gold,Love,https://example.com/product/6279
-61972249,536196,Medium,Yellow,Olive,Naby,Smile,
+61972249,536196,Medium,Yellow,Olive,Navy,Smile,
 82313200,394191,Medium,Neon Green,Teal,Bubblegum Pink,Happy,https://example.com/product/2271
 70975415,359494,Small,Graphite,Black,Grey,oops,
 26616684,747893,Medium,Neon Blue,,Olive,oops,https://example.com/product/8634
-26616684,168910,Medium,Athletic Gold,Naby,Forest,Happy,https://example.com/product/2271
+26616684,168910,Medium,Athletic Gold,Navy,Forest,Happy,https://example.com/product/2271
 76531484,262491,Small,Forest,Neon Pink,Grey,euro,https://example.com/product/3625
 14405519,107846,X-Small,Olive,Grey,Forest,Li,https://example.com/product/2271
 30333370,974958,Large,Texas Orange,Neon Blue,Brown,Hello,https://example.com/product/2271
@@ -2528,11 +2528,11 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 36262836,225854,Medium,Neon Green,Olive,White,bob,
 89735991,875372,X-Large,Black,Silver,Neon Blue,Love,https://example.com/product/8634
 16573393,966079,X-Small,Cardinal,Neon Blue,Neon Orange,,
-83600469,934726,X-Small,White,Naby,Vegas Gold,Lov,https://example.com/product/3130
-57210977,628938,X-Large,Kelly Green,Scarlet,Naby,Smile,
+83600469,934726,X-Small,White,Navy,Vegas Gold,Lov,https://example.com/product/3130
+57210977,628938,X-Large,Kelly Green,Scarlet,Navy,Smile,
 16573393,470262,X-Large,Teal,Bubblegum Pink,Lime,Happy,https://example.com/product/2271
 26616684,316716,X-Large,Cardinal,Neon Orange,Athletic Gold,Peace,https://example.com/product/7465
-47962050,253219,Large,Maroon,Naby,Texas Orange,Pea,https://example.com/product/3625
+47962050,253219,Large,Maroon,Navy,Texas Orange,Pea,https://example.com/product/3625
 51755383,316830,Large,Neon Yellow,Purple,Athletic Gold,Pea,https://example.com/product/2271
 76531484,733023,Medium,Yellow,Olive,Forest,Smile,https://example.com/product/2271
 47962050,232781,Large,Black,Maroon,Orange,,https://example.com/product/2773
@@ -2542,7 +2542,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 26512149,475098,X-Large,Maroon,Purple,White,Lov,https://example.com/product/4673
 96504764,776251,Medium,Kelly Green,Kelly Green,Olive,oops,https://example.com/product/9592
 30333370,361064,Large,Marlin Teal,Olive,Neon Blue,euro,https://example.com/product/3130
-89735991,832760,Large,Vegas Gold,Naby,Vegas Gold,Lov,https://example.com/product/3130
+89735991,832760,Large,Vegas Gold,Navy,Vegas Gold,Lov,https://example.com/product/3130
 30333370,958323,X-Small,Bubblegum Pink,Neon Yellow,Scarlet,bob,https://example.com/product/9592
 35784485,204659,X-Large,Neon Blue,Olive,Kelly Green,bob,https://example.com/product/2271
 47962050,298106,X-Large,Neon Yellow,Scarlet,Neon Green,bob,
@@ -2551,7 +2551,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 68960830,708223,X-Small,Grey,Cardinal,Neon Green,chips,https://example.com/product/3130
 76531484,761379,X-Large,Brown,Neon Orange,Kelly Green,Pea,https://example.com/product/3130
 89171469,677038,Small,Neon Pink,Neon Orange,Dark Navy,Smile,https://example.com/product/8634
-76531484,541165,X-Large,Naby,Graphite,Dark Navy,Love,https://example.com/product/1948
+76531484,541165,X-Large,Navy,Graphite,Dark Navy,Love,https://example.com/product/1948
 30333370,649426,X-Large,Neon Green,Blue,Neon Orange,Pea,https://example.com/product/2271
 76531484,736206,Large,Lime,Silver,Forest,,
 76531484,702629,X-Large,Maroon,Neon Green,Yellow,Smile,https://example.com/product/8634
@@ -2563,15 +2563,15 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 29982865,568872,Small,Teal,Athletic Gold,Graphite,bob,https://example.com/product/4242
 36262836,828636,Small,Brown,Yellow,Marlin Teal,nono,https://example.com/product/6279
 14388603,968658,X-Large,Scarlet,Brown,Maroon,dove,https://example.com/product/4673
-89171469,458010,X-Small,Vegas Gold,Naby,Silver,nono,https://example.com/product/2736
+89171469,458010,X-Small,Vegas Gold,Navy,Silver,nono,https://example.com/product/2736
 57559343,725480,X-Small,Marlin Teal,,Brown,Peace,https://example.com/product/4918
 89735991,741308,Small,Silver,Neon Pink,,Lov,
-14388603,345593,X-Large,Grey,Blue,Naby,Peace,
-96504764,694197,Large,Naby,Forest,Neon Pink,dove,https://example.com/product/2736
+14388603,345593,X-Large,Grey,Blue,Navy,Peace,
+96504764,694197,Large,Navy,Forest,Neon Pink,dove,https://example.com/product/2736
 50674552,990767,Medium,Neon Green,Grey,Yellow,Li,https://example.com/product/3130
-35784485,521274,Large,White,Naby,Blue,nono,https://example.com/product/9086
+35784485,521274,Large,White,Navy,Blue,nono,https://example.com/product/9086
 78804273,980641,Large,Olive,Black,White,oops,https://example.com/product/3130
-35784485,313862,Medium,Grey,Naby,Neon Orange,bob,https://example.com/product/3625
+35784485,313862,Medium,Grey,Navy,Neon Orange,bob,https://example.com/product/3625
 64645061,560474,X-Small,Brown,Scarlet,Grey,bob,
 68960830,915014,X-Small,Brown,Forest,Scarlet,bob,https://example.com/product/4673
 89735991,678605,Small,Bubblegum Pink,Graphite,Olive,Love,https://example.com/product/4673
@@ -2580,7 +2580,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 57559343,392326,Large,Graphite,Cardinal,Neon Blue,Hello,https://example.com/product/9086
 57559343,184686,Medium,Orange,Yellow,Blue,,https://example.com/product/2271
 47962050,139154,X-Small,Scarlet,Yellow,Scarlet,,https://example.com/product/8634
-76531484,220860,X-Large,Vegas Gold,Blue,Naby,Smile,
+76531484,220860,X-Large,Vegas Gold,Blue,Navy,Smile,
 96504764,994441,Medium,Neon Pink,Graphite,Neon Yellow,Li,https://example.com/product/7465
 30333370,199454,Small,Bubblegum Pink,,Neon Yellow,nono,https://example.com/product/9366
 14405519,279934,Medium,Forest,Scarlet,Dark Navy,Pea,https://example.com/product/9086
@@ -2599,15 +2599,15 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 51755383,464979,Small,Neon Green,Neon Yellow,Lime,Hello,https://example.com/product/2736
 78804273,611488,Large,Silver,Scarlet,Brown,nono,https://example.com/product/7465
 26616684,700089,Large,Texas Orange,,Lime,Happy,
-57210977,756349,X-Small,Bubblegum Pink,Naby,Athletic Gold,oops,https://example.com/product/3625
-16573393,823294,X-Small,Black,Naby,Neon Pink,Smile,
+57210977,756349,X-Small,Bubblegum Pink,Navy,Athletic Gold,oops,https://example.com/product/3625
+16573393,823294,X-Small,Black,Navy,Neon Pink,Smile,
 89171469,167428,Medium,Scarlet,Texas Orange,Neon Yellow,Lov,https://example.com/product/1948
 64645061,374483,Large,Silver,Maroon,Silver,nono,https://example.com/product/4322
 47962050,862520,Small,Neon Pink,Teal,,Smile,https://example.com/product/9086
 89735991,385999,Small,Vegas Gold,Olive,Olive,nono,https://example.com/product/2271
 57559343,539409,Small,Lime,Black,Silver,Happy,
 26512149,918182,X-Small,Lime,Yellow,Texas Orange,bob,https://example.com/product/6279
-57210977,567189,X-Small,Blue,Naby,Dark Navy,oops,
+57210977,567189,X-Small,Blue,Navy,Dark Navy,oops,
 26616684,466785,X-Small,Marlin Teal,Brown,Kelly Green,Smile,https://example.com/product/9366
 61972249,307518,X-Small,Grey,Texas Orange,Vegas Gold,Lov,https://example.com/product/2271
 76531484,735682,Small,Neon Yellow,Dark Navy,Bubblegum Pink,chips,https://example.com/product/2773
@@ -2623,7 +2623,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 57559343,171670,X-Small,Neon Blue,Maroon,Black,oops,
 89735991,632119,Large,Bubblegum Pink,Forest,Texas Orange,dove,https://example.com/product/9366
 82635591,228036,Small,Blue,Kelly Green,Maroon,Hello,
-87752455,203748,X-Large,Naby,Neon Green,Maroon,bob,https://example.com/product/8634
+87752455,203748,X-Large,Navy,Neon Green,Maroon,bob,https://example.com/product/8634
 89735991,534395,Medium,Brown,Vegas Gold,Teal,Happy,https://example.com/product/1948
 57210977,760432,X-Large,Orange,Orange,Scarlet,oops,https://example.com/product/3130
 47962050,517986,X-Large,Blue,Athletic Gold,Brown,Pea,https://example.com/product/4673
@@ -2641,23 +2641,23 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 89735991,855187,X-Large,Yellow,,Maroon,,https://example.com/product/6279
 47962050,817340,Medium,Purple,Maroon,Black,oops,https://example.com/product/2773
 81820707,223538,Large,Olive,Scarlet,Marlin Teal,bob,
-51755383,930656,Large,Olive,Scarlet,Naby,chips,https://example.com/product/2736
+51755383,930656,Large,Olive,Scarlet,Navy,chips,https://example.com/product/2736
 26616684,220862,X-Small,Forest,Athletic Gold,Scarlet,,
 83600469,376914,Medium,Maroon,Kelly Green,Brown,dove,https://example.com/product/4673
 81820707,209172,Medium,Athletic Gold,Neon Yellow,Grey,,https://example.com/product/8634
 16573393,337374,Medium,Vegas Gold,Maroon,Vegas Gold,Love,https://example.com/product/3130
 70975415,425913,X-Small,Blue,Neon Pink,Lime,Hello,https://example.com/product/7899
 78804273,497555,Small,Yellow,Vegas Gold,Graphite,Love,https://example.com/product/7465
-30333370,282201,X-Large,Naby,Teal,Silver,Happy,https://example.com/product/1948
+30333370,282201,X-Large,Navy,Teal,Silver,Happy,https://example.com/product/1948
 68960830,763328,Small,Neon Orange,Scarlet,Kelly Green,Smile,https://example.com/product/2773
 29982865,461681,Medium,Texas Orange,Black,Neon Yellow,dove,https://example.com/product/2736
 57210977,272481,Small,Cardinal,Black,Athletic Gold,Peace,https://example.com/product/8634
-26616684,354042,Medium,Neon Pink,Naby,Neon Orange,euro,https://example.com/product/8634
+26616684,354042,Medium,Neon Pink,Navy,Neon Orange,euro,https://example.com/product/8634
 57559343,425816,Small,Sky,Neon Green,Dark Navy,Hello,https://example.com/product/2271
 99928412,301442,Small,Orange,Blue,Sky,Pea,https://example.com/product/6279
 68960830,972161,Medium,Purple,Neon Blue,Purple,oops,https://example.com/product/9366
 89735991,876067,Large,Orange,Forest,Bubblegum Pink,Happy,https://example.com/product/9592
-82313200,858960,Small,Athletic Gold,Naby,Purple,Happy,https://example.com/product/3130
+82313200,858960,Small,Athletic Gold,Navy,Purple,Happy,https://example.com/product/3130
 57210977,657298,Large,Grey,Neon Blue,White,oops,https://example.com/product/2773
 64645061,838210,X-Large,Vegas Gold,Olive,Neon Yellow,Happy,https://example.com/product/4918
 89735991,507286,Large,Dark Navy,Brown,Brown,Happy,https://example.com/product/2271
@@ -2676,7 +2676,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 89171469,832215,Large,Cardinal,,Silver,nono,https://example.com/product/2736
 61972249,281852,Medium,Lime,Purple,Athletic Gold,Lov,https://example.com/product/4918
 26512149,884960,Small,Teal,Vegas Gold,Cardinal,Peace,https://example.com/product/3130
-99928412,387541,Medium,Neon Green,Neon Pink,Naby,Peace,https://example.com/product/2271
+99928412,387541,Medium,Neon Green,Neon Pink,Navy,Peace,https://example.com/product/2271
 97225401,861304,Small,Scarlet,Brown,Silver,Happy,https://example.com/product/1948
 87752455,587069,X-Large,Athletic Gold,Yellow,Orange,Pea,https://example.com/product/9592
 68960830,849865,Large,Scarlet,Blue,Cardinal,Li,https://example.com/product/9592
@@ -2691,10 +2691,10 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 57210977,289278,X-Small,Dark Navy,Dark Navy,Brown,euro,https://example.com/product/3625
 36262836,993948,X-Large,White,Graphite,Bubblegum Pink,Smile,https://example.com/product/4918
 64645061,372820,X-Large,Teal,Neon Yellow,Lime,dove,https://example.com/product/9086
-87752455,214452,Medium,Naby,Forest,Grey,nono,https://example.com/product/9366
+87752455,214452,Medium,Navy,Forest,Grey,nono,https://example.com/product/9366
 89171469,965978,Small,Dark Navy,Neon Blue,Lime,Peace,https://example.com/product/8634
 78804273,530122,Large,White,Lime,Blue,dove,https://example.com/product/4322
-14405519,392763,X-Large,Sky,Silver,Naby,bob,https://example.com/product/2736
+14405519,392763,X-Large,Sky,Silver,Navy,bob,https://example.com/product/2736
 82313200,454838,Small,Vegas Gold,Bubblegum Pink,Neon Green,oops,https://example.com/product/7465
 82313200,741127,Small,Purple,Orange,Athletic Gold,chips,https://example.com/product/7899
 81820707,922508,X-Large,Neon Green,Dark Navy,Teal,euro,https://example.com/product/2271
@@ -2713,7 +2713,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 78804273,868793,X-Small,Neon Green,Dark Navy,Athletic Gold,euro,https://example.com/product/1948
 26616684,128121,X-Small,Maroon,Yellow,Neon Orange,oops,
 57210977,260492,X-Small,Orange,,Neon Blue,Pea,
-68960830,771327,X-Large,Olive,Naby,,Li,https://example.com/product/3625
+68960830,771327,X-Large,Olive,Navy,,Li,https://example.com/product/3625
 97225401,360932,X-Large,Neon Blue,Orange,Graphite,,https://example.com/product/4673
 81820707,784296,X-Small,Vegas Gold,Neon Pink,Orange,chips,https://example.com/product/4322
 14405519,947716,X-Small,Texas Orange,Neon Pink,Grey,Love,https://example.com/product/6279
@@ -2736,12 +2736,12 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 16573393,937464,X-Small,Dark Navy,Neon Pink,Neon Pink,Li,https://example.com/product/4322
 89735991,325138,X-Large,Silver,Purple,Sky,Li,https://example.com/product/7899
 16573393,904622,X-Large,Blue,Forest,Purple,nono,https://example.com/product/7899
-82313200,471216,Large,Naby,Purple,Olive,Li,https://example.com/product/9592
+82313200,471216,Large,Navy,Purple,Olive,Li,https://example.com/product/9592
 61972249,528835,Small,White,Maroon,Cardinal,Lov,https://example.com/product/7899
 87752455,416437,Small,Athletic Gold,Grey,Texas Orange,Happy,https://example.com/product/2773
-26616684,307988,X-Small,Naby,Orange,Silver,,
+26616684,307988,X-Small,Navy,Orange,Silver,,
 87752455,290038,X-Small,Cardinal,Purple,Maroon,Peace,https://example.com/product/9086
-26512149,967270,Large,Texas Orange,Naby,Neon Yellow,Happy,https://example.com/product/4673
+26512149,967270,Large,Texas Orange,Navy,Neon Yellow,Happy,https://example.com/product/4673
 89171469,429082,Large,White,Yellow,Neon Orange,Hello,https://example.com/product/9366
 36262836,883182,Small,Neon Pink,Vegas Gold,Scarlet,Lov,
 89171469,957030,X-Large,Black,Graphite,Neon Pink,Lov,https://example.com/product/6279
@@ -2766,12 +2766,12 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 57559343,981648,X-Large,Purple,Sky,Kelly Green,euro,https://example.com/product/9592
 35784485,258952,Medium,Purple,Orange,Olive,Pea,https://example.com/product/4673
 36262836,184026,X-Small,Brown,Yellow,,bob,https://example.com/product/3130
-82635591,270891,Large,Silver,Naby,Marlin Teal,Lov,https://example.com/product/6279
+82635591,270891,Large,Silver,Navy,Marlin Teal,Lov,https://example.com/product/6279
 51755383,811745,X-Large,Maroon,Brown,Brown,Lov,https://example.com/product/4322
 87752455,807530,Large,Sky,White,Maroon,Love,https://example.com/product/4322
-83600469,740328,Small,Naby,Kelly Green,Cardinal,Peace,https://example.com/product/4918
+83600469,740328,Small,Navy,Kelly Green,Cardinal,Peace,https://example.com/product/4918
 82635591,604998,X-Small,Lime,Texas Orange,Maroon,nono,https://example.com/product/9592
-16573393,754705,X-Small,Naby,Dark Navy,Olive,dove,https://example.com/product/4918
+16573393,754705,X-Small,Navy,Dark Navy,Olive,dove,https://example.com/product/4918
 16573393,312243,X-Large,Neon Blue,Vegas Gold,Neon Blue,nono,https://example.com/product/1948
 57559343,621715,X-Large,Lime,Brown,,oops,
 51755383,506558,Small,Neon Yellow,,Cardinal,euro,https://example.com/product/3130
@@ -2786,7 +2786,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 51755383,886245,Large,Yellow,Orange,Purple,Peace,
 89735991,605063,Medium,Neon Blue,Scarlet,Sky,oops,https://example.com/product/4673
 83600469,130058,X-Small,Olive,Graphite,Maroon,,https://example.com/product/9086
-30333370,963104,X-Small,Bubblegum Pink,Kelly Green,Naby,,https://example.com/product/9366
+30333370,963104,X-Small,Bubblegum Pink,Kelly Green,Navy,,https://example.com/product/9366
 87752455,707338,X-Small,Black,Neon Yellow,Silver,Happy,https://example.com/product/2736
 50674552,725991,Large,Texas Orange,Brown,Neon Blue,,https://example.com/product/9366
 89735991,834433,Large,Bubblegum Pink,Sky,Marlin Teal,nono,https://example.com/product/9366
@@ -2823,9 +2823,9 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 14388603,745488,Medium,Forest,Olive,Graphite,,
 76531484,781826,Large,Marlin Teal,,Forest,dove,https://example.com/product/1948
 96504764,328441,Large,Neon Blue,Neon Yellow,Silver,oops,https://example.com/product/4673
-70975415,911642,X-Small,Neon Green,Naby,,Smile,https://example.com/product/2271
+70975415,911642,X-Small,Neon Green,Navy,,Smile,https://example.com/product/2271
 78804273,328418,Small,Sky,Teal,Forest,oops,https://example.com/product/2736
-96504764,702455,Small,Scarlet,Sky,Naby,euro,https://example.com/product/8634
+96504764,702455,Small,Scarlet,Sky,Navy,euro,https://example.com/product/8634
 14388603,127295,X-Large,Brown,Texas Orange,Black,chips,
 64645061,478034,Small,Vegas Gold,Black,Cardinal,oops,https://example.com/product/2271
 70975415,479049,X-Large,Orange,Athletic Gold,Bubblegum Pink,euro,https://example.com/product/6279
@@ -2842,7 +2842,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 57210977,469966,X-Large,Sky,Lime,Brown,chips,https://example.com/product/7899
 78804273,509585,X-Large,Neon Yellow,Forest,Blue,Hello,https://example.com/product/8634
 76531484,238390,Small,Athletic Gold,,Vegas Gold,Pea,https://example.com/product/4673
-50674552,969412,X-Large,Neon Pink,Naby,Lime,nono,https://example.com/product/7465
+50674552,969412,X-Large,Neon Pink,Navy,Lime,nono,https://example.com/product/7465
 14405519,120120,Medium,Purple,Silver,Purple,Peace,https://example.com/product/4242
 78804273,719693,Medium,Neon Green,Maroon,Sky,Happy,https://example.com/product/3130
 36262836,356865,X-Large,Scarlet,,Bubblegum Pink,Li,https://example.com/product/4673
@@ -2851,7 +2851,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 30333370,847042,Large,White,Neon Green,Purple,oops,https://example.com/product/1948
 26616684,552317,Large,Olive,Neon Green,Bubblegum Pink,nono,https://example.com/product/9592
 61972249,370382,Small,Graphite,Neon Pink,Neon Pink,chips,https://example.com/product/7465
-61972249,302057,X-Small,Naby,White,Dark Navy,nono,https://example.com/product/3130
+61972249,302057,X-Small,Navy,White,Dark Navy,nono,https://example.com/product/3130
 57210977,635969,Small,Blue,Cardinal,Kelly Green,Hello,https://example.com/product/7465
 51755383,676774,X-Large,Neon Orange,Neon Yellow,Purple,euro,https://example.com/product/3625
 89171469,915894,Medium,Vegas Gold,Neon Orange,Lime,dove,
@@ -2859,7 +2859,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 57210977,272283,X-Small,Neon Yellow,Scarlet,Neon Blue,Peace,https://example.com/product/3130
 26512149,509004,Large,Grey,Yellow,Olive,Love,https://example.com/product/7899
 14405519,807066,X-Large,Yellow,Lime,,oops,https://example.com/product/2736
-14388603,560278,Large,Naby,Lime,Athletic Gold,Li,https://example.com/product/2773
+14388603,560278,Large,Navy,Lime,Athletic Gold,Li,https://example.com/product/2773
 51755383,206801,Large,Lime,,Teal,Smile,https://example.com/product/2736
 61972249,933966,Medium,Cardinal,Graphite,Vegas Gold,Love,https://example.com/product/6279
 89171469,774600,Medium,Cardinal,Olive,Athletic Gold,Smile,https://example.com/product/9592
@@ -2868,7 +2868,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 89735991,155161,X-Large,Forest,Orange,White,Lov,https://example.com/product/9086
 89735991,357632,Small,Dark Navy,Neon Pink,Scarlet,oops,https://example.com/product/6279
 83600469,565399,X-Small,Blue,Cardinal,Yellow,Love,https://example.com/product/8634
-26512149,903419,Small,Cardinal,Grey,Naby,,https://example.com/product/6279
+26512149,903419,Small,Cardinal,Grey,Navy,,https://example.com/product/6279
 87752455,443118,Large,Dark Navy,Forest,Marlin Teal,bob,https://example.com/product/8634
 83600469,916125,Large,Neon Blue,,Black,nono,https://example.com/product/7899
 76531484,362973,Large,Purple,Forest,Orange,dove,
@@ -2878,13 +2878,13 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 57559343,511292,Small,Athletic Gold,Forest,Vegas Gold,Li,https://example.com/product/1948
 97225401,739386,X-Large,Teal,,Yellow,Li,https://example.com/product/6279
 16573393,766909,X-Small,Neon Green,Scarlet,White,Smile,https://example.com/product/7899
-30333370,341859,X-Large,Neon Blue,,Naby,dove,https://example.com/product/1948
+30333370,341859,X-Large,Neon Blue,,Navy,dove,https://example.com/product/1948
 97225401,365779,Medium,Neon Yellow,Brown,Forest,Love,https://example.com/product/6279
 89171469,113877,Large,Texas Orange,,Neon Pink,chips,https://example.com/product/8634
 99928412,118226,Large,Neon Yellow,Bubblegum Pink,Neon Yellow,dove,
 87752455,596761,X-Large,Grey,Lime,Texas Orange,,https://example.com/product/3130
 30333370,935672,X-Small,Forest,Orange,Orange,Hello,https://example.com/product/9366
-30333370,836441,X-Small,Naby,Yellow,Neon Pink,euro,https://example.com/product/9592
+30333370,836441,X-Small,Navy,Yellow,Neon Pink,euro,https://example.com/product/9592
 51755383,153886,Small,Maroon,Brown,Neon Orange,Smile,https://example.com/product/4322
 50674552,207523,Large,Sky,Athletic Gold,Teal,Peace,https://example.com/product/4242
 68960830,244792,X-Large,White,Maroon,Maroon,Happy,https://example.com/product/4322
@@ -2923,8 +2923,8 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 68960830,370878,Medium,Orange,Silver,Bubblegum Pink,Happy,https://example.com/product/9086
 97225401,639878,Medium,Forest,Teal,Kelly Green,Happy,https://example.com/product/2271
 26616684,275251,X-Small,Brown,Yellow,Neon Yellow,oops,https://example.com/product/3130
-14405519,563996,X-Small,Naby,,Athletic Gold,Hello,https://example.com/product/9086
-57559343,143408,Small,Naby,Orange,Purple,,https://example.com/product/6279
+14405519,563996,X-Small,Navy,,Athletic Gold,Hello,https://example.com/product/9086
+57559343,143408,Small,Navy,Orange,Purple,,https://example.com/product/6279
 61972249,360049,Small,Dark Navy,Neon Blue,Lime,chips,https://example.com/product/7465
 96504764,226484,Large,Olive,Silver,Neon Pink,,https://example.com/product/8634
 87752455,570687,X-Large,Brown,Dark Navy,Forest,dove,https://example.com/product/4322
@@ -2943,15 +2943,15 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 99928412,909872,X-Small,Brown,Silver,Silver,Smile,https://example.com/product/6279
 26616684,312109,Small,Cardinal,Bubblegum Pink,,Happy,https://example.com/product/4918
 26616684,778288,Small,Kelly Green,,Silver,nono,https://example.com/product/9086
-99928412,251650,Small,Forest,Naby,,Peace,https://example.com/product/2736
+99928412,251650,Small,Forest,Navy,,Peace,https://example.com/product/2736
 30333370,918280,X-Small,Brown,White,Graphite,oops,
 78804273,445204,Large,Scarlet,Cardinal,Kelly Green,nono,
 50674552,277294,Medium,White,Cardinal,Lime,Lov,
 82313200,489563,Medium,Purple,Teal,Brown,Happy,https://example.com/product/8634
-99928412,623119,Large,Neon Yellow,,Naby,Smile,
+99928412,623119,Large,Neon Yellow,,Navy,Smile,
 81820707,847153,Medium,Vegas Gold,Bubblegum Pink,Yellow,Lov,https://example.com/product/4322
 36262836,140756,Medium,Neon Orange,Neon Green,Forest,nono,
-83600469,338550,Medium,Bubblegum Pink,White,Naby,Peace,https://example.com/product/3130
+83600469,338550,Medium,Bubblegum Pink,White,Navy,Peace,https://example.com/product/3130
 14405519,969127,Large,Graphite,Scarlet,Yellow,Pea,https://example.com/product/3130
 14388603,534876,Small,Grey,Neon Green,Grey,Peace,https://example.com/product/2736
 87752455,526093,Small,Neon Blue,Marlin Teal,Cardinal,Happy,https://example.com/product/6279
@@ -2961,7 +2961,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 64645061,308277,Small,Bubblegum Pink,,Maroon,Pea,https://example.com/product/3130
 16573393,349512,Large,Neon Orange,Texas Orange,Kelly Green,Love,https://example.com/product/1948
 78804273,960758,X-Small,Graphite,Athletic Gold,Texas Orange,chips,https://example.com/product/9086
-26616684,236085,X-Small,Neon Yellow,Naby,Yellow,euro,https://example.com/product/6279
+26616684,236085,X-Small,Neon Yellow,Navy,Yellow,euro,https://example.com/product/6279
 96504764,960312,X-Large,Silver,Vegas Gold,Neon Pink,oops,
 26512149,565114,X-Large,Lime,Maroon,Brown,euro,https://example.com/product/7899
 82635591,899493,Small,Sky,Silver,Dark Navy,Smile,
@@ -2979,7 +2979,7 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 57210977,543175,X-Small,Silver,Neon Yellow,Brown,Peace,https://example.com/product/6279
 57210977,214578,X-Large,Maroon,Scarlet,Olive,Hello,https://example.com/product/4322
 26616684,513881,X-Small,Maroon,Black,Olive,bob,https://example.com/product/7899
-99928412,694762,Large,Vegas Gold,Brown,Naby,Smile,
+99928412,694762,Large,Vegas Gold,Brown,Navy,Smile,
 89735991,207734,Medium,Bubblegum Pink,Kelly Green,Texas Orange,Li,https://example.com/product/7465
 57559343,830919,X-Small,Neon Orange,Maroon,Texas Orange,Lov,
 26616684,784633,Large,Marlin Teal,Texas Orange,Brown,nono,https://example.com/product/7465
@@ -2996,6 +2996,6 @@ ISN,Custom,Size,Color1,Color2,Color3,Custom_Text,Picture_URL
 97225401,621201,Medium,Olive,Vegas Gold,Yellow,Hello,https://example.com/product/4673
 82635591,297176,X-Small,Neon Blue,White,,Happy,https://example.com/product/8634
 26616684,619421,Large,Marlin Teal,Dark Navy,Kelly Green,Hello,https://example.com/product/3625
-35784485,252670,Large,Lime,Purple,Naby,Li,
+35784485,252670,Large,Lime,Purple,Navy,Li,
 26512149,789165,X-Small,Teal,Brown,Black,Pea,https://example.com/product/4242
 68960830,929826,Small,Vegas Gold,Neon Green,Yellow,nono,https://example.com/product/8634

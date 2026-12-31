@@ -16,6 +16,7 @@ DROP VIEW  IF EXISTS dbo.V_ORDER_SUMMARY;
 DROP VIEW  IF EXISTS dbo.V_SOCK_RATINGS;
 DROP TABLE IF EXISTS dbo.CART_ITEMS;
 DROP TABLE IF EXISTS dbo.REVIEWS;
+DROP TABLE IF EXISTS dbo.ORDER_ITEMS;
 DROP TABLE IF EXISTS dbo.ORDERS;
 DROP TABLE IF EXISTS dbo.CARTS;
 DROP TABLE IF EXISTS dbo.CREDIT_CARDS;
@@ -26,6 +27,7 @@ DROP TABLE IF EXISTS dbo.SIZES;
 DROP TABLE IF EXISTS dbo.COLORS;
 DROP TABLE IF EXISTS dbo.COUNTRIES;
 DROP TABLE IF EXISTS dbo.COUPONS;
+DROP SEQUENCE IF EXISTS dbo.SEQ_ORDER_NUMBER;
 GO
 
 /* =============================================================================
@@ -96,7 +98,9 @@ GO
    Customers and payment
    ACCOUNTS     - one row per registered e-mail. Passwords are never stored in
                   clear text: only a SHA-256 hash (NULL for guest accounts).
-   CREDIT_CARDS - payment cards used at checkout. Each order is paid with one
+   CREDIT_CARDS - payment cards used at checkout. Only a surrogate key, the last
+                  four digits and the expiry date are kept: the full number
+                  stays with the payment provider. Each order is paid with one
                   card and a card can pay for many orders. The card is linked
                   to the order only (not also to the account) to avoid a
                   redundant relationship: the account is already reachable
@@ -121,10 +125,10 @@ CREATE TABLE dbo.ACCOUNTS (
 );
 
 CREATE TABLE dbo.CREDIT_CARDS (
-    Card_Number      VARCHAR(16)  NOT NULL CONSTRAINT PK_CREDIT_CARDS PRIMARY KEY,
+    Card_ID          INT          NOT NULL CONSTRAINT PK_CREDIT_CARDS PRIMARY KEY,
+    Last_Four        CHAR(4)      NOT NULL,
     Expiration_Date  DATE         NOT NULL,          -- last day of the expiry month
-    CONSTRAINT CK_CREDIT_CARDS_NUMBER CHECK (
-        LEN(Card_Number) IN (15, 16) AND Card_Number NOT LIKE '%[^0-9]%')
+    CONSTRAINT CK_CREDIT_CARDS_LAST_FOUR CHECK (Last_Four LIKE '[0-9][0-9][0-9][0-9]')
 );
 GO
 
@@ -137,14 +141,17 @@ GO
                  Minimum order is 12 pairs per design.
    ORDERS      - checking out a cart. The same cart can be re-ordered later,
                  so CARTS : ORDERS is 1 : 0..N. The order stores the shipping
-                 address, the free-text comment and the card used.
+                 address, the free-text comment, the coupon and the card used.
+   ORDER_ITEMS - what was actually bought: a snapshot of the cart lines and
+                 their unit price at checkout. Later price changes or cart
+                 edits never alter a past order.
    ============================================================================= */
 
 CREATE TABLE dbo.CARTS (
     Email       VARCHAR(50)  NOT NULL,
     Cart        INT          NOT NULL,
     Coupon      VARCHAR(20)  NULL,
-    Cart_Total  MONEY        NULL,
+    Cart_Total  MONEY        NOT NULL CONSTRAINT DF_CARTS_TOTAL DEFAULT (0),
     CONSTRAINT PK_CARTS PRIMARY KEY (Email, Cart),
     CONSTRAINT FK_CARTS_ACCOUNTS FOREIGN KEY (Email)  REFERENCES dbo.ACCOUNTS (Email),
     CONSTRAINT FK_CARTS_COUPONS  FOREIGN KEY (Coupon) REFERENCES dbo.COUPONS (Coupon)
@@ -161,6 +168,9 @@ CREATE TABLE dbo.CART_ITEMS (
     CONSTRAINT FK_CART_ITEMS_CARTS        FOREIGN KEY (Email, Cart) REFERENCES dbo.CARTS (Email, Cart)
 );
 
+-- Order numbers for new checkouts (the seed script moves it past the loaded orders)
+CREATE SEQUENCE dbo.SEQ_ORDER_NUMBER AS INT START WITH 1 INCREMENT BY 1;
+
 CREATE TABLE dbo.ORDERS (
     Order_Number   INT           NOT NULL CONSTRAINT PK_ORDERS PRIMARY KEY,
     Order_Date     DATE          NOT NULL,
@@ -169,12 +179,25 @@ CREATE TABLE dbo.ORDERS (
     Street         VARCHAR(60)   NULL,
     House_Number   INT           NULL CONSTRAINT CK_ORDERS_HOUSE CHECK (House_Number > 0),
     Comment        VARCHAR(250)  NULL,
-    Card_Number    VARCHAR(16)   NOT NULL,
+    Coupon         VARCHAR(20)   NULL,
+    Card_ID        INT           NOT NULL,
     Email          VARCHAR(50)   NOT NULL,
     Cart           INT           NOT NULL,
     CONSTRAINT FK_ORDERS_COUNTRIES    FOREIGN KEY (Country)     REFERENCES dbo.COUNTRIES (Country),
-    CONSTRAINT FK_ORDERS_CREDIT_CARDS FOREIGN KEY (Card_Number) REFERENCES dbo.CREDIT_CARDS (Card_Number),
+    CONSTRAINT FK_ORDERS_COUPONS      FOREIGN KEY (Coupon)      REFERENCES dbo.COUPONS (Coupon),
+    CONSTRAINT FK_ORDERS_CREDIT_CARDS FOREIGN KEY (Card_ID)     REFERENCES dbo.CREDIT_CARDS (Card_ID),
     CONSTRAINT FK_ORDERS_CARTS        FOREIGN KEY (Email, Cart) REFERENCES dbo.CARTS (Email, Cart)
+);
+
+CREATE TABLE dbo.ORDER_ITEMS (
+    Order_Number  INT    NOT NULL,
+    ISN           INT    NOT NULL,
+    Custom        INT    NOT NULL,
+    Quantity      INT    NOT NULL CONSTRAINT CK_ORDER_ITEMS_MIN_QTY CHECK (Quantity >= 12),
+    Unit_Price    MONEY  NOT NULL CONSTRAINT CK_ORDER_ITEMS_PRICE CHECK (Unit_Price > 0),
+    CONSTRAINT PK_ORDER_ITEMS PRIMARY KEY (Order_Number, ISN, Custom),
+    CONSTRAINT FK_ORDER_ITEMS_ORDERS       FOREIGN KEY (Order_Number) REFERENCES dbo.ORDERS (Order_Number),
+    CONSTRAINT FK_ORDER_ITEMS_CUSTOM_SOCKS FOREIGN KEY (ISN, Custom)  REFERENCES dbo.CUSTOM_SOCKS (ISN, Custom)
 );
 
 CREATE TABLE dbo.REVIEWS (
@@ -195,6 +218,7 @@ GO
    (SQL Server does not index foreign keys automatically)
    ============================================================================= */
 CREATE INDEX IX_ORDERS_CART        ON dbo.ORDERS (Email, Cart) INCLUDE (Order_Date, Country);
+CREATE INDEX IX_ORDER_ITEMS_SOCK   ON dbo.ORDER_ITEMS (ISN, Custom) INCLUDE (Quantity, Unit_Price);
 CREATE INDEX IX_ORDERS_DATE        ON dbo.ORDERS (Order_Date);
 CREATE INDEX IX_CART_ITEMS_CART    ON dbo.CART_ITEMS (Email, Cart) INCLUDE (Quantity);
 CREATE INDEX IX_REVIEWS_SOCK       ON dbo.REVIEWS (ISN, Review_Date) INCLUDE (Rating);

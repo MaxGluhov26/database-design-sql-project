@@ -103,6 +103,74 @@ GO
 EXEC dbo.SP_MONTHLY_PRICE_REVIEW @Year = 2023, @Month = 4;
 GO
 
+/* Demo: apply the review, show that past revenue does not move, then undo it */
+BEGIN TRANSACTION;
+    SELECT Step = 'Revenue before new prices', Revenue = SUM(Line_Total) FROM dbo.V_ORDER_LINES;
+    EXEC dbo.SP_MONTHLY_PRICE_REVIEW @Year = 2023, @Month = 4, @Apply = 1;
+    SELECT Step = 'Revenue after new prices',  Revenue = SUM(Line_Total) FROM dbo.V_ORDER_LINES;
+ROLLBACK TRANSACTION;
+GO
+
+
+/* -----------------------------------------------------------------------------
+   SP_CHECKOUT_CART
+   Turns a cart into an order. Copies the cart lines, their current prices and
+   the coupon onto the order, so later changes do not rewrite history. Rejects
+   an empty cart or an expired card, and saves everything or nothing.
+   ----------------------------------------------------------------------------- */
+CREATE OR ALTER PROCEDURE dbo.SP_CHECKOUT_CART
+    @Email         VARCHAR(50),
+    @Cart          INT,
+    @Card_ID       INT,
+    @Country       VARCHAR(60),
+    @City          VARCHAR(60)  = NULL,
+    @Street        VARCHAR(60)  = NULL,
+    @House_Number  INT          = NULL,
+    @Comment       VARCHAR(250) = NULL,
+    @Order_Date    DATE         = NULL,
+    @Order_Number  INT          = NULL OUTPUT
+AS
+BEGIN
+    SET NOCOUNT ON;
+    SET XACT_ABORT ON;
+    SET @Order_Date = ISNULL(@Order_Date, CAST(GETDATE() AS DATE));
+
+    IF NOT EXISTS (SELECT 1 FROM dbo.CART_ITEMS WHERE Email = @Email AND Cart = @Cart)
+        THROW 50020, 'The cart is empty.', 1;
+    IF NOT EXISTS (SELECT 1 FROM dbo.CREDIT_CARDS
+                   WHERE  Card_ID = @Card_ID AND Expiration_Date >= @Order_Date)
+        THROW 50021, 'The card is unknown or has expired.', 1;
+
+    BEGIN TRANSACTION;
+        SET @Order_Number = NEXT VALUE FOR dbo.SEQ_ORDER_NUMBER;
+
+        INSERT INTO dbo.ORDERS (Order_Number, Order_Date, Country, City, Street, House_Number,
+                                Comment, Coupon, Card_ID, Email, Cart)
+        SELECT @Order_Number, @Order_Date, @Country, @City, @Street, @House_Number,
+               @Comment, Coupon, @Card_ID, Email, Cart
+        FROM   dbo.CARTS
+        WHERE  Email = @Email AND Cart = @Cart;
+
+        INSERT INTO dbo.ORDER_ITEMS (Order_Number, ISN, Custom, Quantity, Unit_Price)
+        SELECT @Order_Number, CI.ISN, CI.Custom, CI.Quantity, S.Price
+        FROM   dbo.CART_ITEMS AS CI
+        JOIN   dbo.SOCKS      AS S ON S.ISN = CI.ISN
+        WHERE  CI.Email = @Email AND CI.Cart = @Cart;
+    COMMIT TRANSACTION;
+END;
+GO
+
+/* Demo (rolled back) */
+BEGIN TRANSACTION;
+    DECLARE @Email VARCHAR(50), @Cart INT, @Card INT, @Country VARCHAR(60), @New INT;
+    SELECT TOP (1) @Email = Email, @Cart = Cart, @Card = Card_ID, @Country = Country
+    FROM   dbo.ORDERS ORDER BY Order_Date DESC, Order_Number DESC;
+    EXEC dbo.SP_CHECKOUT_CART @Email = @Email, @Cart = @Cart, @Card_ID = @Card, @Country = @Country,
+         @Order_Date = '2025-01-01', @Order_Number = @New OUTPUT;
+    SELECT * FROM dbo.V_ORDER_SUMMARY WHERE Order_Number = @New;
+ROLLBACK TRANSACTION;
+GO
+
 
 /* -----------------------------------------------------------------------------
    SP_UPSERT_CART_ITEMS   (MERGE + TRY/CATCH + table-valued parameter)
@@ -136,7 +204,7 @@ BEGIN
     BEGIN TRY
         BEGIN TRANSACTION;
 
-        MERGE dbo.CART_ITEMS AS T
+        MERGE dbo.CART_ITEMS WITH (HOLDLOCK) AS T   -- no duplicate inserts from two requests at once
         USING @Items AS N
            ON T.ISN = N.ISN AND T.Custom = N.Custom AND T.Email = N.Email AND T.Cart = N.Cart
         WHEN MATCHED AND T.Quantity <> N.Quantity THEN

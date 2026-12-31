@@ -1,8 +1,9 @@
 """Generate sql/02_seed_data.sql from the CSV files in sql/seed_data/.
 
 The dataset is synthetic: it was generated for the project to simulate ~10
-years of activity on the SocksRock site (200 accounts, 7,000 orders, ~20,000
-order lines, 620 reviews).
+years of activity on the SocksRock site (200 accounts, 6,890 orders, ~20,000
+cart lines, 620 reviews). ORDER_ITEMS and ORDERS.Coupon are snapshots taken
+from the carts and current prices at load time.
 
 Usage:  python scripts/generate_seed_sql.py
 """
@@ -21,11 +22,11 @@ TABLES = [
                                           ("Color2", "s"), ("Color3", "s"), ("Custom_Text", "s"), ("Picture_URL", "s")]),
     ("ACCOUNTS", "accounts.csv", [("Email", "s"), ("Join_Date", "s"), ("First_Name", "s"), ("Last_Name", "s"),
                                   ("Phone_Number", "s"), ("Password_Hash", "b")]),
-    ("CREDIT_CARDS", "credit_cards.csv", [("Card_Number", "s"), ("Expiration_Date", "s")]),
+    ("CREDIT_CARDS", "credit_cards.csv", [("Card_ID", "n"), ("Last_Four", "s"), ("Expiration_Date", "s")]),
     ("CARTS", "carts.csv", [("Email", "s"), ("Cart", "n"), ("Coupon", "s")]),
     ("CART_ITEMS", "cart_items.csv", [("ISN", "n"), ("Custom", "n"), ("Email", "s"), ("Cart", "n"), ("Quantity", "n")]),
     ("ORDERS", "orders.csv", [("Order_Number", "n"), ("Order_Date", "s"), ("Country", "s"), ("City", "s"),
-                              ("Street", "s"), ("House_Number", "n"), ("Comment", "s"), ("Card_Number", "s"),
+                              ("Street", "s"), ("House_Number", "n"), ("Comment", "s"), ("Card_ID", "n"),
                               ("Email", "s"), ("Cart", "n")]),
     ("REVIEWS", "reviews.csv", [("Review", "n"), ("Review_Date", "s"), ("Rating", "n"), ("Review_Text", "s"),
                                 ("Verified_Customer", "n"), ("ISN", "n"), ("Email", "s")]),
@@ -85,6 +86,20 @@ def main():
         out.append("GO")
 
     out += [
+        "",
+        "-- Snapshot each order's coupon, lines and unit prices, as checkout does from now on",
+        "UPDATE O SET Coupon = C.Coupon",
+        "FROM   dbo.ORDERS AS O JOIN dbo.CARTS AS C ON C.Email = O.Email AND C.Cart = O.Cart;",
+        "INSERT INTO dbo.ORDER_ITEMS (Order_Number, ISN, Custom, Quantity, Unit_Price)",
+        "SELECT O.Order_Number, CI.ISN, CI.Custom, CI.Quantity, S.Price",
+        "FROM   dbo.ORDERS     AS O",
+        "JOIN   dbo.CART_ITEMS AS CI ON CI.Email = O.Email AND CI.Cart = O.Cart",
+        "JOIN   dbo.SOCKS      AS S  ON S.ISN = CI.ISN;",
+        "GO",
+        "",
+        "-- New checkouts number on from the loaded orders",
+        f"ALTER SEQUENCE dbo.SEQ_ORDER_NUMBER RESTART WITH {max(int(r['Order_Number']) for r in rows['ORDERS']) + 1};",
+        "GO",
         "",
         "-- Initialise the cart totals that trigger T_CART_ITEMS_TOTAL keeps up to date from now on",
         "UPDATE C",
