@@ -16,3 +16,4 @@
 :r 05_functions.sql
 :r 06_triggers.sql
 :r 07_stored_procedures.sql
+:r 08_data_quality_checks.sql

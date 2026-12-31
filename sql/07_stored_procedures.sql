@@ -136,7 +136,7 @@ BEGIN
     BEGIN TRY
         BEGIN TRANSACTION;
 
-        MERGE dbo.CART_ITEMS AS T
+        MERGE dbo.CART_ITEMS WITH (HOLDLOCK) AS T   -- no duplicate inserts from two requests at once
         USING @Items AS N
            ON T.ISN = N.ISN AND T.Custom = N.Custom AND T.Email = N.Email AND T.Cart = N.Cart
         WHEN MATCHED AND T.Quantity <> N.Quantity THEN

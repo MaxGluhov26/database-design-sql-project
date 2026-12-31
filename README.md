@@ -1,16 +1,18 @@
 # SocksRock: Database Design and Analytics
 
-**Custom socks, from the first table to the last chart. A full database project: design, SQL Server build, analytics and a Power BI report.**
+**You pick the sock, the colours and the text. This is the database that has to keep track of it all, and the analysis of what sells.**
 
-*A Databases course project · 2024*
+*A Databases course project · 2024 · team of three*
 
-![SocksRock entity-relationship diagram](docs/diagrams/erd.png)
+![Revenue by year](docs/images/revenue_by_year.png)
 
 ---
 
 ## The short version
 
-SocksRock sells custom socks online. Customers pick a base design, choose a size, up to three colours, and optionally add text or a picture, then order at least 12 pairs. I modelled that whole business end to end: the business process, the conceptual and logical design, a working SQL Server database, analytical queries, and a two-page Power BI report on top.
+SocksRock sells custom socks online. Customers pick a base design, choose a size and up to three colours, optionally add text or a picture, and order at least 12 pairs. My two teammates and I modelled that business from start to finish: the ordering process, the data model, a working SQL Server database, analytical queries, and a two-page Power BI report on top. This repo is the cleaned-up English version of our three course submissions.
+
+It's a course exercise based on the public site socksrock.com. We're not affiliated with them, and every order, customer and card number here is made up.
 
 | | |
 |---|---|
@@ -24,16 +26,33 @@ SocksRock sells custom socks online. Customers pick a base design, choose a size
 - **Integrity in the database itself:** CHECK constraints for positive prices, the 12-pair minimum, ratings from 1 to 5, e-mail and phone formats, and foreign keys to lookup tables (sizes, colours, countries, coupons).
 - **Logic in the database:** a trigger keeps each cart total up to date, a monthly price-review procedure (dry run by default), and a cart upsert procedure that uses a table-valued parameter and rolls back the whole call if any line breaks a rule.
 
+![SocksRock entity-relationship diagram](docs/diagrams/erd.png)
+
 ## Some findings from the analysis
 
 | Question | What the queries showed |
 |---|---|
-| Do coupons raise the basket? | Not clearly. In 2019 orders without a coupon were bigger, but in 2021 and 2024 they were smaller. |
+| Do coupons raise the basket? | No consistent effect. Average order value with a coupon was higher in some years (2021, 2023, 2024) and lower in others (2019, 2020, 2022). |
 | Does a design's rating drive its sales? | Barely. The correlation between rating and yearly sales is about 0.17. |
 | Which designs grew most in the latest year? | Vintage (+104%), Christmas Theme (+75%) and Music Theme (+71%). Gradient grew the least (+13%). |
 | Where is revenue coming from? | Revenue grew every year and more than doubled between 2022 and 2024. Total revenue in the data is about $17.8M. |
 
 Full query list and reasoning: [`sql/04_business_queries.sql`](sql/04_business_queries.sql). Each query starts with the business question it answers.
+
+Here's one of the queries. It compares each order with the customer's own history:
+
+```sql
+SELECT  Email, Order_Number, Order_Total,
+        Prior_Avg = AVG(Order_Total) OVER (W ROWS BETWEEN UNBOUNDED PRECEDING AND 1 PRECEDING)
+FROM    dbo.V_ORDER_SUMMARY
+WINDOW  W AS (PARTITION BY Email ORDER BY Order_Date, Order_Number);
+```
+
+## Things worth knowing before you trust a number
+
+- **The data has holes.** 4,839 of 7,000 orders were paid with an already expired card, all 151 cards are shared between accounts, and 29 of 316 "verified customer" reviews have no matching order. [`sql/08_data_quality_checks.sql`](sql/08_data_quality_checks.sql) counts these.
+- **There's no price history.** Orders are valued at today's list price, so applying a price change would rewrite past revenue. If I redid it, each order line would store its price at checkout.
+- **The first version had real bugs.** Our cart-total trigger only worked on updates, and our value checks were triggers that printed an error and let the bad row through. The version here uses a set-based trigger and CHECK constraints.
 
 ## The Power BI report
 
@@ -60,7 +79,7 @@ The full write-up with the reasoning, field sizes and limits is in [`docs/SocksR
 
 | Folder | What's inside |
 |---|---|
-| [`sql/`](sql/) | The database: schema, seed data, views, queries, functions, trigger and stored procedures. Start with `00_build_all.sql`. |
+| [`sql/`](sql/) | The database: schema, seed data, views, queries, functions, trigger, stored procedures and data-quality checks. Start with `00_build_all.sql`. |
 | [`sql/seed_data/`](sql/seed_data/) | The CSV files the seed script is generated from. |
 | [`scripts/`](scripts/) | Python: seed-data generator, Power BI data export, and the report builder. |
 | [`powerbi/`](powerbi/) | The Power BI project (PBIP, semantic model, report) and the CSV data it reads. |

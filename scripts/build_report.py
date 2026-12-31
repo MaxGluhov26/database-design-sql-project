@@ -26,6 +26,7 @@ def img(path,w=6.3):
 t=d.add_heading('SocksRock: Database Design and Analytics',0)
 p('A relational database for a custom-socks e-commerce business: conceptual design, logical and physical design in SQL Server, analytical SQL, advanced T-SQL objects and Power BI reporting.',i=True)
 
+p('A Databases course project by a team of three, based on the public website socksrock.com. It is not affiliated with that business, and all data is synthetic.')
 d.add_heading('1. Overview',1)
 p('SocksRock is an online business, founded in 2003 in the United States, that designs, manufactures and sells custom socks. Its customers are mostly sports teams and companies, along with many individual buyers. Customers pick a base design, choose a size and up to three colours, optionally add text or a picture, and order at least 12 pairs of each design.')
 p('This project models that business end to end:')
@@ -75,7 +76,7 @@ bl(['Size lives on CUSTOM_SOCKS, not on SOCKS. A customer can order the same des
     'Passwords are stored only as a SHA-256 hash. In a production system a salted slow hash (for example bcrypt or Argon2) would be used.'])
 d.add_heading('3.4 Logical model',2)
 code('SOCKS (ISN, Style, Price)\nCUSTOM_SOCKS (ISN(SOCKS), Custom, Size(SIZES), Color1(COLORS), Color2(COLORS), Color3(COLORS), Custom_Text, Picture_URL)\nACCOUNTS (Email, Join_Date, First_Name, Last_Name, Phone_Number, Password_Hash)\nCARTS (Email(ACCOUNTS), Cart, Coupon(COUPONS), Cart_Total)\nCART_ITEMS ({ISN, Custom}(CUSTOM_SOCKS), {Email, Cart}(CARTS), Quantity)\nCREDIT_CARDS (Card_Number, Expiration_Date)\nORDERS (Order_Number, Order_Date, Country(COUNTRIES), City, Street, House_Number, Comment, Card_Number(CREDIT_CARDS), {Email, Cart}(CARTS))\nREVIEWS (Review, Review_Date, Rating, Review_Text, Verified_Customer, ISN(SOCKS), Email(ACCOUNTS))\nSIZES (Size, Sort_Order)   COLORS (Color)   COUNTRIES (Country)   COUPONS (Coupon)')
-p('Normalisation: every table is in third normal form. A person can hold several accounts, so no attribute of ACCOUNTS depends on anything but the e-mail key. Lookup tables remove repeated value lists and keep the data consistent.')
+p('Normalisation: the tables are in third normal form, with one deliberate exception: CARTS.Cart_Total is a stored total that the trigger maintains. A person can hold several accounts, so no attribute of ACCOUNTS depends on anything but the e-mail key. Lookup tables remove repeated value lists and keep the data consistent.')
 d.add_heading('3.5 Field types and estimated row size',2)
 table([['Table','Fields (type, bytes)','Row size'],
  ['SOCKS','ISN INT 4, Style VARCHAR(100) 102, Price MONEY 8','114'],
@@ -170,6 +171,10 @@ bl(['Pivot of pairs sold by style and size, with totals, as a production plan',
     'Style performance table: revenue and average rating per style',
     'Slicers for year, country, coupon and size'])
 p('Chart choices: a pie chart with many categories was avoided (the styles and sizes are shown as sorted bars, a pivot table and a column chart), and the quantity is shown by a second series in the same chart, so no chart repeats information that another chart already shows. Dashboard preview images are not included; open the project in Power BI Desktop (File > Open > SocksRock_Sales.pbip). The data folder path is a parameter (DataFolder) that can be changed in Transform data > Edit parameters.')
+
+d.add_heading('Known limitations',2)
+bl(['No price history: order lines are valued at the current list price, so applying the price review would also change past revenue. The fix is to store the unit price on each order line at checkout.',
+    'The synthetic data breaks some rules the schema does not enforce (expired cards, shared cards, unverified "verified" reviews, empty orders). sql/08_data_quality_checks.sql counts each one.'])
 
 d.add_heading('8. Use of generative AI',1)
 p('ChatGPT and a course assistant were used as part of the project. The AI was asked to propose a conceptual data model for the same business. The comparison with the team\'s own diagram showed:')
