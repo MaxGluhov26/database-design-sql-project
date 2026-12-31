@@ -142,9 +142,7 @@ BEGIN
         THROW 50021, 'The card is unknown or has expired.', 1;
 
     BEGIN TRANSACTION;
-        -- UPDLOCK + HOLDLOCK: two checkouts cannot take the same order number
-        SELECT @Order_Number = ISNULL(MAX(Order_Number), 0) + 1
-        FROM   dbo.ORDERS WITH (UPDLOCK, HOLDLOCK);
+        SET @Order_Number = NEXT VALUE FOR dbo.SEQ_ORDER_NUMBER;
 
         INSERT INTO dbo.ORDERS (Order_Number, Order_Date, Country, City, Street, House_Number,
                                 Comment, Coupon, Card_ID, Email, Cart)

@@ -99,7 +99,7 @@ table([['Script','Contents'],
  ['03_views.sql','V_ORDER_LINES, V_ORDER_SUMMARY, V_SOCK_RATINGS'],
  ['04_business_queries.sql','Analytical queries (section 5)'],
  ['05_functions.sql','One scalar and one table-valued function'],
- ['06_triggers.sql','Trigger that maintains CARTS.Cart_Total'],
+ ['06_triggers.sql','Triggers that maintain CARTS.Cart_Total'],
  ['07_stored_procedures.sql','Monthly price review, checkout and cart upsert procedures'],
  ['08_data_quality_checks.sql','Cross-table checks; every one should report zero failing rows']])
 d.add_heading('4.1 Integrity rules',2)
@@ -151,7 +151,7 @@ d.add_heading('6.2 Functions',2)
 bl(['F_TOP_COUNTRY_FOR_SOCK(@ISN) is a scalar function that returns the country that spent the most on a design. The business can decide where a price increase or promotion works best.',
     'F_UNDERPERFORMING_CITIES(@Max_Revenue, @Year) is an inline table-valued function that returns the cities whose revenue is below a threshold, optionally for one year. The business can decide where to start a campaign or stop shipping.'])
 d.add_heading('6.3 Trigger',2)
-p('T_CART_ITEMS_TOTAL keeps CARTS.Cart_Total up to date after any insert, update or delete on CART_ITEMS. It is set-based, recalculates only the carts touched by the statement and sets an emptied cart to 0. The script demonstrates it inside a transaction that is rolled back.')
+p('T_CART_ITEMS_TOTAL keeps CARTS.Cart_Total up to date after any insert, update or delete on CART_ITEMS. It is set-based, recalculates only the carts touched by the statement and sets an emptied cart to 0. A second trigger, T_SOCKS_PRICE_CART_TOTAL, recalculates affected carts when a price changes. Order numbers come from a sequence. The script demonstrates it inside a transaction that is rolled back.')
 d.add_heading('6.4 Stored procedures',2)
 bl(['SP_MONTHLY_PRICE_REVIEW(@Year, @Month, @Apply = 0) runs at month end. It finds the 10 designs with the lowest sales (designs with no sales count as 0) and the 10 designs rated 3 stars or below, with a MERGE that marks designs meeting both. Each criterion lowers the price by 5%, so a design in both lists is discounted twice. By default it is a dry run that only returns the proposal (design, reason, old and new price); with @Apply = 1 it updates the prices inside a transaction.',
     'SP_CHECKOUT_CART turns a cart into an order in one transaction: it copies the lines, current prices and coupon, and rejects an empty cart or an expired card. Because orders keep their own prices, the price review does not change past revenue.',

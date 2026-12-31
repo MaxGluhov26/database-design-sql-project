@@ -37,6 +37,32 @@ BEGIN
 END;
 GO
 
+/* -----------------------------------------------------------------------------
+   T_SOCKS_PRICE_CART_TOTAL
+   A cart shows today's prices, so a price change recalculates every cart that
+   holds the repriced design. Past orders keep their own unit prices.
+   ----------------------------------------------------------------------------- */
+CREATE OR ALTER TRIGGER dbo.T_SOCKS_PRICE_CART_TOTAL
+ON dbo.SOCKS
+AFTER UPDATE
+AS
+BEGIN
+    SET NOCOUNT ON;
+    IF NOT UPDATE(Price) RETURN;
+
+    UPDATE  C
+    SET     Cart_Total = (
+                SELECT  SUM(CI.Quantity * S.Price)
+                FROM    dbo.CART_ITEMS AS CI
+                JOIN    dbo.SOCKS      AS S ON S.ISN = CI.ISN
+                WHERE   CI.Email = C.Email AND CI.Cart = C.Cart)
+    FROM    dbo.CARTS AS C
+    WHERE   EXISTS (SELECT 1 FROM dbo.CART_ITEMS AS CI
+                    JOIN   inserted AS i ON i.ISN = CI.ISN
+                    WHERE  CI.Email = C.Email AND CI.Cart = C.Cart);
+END;
+GO
+
 /* Demo (rolled back, so the data is left unchanged) */
 BEGIN TRANSACTION;
 

@@ -27,6 +27,7 @@ DROP TABLE IF EXISTS dbo.SIZES;
 DROP TABLE IF EXISTS dbo.COLORS;
 DROP TABLE IF EXISTS dbo.COUNTRIES;
 DROP TABLE IF EXISTS dbo.COUPONS;
+DROP SEQUENCE IF EXISTS dbo.SEQ_ORDER_NUMBER;
 GO
 
 /* =============================================================================
@@ -166,6 +167,9 @@ CREATE TABLE dbo.CART_ITEMS (
     CONSTRAINT FK_CART_ITEMS_CUSTOM_SOCKS FOREIGN KEY (ISN, Custom) REFERENCES dbo.CUSTOM_SOCKS (ISN, Custom),
     CONSTRAINT FK_CART_ITEMS_CARTS        FOREIGN KEY (Email, Cart) REFERENCES dbo.CARTS (Email, Cart)
 );
+
+-- Order numbers for new checkouts (the seed script moves it past the loaded orders)
+CREATE SEQUENCE dbo.SEQ_ORDER_NUMBER AS INT START WITH 1 INCREMENT BY 1;
 
 CREATE TABLE dbo.ORDERS (
     Order_Number   INT           NOT NULL CONSTRAINT PK_ORDERS PRIMARY KEY,

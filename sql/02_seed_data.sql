@@ -35745,6 +35745,10 @@ JOIN   dbo.CART_ITEMS AS CI ON CI.Email = O.Email AND CI.Cart = O.Cart
 JOIN   dbo.SOCKS      AS S  ON S.ISN = CI.ISN;
 GO
 
+-- New checkouts number on from the loaded orders
+ALTER SEQUENCE dbo.SEQ_ORDER_NUMBER RESTART WITH 7001;
+GO
+
 -- Initialise the cart totals that trigger T_CART_ITEMS_TOTAL keeps up to date from now on
 UPDATE C
 SET    Cart_Total = T.Total

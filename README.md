@@ -33,18 +33,18 @@ It's a course exercise based on the public site socksrock.com. I'm not affiliate
 **Is each order bigger than the customer's usual?** A named window keeps this short:
 
 ```sql
-SELECT  Email, Order_Number, Order_Total,
+SELECT  Email, Order_Number, Order_Date, Order_Total,
         Prior_Avg = CAST(AVG(Order_Total) OVER (W ROWS BETWEEN UNBOUNDED PRECEDING AND 1 PRECEDING) AS DECIMAL(10,2))
 FROM    dbo.V_ORDER_SUMMARY
 WINDOW  W AS (PARTITION BY Email ORDER BY Order_Date, Order_Number)
 ORDER BY Email, Order_Date;
 ```
 
-| Email | Order | Total | Average before it |
-|---|---:|---:|---:|
-| AarBes@example.com | 6706 | 2,529.00 | NULL |
-| AarBes@example.com | 5594 | 1,012.00 | 2,529.00 |
-| AarBes@example.com | 4785 | 2,938.70 | 1,770.50 |
+| Email | Order | Date | Total | Average before it |
+|---|---:|---|---:|---:|
+| AarBes@example.com | 6706 | 2017-07-20 | 2,529.00 | NULL |
+| AarBes@example.com | 5594 | 2017-09-17 | 1,012.00 | 2,529.00 |
+| AarBes@example.com | 4785 | 2017-11-14 | 2,938.70 | 1,770.50 |
 
 **Do coupon orders have bigger baskets?** No consistent pattern: higher in 2021, 2023 and 2024, lower in 2019, 2020 and 2022. The data has no discount values, so I can't say whether coupons pay off.
 

@@ -37,5 +37,13 @@ FROM (
       AND   NOT EXISTS (SELECT 1 FROM dbo.V_ORDER_LINES AS L
                         WHERE  L.Email = R.Email AND L.ISN = R.ISN
                           AND  L.Order_Date <= CAST(R.Review_Date AS DATE))
+
+    UNION ALL
+    SELECT  'Cart totals that do not match their items', COUNT(*)
+    FROM    dbo.CARTS AS C
+    WHERE   C.Cart_Total <> ISNULL((SELECT SUM(CI.Quantity * S.Price)
+                                    FROM   dbo.CART_ITEMS AS CI
+                                    JOIN   dbo.SOCKS      AS S ON S.ISN = CI.ISN
+                                    WHERE  CI.Email = C.Email AND CI.Cart = C.Cart), 0)
 ) AS Checks;
 GO
