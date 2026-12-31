@@ -10,9 +10,9 @@
 
 ## The short version
 
-SocksRock sells custom socks online. Customers pick a base design, choose a size and up to three colours, optionally add text or a picture, and order at least 12 pairs. My two teammates and I modelled that business from start to finish: the ordering process, the data model, a working SQL Server database, analytical queries, and a two-page Power BI report on top. This repo is the cleaned-up English version of our three course submissions.
+SocksRock sells custom socks online. Customers pick a base design, choose a size and up to three colours, optionally add text or a picture, and order at least 12 pairs. It was a team project and I built almost all of it. I modelled the business from start to finish: the ordering process, the data model, a working SQL Server database, analytical queries, and a two-page Power BI report on top. This repo is the cleaned-up English version of our three course submissions.
 
-It's a course exercise based on the public site socksrock.com. We're not affiliated with them, and every order, customer and card number here is made up.
+It's a course exercise based on the public site socksrock.com. I'm not affiliated with them, and every order, customer and card number here is made up.
 
 | | |
 |---|---|
@@ -52,7 +52,7 @@ WINDOW  W AS (PARTITION BY Email ORDER BY Order_Date, Order_Number);
 
 - **The data has holes.** 4,839 of 7,000 orders were paid with an already expired card, all 151 cards are shared between accounts, and 29 of 316 "verified customer" reviews have no matching order. [`sql/08_data_quality_checks.sql`](sql/08_data_quality_checks.sql) counts these.
 - **There's no price history.** Orders are valued at today's list price, so applying a price change would rewrite past revenue. If I redid it, each order line would store its price at checkout.
-- **The first version had real bugs.** Our cart-total trigger only worked on updates, and our value checks were triggers that printed an error and let the bad row through. The version here uses a set-based trigger and CHECK constraints.
+- **The first version had real bugs.** The first cart-total trigger only worked on updates, and the value checks were triggers that printed an error and let the bad row through. The version here uses a set-based trigger and CHECK constraints.
 
 ## The Power BI report
 

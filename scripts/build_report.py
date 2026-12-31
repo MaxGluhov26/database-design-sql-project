@@ -26,7 +26,7 @@ def img(path,w=6.3):
 t=d.add_heading('SocksRock: Database Design and Analytics',0)
 p('A relational database for a custom-socks e-commerce business: conceptual design, logical and physical design in SQL Server, analytical SQL, advanced T-SQL objects and Power BI reporting.',i=True)
 
-p('A Databases course project by a team of three, based on the public website socksrock.com. It is not affiliated with that business, and all data is synthetic.')
+p('A Databases course project by a team of three (I, Max, built almost all of it), based on the public website socksrock.com. It is not affiliated with that business, and all data is synthetic.')
 d.add_heading('1. Overview',1)
 p('SocksRock is an online business, founded in 2003 in the United States, that designs, manufactures and sells custom socks. Its customers are mostly sports teams and companies, along with many individual buyers. Customers pick a base design, choose a size and up to three colours, optionally add text or a picture, and order at least 12 pairs of each design.')
 p('This project models that business end to end:')
