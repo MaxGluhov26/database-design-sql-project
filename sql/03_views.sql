@@ -18,24 +18,23 @@ SELECT  O.Order_Number,
         O.Email,
         A.Join_Date,
         O.Cart,
-        C.Coupon,
-        Used_Coupon  = CAST(CASE WHEN C.Coupon IS NULL THEN 0 ELSE 1 END AS BIT),
-        CI.ISN,
+        O.Coupon,
+        Used_Coupon  = CAST(CASE WHEN O.Coupon IS NULL THEN 0 ELSE 1 END AS BIT),
+        OI.ISN,
         S.Style,
-        CI.Custom,
+        OI.Custom,
         CS.Size,
         CS.Color1, CS.Color2, CS.Color3,
         CS.Custom_Text,
-        S.Price,
-        CI.Quantity,
-        Line_Total   = CI.Quantity * S.Price,
+        Price        = OI.Unit_Price,          -- price paid, not today's list price
+        OI.Quantity,
+        Line_Total   = OI.Quantity * OI.Unit_Price,
         O.Country,
         O.City
 FROM    dbo.ORDERS        AS O
-JOIN    dbo.CARTS         AS C  ON C.Email = O.Email AND C.Cart = O.Cart
 JOIN    dbo.ACCOUNTS      AS A  ON A.Email = O.Email
-JOIN    dbo.CART_ITEMS    AS CI ON CI.Email = C.Email AND CI.Cart = C.Cart
-JOIN    dbo.CUSTOM_SOCKS  AS CS ON CS.ISN = CI.ISN AND CS.Custom = CI.Custom
+JOIN    dbo.ORDER_ITEMS   AS OI ON OI.Order_Number = O.Order_Number
+JOIN    dbo.CUSTOM_SOCKS  AS CS ON CS.ISN = OI.ISN AND CS.Custom = OI.Custom
 JOIN    dbo.SOCKS         AS S  ON S.ISN = CS.ISN;
 GO
 

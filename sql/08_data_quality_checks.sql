@@ -1,43 +1,41 @@
 /* =============================================================================
    SocksRock - 08_data_quality_checks.sql
-   Read-only checks for rules the schema does not enforce. The data is synthetic,
-   so these show what an analyst should know before trusting a number.
+   Read-only checks for rules that a single CHECK or foreign key cannot express.
+   Every check should report 0 failing rows.
    ============================================================================= */
 USE SocksRock;
 GO
 
-SELECT  Check_Name, Failing_Rows, Out_Of
+SELECT  Check_Name, Failing_Rows
 FROM (
-    SELECT  Check_Name   = 'Orders paid with a card that had already expired',
-            Failing_Rows = SUM(CASE WHEN O.Order_Date > K.Expiration_Date THEN 1 ELSE 0 END),
-            Out_Of       = COUNT(*)
+    SELECT  Check_Name   = 'Orders with no lines',
+            Failing_Rows = COUNT(*)
     FROM    dbo.ORDERS AS O
-    JOIN    dbo.CREDIT_CARDS AS K ON K.Card_Number = O.Card_Number
+    WHERE   NOT EXISTS (SELECT 1 FROM dbo.ORDER_ITEMS AS I WHERE I.Order_Number = O.Order_Number)
 
     UNION ALL
-    SELECT  'Cards used by more than one account',
-            SUM(CASE WHEN Accounts > 1 THEN 1 ELSE 0 END),
-            COUNT(*)
-    FROM    (SELECT Card_Number, Accounts = COUNT(DISTINCT Email)
-             FROM   dbo.ORDERS GROUP BY Card_Number) AS PerCard
+    SELECT  'Orders paid with an expired card', COUNT(*)
+    FROM    dbo.ORDERS AS O
+    JOIN    dbo.CREDIT_CARDS AS K ON K.Card_ID = O.Card_ID
+    WHERE   O.Order_Date > K.Expiration_Date
 
     UNION ALL
-    SELECT  '"Verified customer" reviews with no order for that design',
-            SUM(V.Missing),
-            COUNT(*)
-    FROM    (SELECT Missing = CASE WHEN EXISTS (SELECT 1 FROM dbo.V_ORDER_LINES AS L
-                                                WHERE  L.Email = R.Email AND L.ISN = R.ISN)
-                                   THEN 0 ELSE 1 END
-             FROM   dbo.REVIEWS AS R
-             WHERE  R.Verified_Customer = 1) AS V
+    SELECT  'Cards used by more than one account', COUNT(*)
+    FROM    (SELECT Card_ID FROM dbo.ORDERS
+             GROUP BY Card_ID HAVING COUNT(DISTINCT Email) > 1) AS Shared
 
     UNION ALL
-    SELECT  'Orders whose cart has no items',
-            SUM(E.Empty_Order),
-            COUNT(*)
-    FROM    (SELECT Empty_Order = CASE WHEN EXISTS (SELECT 1 FROM dbo.CART_ITEMS AS CI
-                                                    WHERE  CI.Email = O.Email AND CI.Cart = O.Cart)
-                                       THEN 0 ELSE 1 END
-             FROM   dbo.ORDERS AS O) AS E
+    SELECT  'Orders placed before the account existed', COUNT(*)
+    FROM    dbo.ORDERS AS O
+    JOIN    dbo.ACCOUNTS AS A ON A.Email = O.Email
+    WHERE   O.Order_Date < A.Join_Date
+
+    UNION ALL
+    SELECT  '"Verified" reviews with no earlier purchase', COUNT(*)
+    FROM    dbo.REVIEWS AS R
+    WHERE   R.Verified_Customer = 1
+      AND   NOT EXISTS (SELECT 1 FROM dbo.V_ORDER_LINES AS L
+                        WHERE  L.Email = R.Email AND L.ISN = R.ISN
+                          AND  L.Order_Date <= CAST(R.Review_Date AS DATE))
 ) AS Checks;
 GO

@@ -21,16 +21,14 @@ GO
               they buy? Only customers with at least 3 orders that year.
    Use      : Spot loyal customers each year and whether they reorder the same
               design or keep creating new ones. */
-SELECT      Customer          = O.Email,
-            [Year]            = YEAR(O.Order_Date),
-            Orders            = COUNT(DISTINCT O.Order_Number),
-            Spending          = SUM(CI.Quantity * S.Price),
-            Distinct_Designs  = COUNT(DISTINCT CONCAT(CI.ISN, '-', CI.Custom))
-FROM        dbo.ORDERS      AS O
-JOIN        dbo.CART_ITEMS  AS CI ON CI.Email = O.Email AND CI.Cart = O.Cart
-JOIN        dbo.SOCKS       AS S  ON S.ISN = CI.ISN
-GROUP BY    O.Email, YEAR(O.Order_Date)
-HAVING      COUNT(DISTINCT O.Order_Number) >= 3
+SELECT      Customer          = Email,
+            [Year]            = Order_Year,
+            Orders            = COUNT(DISTINCT Order_Number),
+            Spending          = SUM(Line_Total),
+            Distinct_Designs  = COUNT(DISTINCT CONCAT(ISN, '-', Custom))
+FROM        dbo.V_ORDER_LINES
+GROUP BY    Email, Order_Year
+HAVING      COUNT(DISTINCT Order_Number) >= 3
 ORDER BY    [Year], Spending DESC;
 GO
 
@@ -40,24 +38,22 @@ GO
    Use      : Identify the customers who respond best to coupons and target
               them in the next campaign. */
 SELECT TOP (10)
-            Customer           = O.Email,
-            Coupon_Orders      = COUNT(DISTINCT O.Order_Number),
-            Coupon_Spending    = SUM(CI.Quantity * S.Price),
-            Avg_Order_Value    = SUM(CI.Quantity * S.Price) / COUNT(DISTINCT O.Order_Number)
-FROM        dbo.ORDERS      AS O
-JOIN        dbo.CARTS       AS C  ON C.Email = O.Email AND C.Cart = O.Cart
-JOIN        dbo.CART_ITEMS  AS CI ON CI.Email = C.Email AND CI.Cart = C.Cart
-JOIN        dbo.SOCKS       AS S  ON S.ISN = CI.ISN
-WHERE       C.Coupon IS NOT NULL
-GROUP BY    O.Email
-HAVING      COUNT(DISTINCT O.Order_Number) >= 5
+            Customer           = Email,
+            Coupon_Orders      = COUNT(*),
+            Coupon_Spending    = SUM(Order_Total),
+            Avg_Order_Value    = CAST(AVG(Order_Total) AS DECIMAL(10, 2))
+FROM        dbo.V_ORDER_SUMMARY
+WHERE       Used_Coupon = 1
+GROUP BY    Email
+HAVING      COUNT(*) >= 5
 ORDER BY    Coupon_Spending DESC, Customer;
 GO
 
-/* A3. Do coupons increase basket size?
+/* A3. Do coupon orders have bigger baskets?
    Question : Per year, what is the average order value and pairs per order
               with and without a coupon?
-   Use      : Decide whether coupons pay for themselves. */
+   Use      : See whether coupon orders are larger. The data has no discount
+              value per coupon, so profitability cannot be measured. */
 SELECT      Order_Year,
             Coupon            = CASE Used_Coupon WHEN 1 THEN 'With coupon' ELSE 'No coupon' END,
             Orders            = COUNT(*),
