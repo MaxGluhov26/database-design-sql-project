@@ -4,7 +4,9 @@
 
 *A Databases course project · 2024 · team of three*
 
-![Revenue by year](docs/images/revenue_by_year.png)
+![Power BI executive dashboard: revenue, orders, countries, styles and coupons](docs/images/powerbi_executive_dashboard.png)
+
+![Power BI operations report: pairs by style and size, and monthly seasonality](docs/images/powerbi_operations_report.png)
 
 SocksRock sells custom socks online: you pick a base design, a size, up to three colours, maybe some text or a picture, and order at least 12 pairs. It was a team project and I built almost all of it, from the ordering process and data model to a SQL Server database, analytical queries and a two-page Power BI report.
 
@@ -98,6 +100,6 @@ For the report, open `powerbi/SocksRock_Sales.pbip` in Power BI Desktop, go to *
 | Folder | Inside |
 |---|---|
 | [`sql/`](sql/) | Schema, seed data, views, queries, functions, trigger, procedures and checks |
-| [`scripts/`](scripts/) | Python: seed generator, Power BI export, chart and report builders |
+| [`scripts/`](scripts/) | Python: seed generator, Power BI export and report builder |
 | [`powerbi/`](powerbi/) | The Power BI project and the CSV files it reads |
 | [`docs/`](docs/) | [Full report (PDF)](docs/SocksRock_Database_Project_Report.pdf) and diagrams |

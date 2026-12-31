@@ -167,6 +167,7 @@ bl(['Cards: revenue ($17.8M), orders (6,890), average order value ($2,581) and a
     'Top 10 styles: revenue as columns and pairs sold as markers. Revenue and quantity share one chart without a second chart repeating the same data',
     'Average order value with and without a coupon, by year',
     'Year slicer'])
+img('docs/images/powerbi_executive_dashboard.png',6.3)
 d.add_heading('Page 2: Operations Report',2)
 p('Audience: production and operations managers. High granularity, to plan what to make, in which sizes and when.')
 bl(['Pivot of pairs sold by style and size, with totals, as a production plan',
@@ -174,7 +175,8 @@ bl(['Pivot of pairs sold by style and size, with totals, as a production plan',
     'Pairs sold by size, evenly spread (183,000 to 198,000 pairs per size)',
     'Style performance table: revenue and average rating per style',
     'Slicers for year, country, coupon and size'])
-p('Chart choices: a pie chart with many categories was avoided (the styles and sizes are shown as sorted bars, a pivot table and a column chart), and the quantity is shown by a second series in the same chart, so no chart repeats information that another chart already shows. Dashboard preview images are not included; open the project in Power BI Desktop (File > Open > SocksRock_Sales.pbip). The data folder path is a parameter (DataFolder) that can be changed in Transform data > Edit parameters.')
+img('docs/images/powerbi_operations_report.png',6.3)
+p('Chart choices: a pie chart with many categories was avoided (the styles and sizes are shown as sorted bars, a pivot table and a column chart), and the quantity is shown by a second series in the same chart, so no chart repeats information that another chart already shows. To explore it interactively, open the project in Power BI Desktop (File > Open > SocksRock_Sales.pbip). The data folder path is a parameter (DataFolder) that can be changed in Transform data > Edit parameters.')
 
 d.add_heading('8. Use of generative AI',1)
 p('ChatGPT and a course assistant were used as part of the project. The AI was asked to propose a conceptual data model for the same business. The comparison with the team\'s own diagram showed:')
